@@ -14,3 +14,7 @@
 9. **The settled decisions** in `docs/foundation/decisions/` still apply: a warm, calm coach, never bubbly (0161); the lesson rules (0169); voice scripts written for the ear (0196); only our practice card's hands, never the NMJL card's, which belongs to the NMJL and isn't licensed for this (0069, 0174).
 10. **It must fit back into the app.** Everything this project makes goes back into the app's lessons at the end, so follow `docs/integration.md`: the lesson and step ids, the voice script shape, the audio file names and the app's rules for scripts. If something there needs to change, say so first: it changes in the app before it changes here.
 11. **Record new decisions** as files in `docs/decisions/`, numbered from 0001, with the date and Abby's words.
+12. **Never rebuild what the app already has.**
+    - **The app does:** everything players see or hear. That's the lesson player, the coach's voice switch, the 1× to 2× speed slider, the sound check, the tile drawings and playing the clips.
+    - **This project does:** the content and the evidence. That's the voice scripts, audio clips, pictures, the tests and comparisons, and the Streamlit page that shows and checks them.
+    - **When a week's plan needs something the app already does,** show it in the app instead of building it again here, and say so before writing code.
