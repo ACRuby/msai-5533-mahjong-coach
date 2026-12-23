@@ -1,0 +1,174 @@
+{
+  "id": "adv-dead-hand",
+  "code": "D1",
+  "title": "Spotting a dead hand",
+  "summary": "Know when another player can't win.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "d1-01",
+      "say": "A hand is dead when it can't be finished any more. Spotting one is a real skill."
+    },
+    {
+      "kind": "read",
+      "id": "d1-02",
+      "say": "Any player can call another player's hand dead. If they're right, that hand stops playing. If not, the caller's hand dies."
+    },
+    {
+      "kind": "read",
+      "id": "d1-03",
+      "say": "West shows four Red Dragons and three 6 Bams. Only one hand on the card has both: Year.",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "6 Bam",
+            "6 Bam",
+            "6 Bam"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/year"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "d1-04",
+      "say": "Year needs a White Dragon as the 0 in 2026. All four White Dragons are on the table. Is West's hand dead?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "6 Bam",
+            "6 Bam",
+            "6 Bam"
+          ]
+        },
+        {
+          "label": "Thrown",
+          "tiles": [
+            "White Dragon",
+            "White Dragon",
+            "White Dragon",
+            "White Dragon",
+            "3 Crak",
+            "North"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Dead",
+          "why": "The 0 is a single, so it needs a real White Dragon, and none are left."
+        },
+        {
+          "text": "Still alive",
+          "why": "A Joker can't be a single, so nothing can stand in for the 0."
+        }
+      ],
+      "answer": 0,
+      "right": "The 0 is a single, so it needs a real White Dragon, and none are left."
+    },
+    {
+      "kind": "choose",
+      "id": "d1-05",
+      "say": "Same West, but only three White Dragons are on the table. Dead or alive?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "Red Dragon",
+            "6 Bam",
+            "6 Bam",
+            "6 Bam"
+          ]
+        },
+        {
+          "label": "Thrown",
+          "tiles": [
+            "White Dragon",
+            "White Dragon",
+            "White Dragon",
+            "3 Crak",
+            "North"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Still alive",
+          "why": "One White Dragon is still hidden, so West could still get it."
+        },
+        {
+          "text": "Dead",
+          "why": "One White Dragon is still out there, so West's hand can still be made."
+        }
+      ],
+      "answer": 0,
+      "right": "One White Dragon is still hidden, so West could still get it."
+    },
+    {
+      "kind": "choose",
+      "id": "d1-06",
+      "say": "A player has shown a group. Could they be making Pairs?",
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Pairs is concealed, so any shown group rules it out."
+        },
+        {
+          "text": "Yes",
+          "why": "Pairs is marked C: concealed hands can't have shown groups."
+        }
+      ],
+      "answer": 0,
+      "right": "Pairs is concealed, so any shown group rules it out.",
+      "rule": "If the tiles a hand needs are all gone, that hand can't win. You can call it dead."
+    },
+    {
+      "kind": "expert",
+      "id": "d1-07",
+      "say": "Should you call another player's hand dead?",
+      "sides": [
+        {
+          "label": "Yes",
+          "view": "If their hand can't be made, say so.",
+          "why": "It stops them playing, which helps your own chances.",
+          "sources": [
+            "sloper-722",
+            "ilovemahj-strategy"
+          ]
+        },
+        {
+          "label": "Check your table first",
+          "view": "Some groups agree not to call hands dead at all.",
+          "why": "And only tiles everyone can see count as proof.",
+          "sources": [
+            "sloper-722",
+            "sloper-607"
+          ]
+        }
+      ],
+      "dependsOn": "Your group's house rules."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

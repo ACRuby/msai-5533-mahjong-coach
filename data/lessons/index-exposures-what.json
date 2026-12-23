@@ -1,0 +1,46 @@
+{
+  "id": "index-exposures-what",
+  "code": "EX1",
+  "title": "Exposures: What it measures",
+  "summary": "What the part of your index about calling discards looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "ex1-01",
+      "say": "When someone throws a tile you could pick up, Exposures asks whether picking it up, or letting it go, was the smart choice."
+    },
+    {
+      "kind": "read",
+      "id": "ex1-02",
+      "say": "Exposures is 12% of your index.",
+      "more": "Picking up gets you closer, but it shows everyone what you're building and locks you in."
+    },
+    {
+      "kind": "choose",
+      "id": "ex1-03",
+      "say": "A discard you could have called goes by, and you didn't notice. Does it count?",
+      "options": [
+        {
+          "text": "Yes",
+          "why": "There are no hints, so spotting a call is part of the skill: missed calls count."
+        },
+        {
+          "text": "No",
+          "why": "Exposures grades the calls you missed too, noticed or not."
+        }
+      ],
+      "answer": 0,
+      "right": "There are no hints, so spotting a call is part of the skill: missed calls count."
+    },
+    {
+      "kind": "read",
+      "id": "ex1-04",
+      "say": "Letting a tile go can be the smart choice too. Exposures grades both.",
+      "rule": "Exposures grades every call you make or pass up, including the ones you didn't notice."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

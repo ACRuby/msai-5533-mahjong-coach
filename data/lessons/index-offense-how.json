@@ -1,0 +1,75 @@
+{
+  "id": "index-offense-how",
+  "code": "OF2",
+  "title": "Offense: How it's graded",
+  "summary": "Which choices count in Offense, and how each is marked.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "of2-01",
+      "say": "Offense grades two kinds of choice: the hand you go for after the Charleston, and every discard.",
+      "more": "Choosing the hand includes whether to play it concealed or exposed."
+    },
+    {
+      "kind": "read",
+      "id": "of2-02",
+      "say": "Each discard is compared with the best one. The best gets full marks; one no better than the middle option scores nothing.",
+      "more": "Line your options up from best to worst: the middle option is the one in the middle."
+    },
+    {
+      "kind": "choose",
+      "id": "of2-03",
+      "say": "Every discard you could make is about as good for your hand. Does this discard count in Offense?",
+      "options": [
+        {
+          "text": "No, only in Defense",
+          "why": "When your hand isn't at stake, only the danger differs, so it counts in Defense."
+        },
+        {
+          "text": "Yes, at full marks",
+          "why": "With nothing at stake for your hand, Offense skips it and only Defense grades it."
+        }
+      ],
+      "answer": 0,
+      "right": "When your hand isn't at stake, only the danger differs, so it counts in Defense."
+    },
+    {
+      "kind": "choose",
+      "id": "of2-04",
+      "say": "You throw a safe tile that costs your hand a little but avoids a big risk. Does Offense mark you down?",
+      "options": [
+        {
+          "text": "No",
+          "why": "A safe throw that gave up a little for a lot of safety is never marked down in Offense."
+        },
+        {
+          "text": "Yes",
+          "why": "When the safe throw was the better choice overall, it gets full marks in Offense too."
+        }
+      ],
+      "answer": 0,
+      "right": "A safe throw that gave up a little for a lot of safety is never marked down in Offense."
+    },
+    {
+      "kind": "read",
+      "id": "of2-05",
+      "say": "Switching counts too. When a new tile makes another hand better, the discard that keeps it open is the best discard."
+    },
+    {
+      "kind": "read",
+      "id": "of2-06",
+      "say": "The grading also weighs:",
+      "bullets": [
+        "Live tiles still out there for your hand",
+        "Whether others are collecting the same tiles",
+        "The race against the wall",
+        "Holding on to two hands too long"
+      ],
+      "rule": "Choose a hand you can still make, then throw what keeps you closest to it."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

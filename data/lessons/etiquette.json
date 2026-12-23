@@ -1,0 +1,75 @@
+{
+  "id": "etiquette",
+  "code": "7.1",
+  "module": 7,
+  "title": "Etiquette and table talk",
+  "summary": "The habits that make a game fun for everyone.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "etiquette-01",
+      "say": "Good manners make mahjong fun for everyone. Here are the habits experienced players expect."
+    },
+    {
+      "kind": "read",
+      "id": "etiquette-02",
+      "say": "Say the name of each tile as you throw it, like 'Three Bam', so everyone knows what's out."
+    },
+    {
+      "kind": "choose",
+      "id": "etiquette-03",
+      "say": "You throw a tile. What do you say?",
+      "options": [
+        {
+          "text": "Its name, like 'Three Bam'",
+          "why": "Naming your discard tells everyone what's out, so nobody misses a call."
+        },
+        {
+          "text": "Nothing",
+          "why": "Saying its name helps everyone keep up."
+        },
+        {
+          "text": "Which hand you're making",
+          "why": "Your hand is yours to keep: never tell the table."
+        }
+      ],
+      "answer": 0,
+      "right": "Naming your discard tells everyone what's out, so nobody misses a call."
+    },
+    {
+      "kind": "read",
+      "id": "etiquette-04",
+      "say": "Keep your hand to yourself: no hints about it, and no advice to others while you play."
+    },
+    {
+      "kind": "choose",
+      "id": "etiquette-05",
+      "say": "A friend is thinking hard about what to throw. What do you do?",
+      "options": [
+        {
+          "text": "Wait quietly",
+          "why": "Everyone deserves time to think, without help or hurry."
+        },
+        {
+          "text": "Tell them what to throw",
+          "why": "Advice during a game isn't fair to the other players."
+        },
+        {
+          "text": "Hurry them along",
+          "why": "Give them a moment: nobody rushes at a friendly table."
+        }
+      ],
+      "answer": 0,
+      "right": "Everyone deserves time to think, without help or hurry."
+    },
+    {
+      "kind": "read",
+      "id": "etiquette-06",
+      "say": "Don't touch other players' tiles, and keep your rack tidy so your tiles stay hidden.",
+      "rule": "Name your discard, keep your hand to yourself, and let others think."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

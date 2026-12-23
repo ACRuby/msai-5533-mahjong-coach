@@ -1,0 +1,88 @@
+{
+  "id": "adv-switch-or-stay",
+  "code": "F2",
+  "title": "Switch or stay?",
+  "summary": "Change plans at the right time, and only once.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "f2-01",
+      "say": "Your backup is there for when your main plan gets stuck. But switching costs you turns."
+    },
+    {
+      "kind": "choose",
+      "id": "f2-02",
+      "say": "Your Pairs needs two 5 Bams. You have one, and the other three are on the table. Switch?",
+      "rows": [
+        {
+          "label": "On the table",
+          "tiles": [
+            "5 Bam",
+            "5 Bam",
+            "5 Bam"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Switch",
+          "why": "A pair needs two real tiles, and no 5 Bam is left for you."
+        },
+        {
+          "text": "Stay",
+          "why": "Jokers can't make pairs, and the last 5 Bams are gone."
+        }
+      ],
+      "answer": 0,
+      "right": "A pair needs two real tiles, and no 5 Bam is left for you."
+    },
+    {
+      "kind": "choose",
+      "id": "f2-03",
+      "say": "Your Runs needs five 9 Craks. You have two and a Joker; the other two 9 Craks were thrown. Switch?",
+      "rows": [
+        {
+          "label": "Thrown",
+          "tiles": [
+            "9 Crak",
+            "9 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Stay",
+          "why": "Jokers can still fill a group of five, so your plan isn't stuck."
+        },
+        {
+          "text": "Switch",
+          "why": "Your five 9s can still be finished with Jokers."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers can still fill a group of five, so your plan isn't stuck."
+    },
+    {
+      "kind": "choose",
+      "id": "f2-04",
+      "say": "You switched once already. Your new plan is slow, and you're tempted to switch back. Do it?",
+      "options": [
+        {
+          "text": "No, stay",
+          "why": "Switching again throws away the turns you've already spent."
+        },
+        {
+          "text": "Yes, switch back",
+          "why": "Each switch costs turns: pick one plan and commit."
+        }
+      ],
+      "answer": 0,
+      "right": "Switching again throws away the turns you've already spent.",
+      "rule": "Switch to your backup if your key tiles are gone. Don't keep switching."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

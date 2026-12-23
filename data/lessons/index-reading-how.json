@@ -1,0 +1,80 @@
+{
+  "id": "index-reading-how",
+  "code": "TR2",
+  "title": "Table reading: How it's graded",
+  "summary": "When Table reading counts, and what it marks.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "tr2-01",
+      "say": "Table reading grades only the moments that test you: when a hand you're building becomes impossible from what's visible."
+    },
+    {
+      "kind": "read",
+      "id": "tr2-02",
+      "say": "At each discard, the app finds the hand your tiles favour if you ignore tiles already gone.",
+      "more": "That's the hand a player who isn't counting would chase."
+    },
+    {
+      "kind": "read",
+      "id": "tr2-03",
+      "say": "If that hand can't be made, and another still can, every discard spent chasing it counts. Stopping quickly scores well."
+    },
+    {
+      "kind": "choose",
+      "id": "tr2-04",
+      "say": "You give up a hand that could still be made. Does that count?",
+      "options": [
+        {
+          "text": "Yes, as a false alarm",
+          "why": "Giving up a hand that was still possible is a false alarm, and it counts."
+        },
+        {
+          "text": "No",
+          "why": "False alarms count: the hand you dropped was still possible."
+        }
+      ],
+      "answer": 0,
+      "right": "Giving up a hand that was still possible is a false alarm, and it counts."
+    },
+    {
+      "kind": "choose",
+      "id": "tr2-05",
+      "say": "Another player's hand is visibly dead, and you don't call it. What happens?",
+      "options": [
+        {
+          "text": "A small miss",
+          "why": "Everyone who could see it and didn't call it is charged a small miss."
+        },
+        {
+          "text": "Nothing",
+          "why": "Not calling a visibly dead hand costs a small miss."
+        }
+      ],
+      "answer": 0,
+      "right": "Everyone who could see it and didn't call it is charged a small miss."
+    },
+    {
+      "kind": "choose",
+      "id": "tr2-06",
+      "say": "You call a hand dead, but you're mistaken. Does that count?",
+      "options": [
+        {
+          "text": "Yes",
+          "why": "Every dead-hand call counts, right or mistaken."
+        },
+        {
+          "text": "No",
+          "why": "Each dead-hand call is graded, so be sure before you call."
+        }
+      ],
+      "answer": 0,
+      "right": "Every dead-hand call counts, right or mistaken.",
+      "rule": "Count what's gone. Stop chasing a hand that can't be made, and keep one that can."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

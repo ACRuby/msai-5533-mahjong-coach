@@ -1,0 +1,146 @@
+{
+  "id": "adv-table-traps",
+  "code": "G2",
+  "title": "Five table traps",
+  "summary": "Spot the slips that cost hands during play.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "g2-01",
+      "say": "These traps catch even experienced players in the middle of a hand."
+    },
+    {
+      "kind": "choose",
+      "id": "g2-02",
+      "say": "Trap 1: East shows 3 Dot, 3 Dot, Joker. You hold a 3 Dot you don't need. It's your turn.",
+      "rows": [
+        {
+          "label": "East shows",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Swap it for East's Joker",
+          "why": "A free Joker for a tile you don't need is too good to miss."
+        },
+        {
+          "text": "Just throw the 3 Dot",
+          "why": "Throwing it wastes the chance to take East's Joker."
+        }
+      ],
+      "answer": 0,
+      "right": "A free Joker for a tile you don't need is too good to miss."
+    },
+    {
+      "kind": "choose",
+      "id": "g2-03",
+      "say": "Trap 2: North shows three Flowers, four 5 Bams and four 5 Craks. You drew a Red Dragon. Throw it?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "No, hold it",
+          "why": "North's Like numbers ends with Red or Green Dragons, so it's hot."
+        },
+        {
+          "text": "Yes",
+          "why": "That Dragon could be exactly what North needs to win."
+        }
+      ],
+      "answer": 0,
+      "right": "North's Like numbers ends with Red or Green Dragons, so it's hot."
+    },
+    {
+      "kind": "choose",
+      "id": "g2-04",
+      "say": "Trap 3: you're collecting 4 Dots, and someone throws a 4 Bam. Call it?",
+      "options": [
+        {
+          "text": "No",
+          "why": "A call must be the exact tile, and a 4 Bam doesn't finish your 4 Dots."
+        },
+        {
+          "text": "Yes",
+          "why": "A 4 Bam isn't a 4 Dot: suits must match."
+        }
+      ],
+      "answer": 0,
+      "right": "A call must be the exact tile, and a 4 Bam doesn't finish your 4 Dots."
+    },
+    {
+      "kind": "choose",
+      "id": "g2-05",
+      "say": "Trap 4: you've shown a group, and now your tiles look like Pairs. Can you win with it?",
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Pairs is concealed, so a shown group rules it out."
+        },
+        {
+          "text": "Yes",
+          "why": "Check the C on the card: concealed hands can't have shown groups."
+        }
+      ],
+      "answer": 0,
+      "right": "Pairs is concealed, so a shown group rules it out."
+    },
+    {
+      "kind": "choose",
+      "id": "g2-06",
+      "say": "Trap 5: you draw a tile you badly needed, but you're not done yet. What do you do?",
+      "options": [
+        {
+          "text": "Keep a calm face",
+          "why": "Your face can tell everyone you're close; a calm one gives nothing away."
+        },
+        {
+          "text": "Smile and sit up",
+          "why": "Others notice, and start playing more carefully against you."
+        }
+      ],
+      "answer": 0,
+      "right": "Your face can tell everyone you're close; a calm one gives nothing away."
+    },
+    {
+      "kind": "read",
+      "id": "g2-07",
+      "say": "Five traps, five fixes:",
+      "bullets": [
+        "Look for Jokers to swap every turn.",
+        "Hold hot tiles.",
+        "Call only the exact tile.",
+        "Check the card, X or C, before you show.",
+        "Keep a calm face."
+      ],
+      "rule": "Look for swaps, hold hot tiles, call only the exact tile, check the card, and keep a calm face."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

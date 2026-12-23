@@ -1,0 +1,91 @@
+{
+  "id": "seats",
+  "code": "3.1",
+  "module": 3,
+  "title": "Seats, East and the dice",
+  "summary": "Who sits where, who deals, and which way play goes.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "seats-01",
+      "say": "Four players sit at the table. Each seat is named after a Wind: East, South, West and North.",
+      "tiles": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "seats-02",
+      "say": "East is the dealer. East starts with 14 tiles and throws the first tile.",
+      "more": "Everyone else starts with 13.",
+      "tiles": [
+        "East"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "seats-03",
+      "say": "Play goes to the right: East, then South, then West, then North, and round again."
+    },
+    {
+      "kind": "read",
+      "id": "seats-04",
+      "say": "At a real table, East rolls the dice. The total says where to break the wall to start dealing.",
+      "more": "In the app, the dealing is done for you."
+    },
+    {
+      "kind": "read",
+      "id": "seats-05",
+      "say": "After each hand, the deal moves one seat to the right. In a 4-hand game, everyone deals once."
+    },
+    {
+      "kind": "choose",
+      "id": "seats-06",
+      "say": "Who throws the first tile?",
+      "options": [
+        {
+          "text": "East",
+          "why": "East, the dealer, starts with 14 tiles, so East throws first."
+        },
+        {
+          "text": "South",
+          "why": "South comes next after East, so South draws first."
+        },
+        {
+          "text": "North",
+          "why": "North plays last in each round."
+        }
+      ],
+      "answer": 0,
+      "right": "East, the dealer, starts with 14 tiles, so East throws first."
+    },
+    {
+      "kind": "choose",
+      "id": "seats-07",
+      "say": "You're South. Whose turn comes right after yours?",
+      "options": [
+        {
+          "text": "West",
+          "why": "Play goes to the right: South, then West."
+        },
+        {
+          "text": "East",
+          "why": "East comes just before you."
+        },
+        {
+          "text": "North",
+          "why": "North comes after West."
+        }
+      ],
+      "answer": 0,
+      "right": "Play goes to the right: South, then West.",
+      "rule": "East deals and throws first. Play goes to the right."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

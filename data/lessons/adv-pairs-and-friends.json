@@ -1,0 +1,219 @@
+{
+  "id": "adv-pairs-and-friends",
+  "code": "A1",
+  "title": "Pairs and friends",
+  "summary": "Choose a Charleston direction from your Jokers and pairs.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "a1-01",
+      "say": "Before you pass a single tile, choose a direction. Good players start with two quick counts.",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "a1-02",
+      "say": "First, count your Jokers. Tap every Joker.",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        12
+      ],
+      "yes": "One Joker. It fits any group of three or more, so it keeps your options open.",
+      "no": "That's the {tile}. Look for the word JOKER.",
+      "right": "One Joker. It fits any group of three or more, so it keeps your options open."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "a1-03",
+      "say": "Next, find your pairs. Tap every tile that has a twin.",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "yes": "Yes, the {tile} has a twin.",
+      "no": "The {tile} is on its own.",
+      "notYet": "There are still {n} tiles with twins. Look again.",
+      "right": "Three pairs: 2 Dots, 3 Dots and 7 Bams."
+    },
+    {
+      "kind": "read",
+      "id": "a1-04",
+      "say": "Pairs that fit the same card hand are friends. Friends point you to a direction.",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "a1-05",
+      "say": "Which hand uses both your 2 Dots and your 3 Dots?",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "Runs uses numbers in a row in one suit, so your 2s and 3s work together."
+        },
+        {
+          "line": "practice/compass",
+          "why": "Winds has no numbers at all."
+        },
+        {
+          "line": "practice/court",
+          "why": "Dragons has just one group of numbers, so only one pair fits."
+        }
+      ],
+      "answer": 0,
+      "right": "Runs uses numbers in a row in one suit, so your 2s and 3s work together."
+    },
+    {
+      "kind": "choose",
+      "id": "a1-06",
+      "say": "If you build Runs in Dots, what are your 7 Bams?",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "7 Bam",
+        "7 Bam",
+        "9 Crak",
+        "North",
+        "West",
+        "Green Dragon",
+        "1 Crak",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        4,
+        5
+      ],
+      "options": [
+        {
+          "text": "Loners for this plan",
+          "why": "Runs uses one suit, and your plan is in Dots."
+        },
+        {
+          "text": "Friends",
+          "why": "Bams don't join a run of Dots, so they don't help this plan."
+        }
+      ],
+      "answer": 0,
+      "right": "Runs uses one suit, and your plan is in Dots.",
+      "rule": "Count your Jokers, then find your pairs. Pairs that fit the same hand are friends: keep them together."
+    },
+    {
+      "kind": "expert",
+      "id": "a1-07",
+      "say": "Should you pass Flowers and White Dragons in the Charleston?",
+      "sides": [
+        {
+          "label": "Keep them",
+          "view": "Flowers and White Dragons fit lots of hands, so hold on to them.",
+          "why": "Passing them can also hand a neighbour something useful.",
+          "sources": [
+            "ilovemahj-strategy"
+          ]
+        },
+        {
+          "label": "Pass them if they don't fit",
+          "view": "If they don't fit your plans, let them go like any loner.",
+          "why": "Early on, building your own hand matters more than guarding against neighbours.",
+          "sources": [
+            "sloper-633"
+          ]
+        }
+      ],
+      "dependsOn": "Whether they fit your main plan or your backup."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

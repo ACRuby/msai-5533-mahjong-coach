@@ -1,0 +1,103 @@
+{
+  "id": "adv-when-to-expose",
+  "code": "F1",
+  "title": "When to expose",
+  "summary": "Weigh speed against keeping your plan secret.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "f1-01",
+      "say": "Calling a discard gets you a tile, but showing the group tells everyone your plan."
+    },
+    {
+      "kind": "read",
+      "id": "f1-02",
+      "say": "Shown groups also give away your Jokers: anyone with the real tile can swap for them."
+    },
+    {
+      "kind": "choose",
+      "id": "f1-03",
+      "say": "It's early, and you're 9 away. A discard would finish a three. Call it?",
+      "wall": 90,
+      "options": [
+        {
+          "text": "Let it go",
+          "why": "You're far from mahjong, so showing your plan gives a lot away for one tile."
+        },
+        {
+          "text": "Call it",
+          "why": "This early, one tile isn't worth telling everyone your plan."
+        }
+      ],
+      "answer": 0,
+      "right": "You're far from mahjong, so showing your plan gives a lot away for one tile."
+    },
+    {
+      "kind": "choose",
+      "id": "f1-04",
+      "say": "Now you're 4 away, and a discard would finish a three. Call it?",
+      "wall": 50,
+      "options": [
+        {
+          "text": "Call it",
+          "why": "You're past halfway, so the tile is worth more than the secret."
+        },
+        {
+          "text": "Let it go",
+          "why": "Past halfway, a tile that finishes a group usually beats keeping quiet."
+        }
+      ],
+      "answer": 0,
+      "right": "You're past halfway, so the tile is worth more than the secret."
+    },
+    {
+      "kind": "choose",
+      "id": "f1-05",
+      "say": "You're making Pairs, and a discard would make one of your pairs. Can you call it?",
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "Only if it gives you mahjong",
+          "why": "Pairs is concealed: you can call only the very last tile, for mahjong."
+        },
+        {
+          "text": "Yes, any time",
+          "why": "Concealed hands can't show groups, so only a winning call is allowed."
+        }
+      ],
+      "answer": 0,
+      "right": "Pairs is concealed: you can call only the very last tile, for mahjong.",
+      "rule": "Showing a group tells everyone your plan. Many players wait until they're about halfway to mahjong."
+    },
+    {
+      "kind": "expert",
+      "id": "f1-06",
+      "say": "When should you start showing groups?",
+      "sides": [
+        {
+          "label": "Count your tiles",
+          "view": "Don't rush: wait until you're about halfway to mahjong.",
+          "why": "Showing early tells the table your plan for little gain.",
+          "sources": [
+            "ilovemahj-strategy"
+          ]
+        },
+        {
+          "label": "Watch the clock",
+          "view": "Weigh what you gain against what you show, and call more freely as the wall gets short.",
+          "why": "Late in a hand, speed matters more than secrecy.",
+          "sources": [
+            "mahjong4friends-advanced"
+          ]
+        }
+      ],
+      "dependsOn": "How close you are, and how much time is left. Both matter."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

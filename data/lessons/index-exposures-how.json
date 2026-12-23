@@ -1,0 +1,85 @@
+{
+  "id": "index-exposures-how",
+  "code": "EX2",
+  "title": "Exposures: How it's graded",
+  "summary": "What a call gains, what it costs, and what counts.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "ex2-01",
+      "say": "Every call or pass on a discard you could have used is graded: what calling gains, against what it costs."
+    },
+    {
+      "kind": "read",
+      "id": "ex2-02",
+      "say": "Calling gains you a finished group now, and a jump in turn order."
+    },
+    {
+      "kind": "read",
+      "id": "ex2-03",
+      "say": "Calling also costs: it locks your hand, shows your section, exposes your Jokers and gives up a jokerless double.",
+      "more": "A Joker in a shown group means your hand can't be jokerless, which pays double."
+    },
+    {
+      "kind": "choose",
+      "id": "ex2-04",
+      "say": "When does a call tell the table the most?",
+      "options": [
+        {
+          "text": "Early in the hand",
+          "why": "Early calls tell the table more, for longer."
+        },
+        {
+          "text": "Late in the hand",
+          "why": "Early calls give others more time to use what they learn."
+        }
+      ],
+      "answer": 0,
+      "right": "Early calls tell the table more, for longer."
+    },
+    {
+      "kind": "choose",
+      "id": "ex2-05",
+      "say": "A Joker sits in a group you've shown. What can happen to it?",
+      "options": [
+        {
+          "text": "Anyone with the real tile can swap for it",
+          "why": "Jokers left in shown groups can be taken, which Exposures weighs."
+        },
+        {
+          "text": "Nothing: it's yours",
+          "why": "Anyone holding the real tile can swap it for your Joker on their turn."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers left in shown groups can be taken, which Exposures weighs."
+    },
+    {
+      "kind": "choose",
+      "id": "ex2-06",
+      "say": "You try to call a tile, and the rules turn it down. Does that count?",
+      "options": [
+        {
+          "text": "Yes, as a small cost",
+          "why": "A call the rules turn down costs a little, so be sure before you call."
+        },
+        {
+          "text": "No",
+          "why": "A call the rules turn down is graded too, at a small cost."
+        }
+      ],
+      "answer": 0,
+      "right": "A call the rules turn down costs a little, so be sure before you call."
+    },
+    {
+      "kind": "read",
+      "id": "ex2-07",
+      "say": "Calls that lock you into a hand that later can't be made count against you too.",
+      "rule": "Call when the group you gain is worth what you show."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

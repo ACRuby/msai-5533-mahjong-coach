@@ -1,0 +1,89 @@
+{
+  "id": "dealing",
+  "code": "3.3",
+  "module": 3,
+  "title": "Dealing and racking",
+  "summary": "How everyone gets their tiles, and keeping them hidden.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "deal-01",
+      "say": "Dealing starts at the gap in the wall. Players take four tiles at a time, starting with East."
+    },
+    {
+      "kind": "read",
+      "id": "deal-02",
+      "say": "Everyone takes four tiles, three times round. Then everyone takes one more, and East takes one extra.",
+      "more": "That gives East 14 tiles and everyone else 13."
+    },
+    {
+      "kind": "choose",
+      "id": "deal-03",
+      "say": "How many tiles does South start with?",
+      "options": [
+        {
+          "text": "13",
+          "why": "Only East, the dealer, starts with 14."
+        },
+        {
+          "text": "14",
+          "why": "Only East starts with 14."
+        },
+        {
+          "text": "12",
+          "why": "After three rounds of four, everyone takes one more: 13."
+        }
+      ],
+      "answer": 0,
+      "right": "Only East, the dealer, starts with 14."
+    },
+    {
+      "kind": "read",
+      "id": "deal-04",
+      "say": "Stand your tiles on your rack, facing you, so nobody else can see them.",
+      "more": "In the app, your tiles sit on your rack at the bottom of the table."
+    },
+    {
+      "kind": "sort",
+      "id": "deal-05",
+      "say": "Sorting helps patterns jump out. Tap Sort to tidy this rack.",
+      "tiles": [
+        "8 Bam",
+        "Joker",
+        "2 Dot",
+        "West",
+        "8 Bam",
+        "Flower",
+        "2 Dot",
+        "Green Dragon",
+        "5 Crak",
+        "8 Bam",
+        "2 Dot",
+        "5 Crak",
+        "West"
+      ],
+      "right": "Suits together, then Winds, Dragons, Flowers and Jokers."
+    },
+    {
+      "kind": "choose",
+      "id": "deal-06",
+      "say": "Who can see the tiles on your rack?",
+      "options": [
+        {
+          "text": "Only you",
+          "why": "Your tiles stay hidden until you show a group or declare mahjong."
+        },
+        {
+          "text": "Everyone",
+          "why": "Only the tiles you show, by calling or at mahjong, are seen."
+        }
+      ],
+      "answer": 0,
+      "right": "Your tiles stay hidden until you show a group or declare mahjong.",
+      "rule": "East starts with 14 tiles, everyone else 13. Keep your rack hidden."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

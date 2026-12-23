@@ -1,0 +1,108 @@
+{
+  "id": "adv-discard-clues",
+  "code": "C3",
+  "title": "Clues from discards",
+  "summary": "Weigh what players throw against what they show.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "c3-01",
+      "say": "What players throw is a clue too. But it's a weaker clue than what they show."
+    },
+    {
+      "kind": "choose",
+      "id": "c3-02",
+      "say": "West threw a 5 Bam early on. Does West have no 5 Bams left?",
+      "options": [
+        {
+          "text": "Not necessarily",
+          "why": "West may have had two, or changed plans since."
+        },
+        {
+          "text": "Yes, none left",
+          "why": "One throw doesn't tell you what's still on West's rack."
+        }
+      ],
+      "answer": 0,
+      "right": "West may have had two, or changed plans since."
+    },
+    {
+      "kind": "choose",
+      "id": "c3-03",
+      "say": "West shows four 4 Craks. Is that a strong clue or a weak one?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "4 Crak",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Strong",
+          "why": "A shown group is certain: those tiles are on the table."
+        },
+        {
+          "text": "Weak",
+          "why": "A shown group can't change, so it's as certain as a clue gets."
+        }
+      ],
+      "answer": 0,
+      "right": "A shown group is certain: those tiles are on the table."
+    },
+    {
+      "kind": "choose",
+      "id": "c3-04",
+      "say": "North threw two Dots in a row. Strong clue or weak?",
+      "options": [
+        {
+          "text": "Weak",
+          "why": "It hints that North isn't collecting Dots, but plans can change."
+        },
+        {
+          "text": "Strong",
+          "why": "Two throws are a hint, not proof: North could still hold other Dots."
+        }
+      ],
+      "answer": 0,
+      "right": "It hints that North isn't collecting Dots, but plans can change."
+    },
+    {
+      "kind": "choose",
+      "id": "c3-05",
+      "say": "All four 9 Craks are on the table. Can anyone still collect 9 Craks?",
+      "rows": [
+        {
+          "label": "On the table",
+          "tiles": [
+            "9 Crak",
+            "9 Crak",
+            "9 Crak",
+            "9 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Tiles everyone can see are truly gone, so nobody can collect more."
+        },
+        {
+          "text": "Yes",
+          "why": "There are only four 9 Craks, and all of them are out."
+        }
+      ],
+      "answer": 0,
+      "right": "Tiles everyone can see are truly gone, so nobody can collect more.",
+      "rule": "Discards are hints, not proof. One throw doesn't mean they have none left."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

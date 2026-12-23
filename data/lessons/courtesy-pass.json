@@ -1,0 +1,123 @@
+{
+  "id": "courtesy-pass",
+  "code": "4.4",
+  "module": 4,
+  "title": "The courtesy pass",
+  "summary": "One last, optional swap with the player across.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "courtesy-01",
+      "say": "After the Charleston comes one last, optional swap: the courtesy pass, with the player across from you."
+    },
+    {
+      "kind": "read",
+      "id": "courtesy-02",
+      "say": "You each say how many tiles you'd like to swap: none, one, two or three."
+    },
+    {
+      "kind": "read",
+      "id": "courtesy-03",
+      "say": "You swap the smaller number. If you ask for three and they ask for one, you each pass one."
+    },
+    {
+      "kind": "choose",
+      "id": "courtesy-04",
+      "say": "You ask for two. The player across asks for three. How many do you swap?",
+      "options": [
+        {
+          "text": "Two",
+          "why": "You always swap the smaller number, and two is smaller than three."
+        },
+        {
+          "text": "Three",
+          "why": "Three is what they asked for, but you swap the smaller number."
+        },
+        {
+          "text": "None",
+          "why": "You'd swap none only if one of you asked for none."
+        }
+      ],
+      "answer": 0,
+      "right": "You always swap the smaller number, and two is smaller than three."
+    },
+    {
+      "kind": "choose",
+      "id": "courtesy-05",
+      "say": "Can you pass a Joker in the courtesy pass?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Jokers can never be passed, in any pass."
+        },
+        {
+          "text": "Yes",
+          "why": "Jokers can never be passed, not even in the courtesy pass."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers can never be passed, in any pass."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "courtesy-06",
+      "say": "You'll swap two. Your Craks are building Runs. Tap the two tiles you'd give away.",
+      "tiles": [
+        "2 Crak",
+        "2 Crak",
+        "2 Crak",
+        "3 Crak",
+        "3 Crak",
+        "3 Crak",
+        "4 Crak",
+        "4 Crak",
+        "5 Crak",
+        "5 Crak",
+        "9 Dot",
+        "East",
+        "Joker"
+      ],
+      "answer": [
+        10,
+        11
+      ],
+      "yes": "Yes, the {tile} doesn't help your Craks.",
+      "no": "That {tile} helps your Craks. Keep it.",
+      "whys": {
+        "12": "Never pass a Joker."
+      },
+      "notYet": "There's one more to find. Look again.",
+      "right": "Two loners out, and two chances at better tiles.",
+      "meters": [
+        {
+          "label": "Runs, 2-3-4-5",
+          "hand": "ladder",
+          "pin": {
+            "start": 2
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "courtesy-07",
+      "say": "Do you have to take part in the courtesy pass?",
+      "options": [
+        {
+          "text": "No",
+          "why": "It's optional: ask for none, and nobody swaps with you."
+        },
+        {
+          "text": "Yes",
+          "why": "It's optional, so you can always ask for none."
+        }
+      ],
+      "answer": 0,
+      "right": "It's optional: ask for none, and nobody swaps with you.",
+      "rule": "Courtesy pass: up to three tiles with the player across. Swap the smaller number, never a Joker."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

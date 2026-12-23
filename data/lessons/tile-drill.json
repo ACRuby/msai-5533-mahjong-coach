@@ -1,0 +1,133 @@
+{
+  "id": "tile-drill",
+  "code": "1.5",
+  "module": 1,
+  "title": "What's that tile?",
+  "summary": "A quick drill: find the tile the coach names.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "drill-01",
+      "say": "A quick drill: tap the tile the coach names. Take your time: nothing is timed.",
+      "more": "Easy-read tiles in Menu → Settings make the corners bigger."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-02",
+      "say": "Tap the 7 Crak.",
+      "tiles": [
+        "7 Bam",
+        "7 Crak",
+        "7 Dot",
+        "1 Crak",
+        "Red Dragon"
+      ],
+      "answer": [
+        1
+      ],
+      "yes": "That's it: a 7 in the corner, and the red character for Crak.",
+      "no": "That's the {tile}. Look for a 7 with a character on it.",
+      "right": "A 7 in the corner, and the red character for Crak."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-03",
+      "say": "Tap the 1 Bam.",
+      "tiles": [
+        "1 Dot",
+        "9 Bam",
+        "1 Crak",
+        "Flower",
+        "1 Bam"
+      ],
+      "answer": [
+        4
+      ],
+      "yes": "Yes, the 1 Bam is usually drawn as a bird.",
+      "no": "That's the {tile}. The 1 Bam is usually drawn as a bird.",
+      "right": "The 1 Bam is usually drawn as a bird."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-04",
+      "say": "Tap the White Dragon.",
+      "tiles": [
+        "Joker",
+        "Green Dragon",
+        "Flower",
+        "White Dragon",
+        "1 Dot"
+      ],
+      "answer": [
+        3
+      ],
+      "yes": "Yes, the White Dragon, often called Soap.",
+      "no": "That's the {tile}. Keep looking for the White Dragon.",
+      "right": "The White Dragon, often called Soap."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-05",
+      "say": "Tap the Dragon that goes with Craks.",
+      "tiles": [
+        "Green Dragon",
+        "5 Crak",
+        "White Dragon",
+        "Red Dragon"
+      ],
+      "answer": [
+        3
+      ],
+      "yes": "Yes: Red goes with Craks.",
+      "no": "That's the {tile}. Red goes with Craks, Green with Bams, White with Dots.",
+      "right": "Red goes with Craks."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-06",
+      "say": "Tap the North.",
+      "tiles": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "answer": [
+        3
+      ],
+      "yes": "That's North.",
+      "no": "That's the {tile}. Look for N in the corner.",
+      "right": "That's North."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "drill-07",
+      "say": "Tap every Flower.",
+      "tiles": [
+        "Flower",
+        "Joker",
+        "Flower",
+        "1 Bam",
+        "Flower"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "yes": "Yes, a Flower.",
+      "no": "That's the {tile}, not a Flower.",
+      "notYet": "There are still {n} Flowers to find. Look again.",
+      "right": "Three Flowers. Any two Flowers count as the same tile."
+    },
+    {
+      "kind": "read",
+      "id": "drill-08",
+      "say": "Well spotted. The corners help most: a number for suits, a letter for Winds.",
+      "rule": "Read the corner: a number for suits, a letter for Winds."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

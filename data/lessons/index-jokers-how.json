@@ -1,0 +1,92 @@
+{
+  "id": "index-jokers-how",
+  "code": "JP2",
+  "title": "Joker play: How it's graded",
+  "summary": "Which Joker choices count, and when throwing one is free.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "jp2-01",
+      "say": "Joker play grades every Joker swap, and every swap you could have made but didn't."
+    },
+    {
+      "kind": "read",
+      "id": "jp2-02",
+      "say": "It also grades every Joker you throw, where your Jokers go, and whether to go for a jokerless hand."
+    },
+    {
+      "kind": "choose",
+      "id": "jp2-03",
+      "say": "Your best hand is all singles and pairs. Does throwing a Joker cost you?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Jokers can't go in singles or pairs, so that hand has no use for one."
+        },
+        {
+          "text": "Yes",
+          "why": "A Joker can't be used in a singles-and-pairs hand, so throwing it costs nothing."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers can't go in singles or pairs, so that hand has no use for one."
+    },
+    {
+      "kind": "choose",
+      "id": "jp2-04",
+      "say": "When else does throwing a Joker cost you nothing?",
+      "options": [
+        {
+          "text": "When it stops you handing someone mahjong",
+          "why": "Throwing a Joker instead of someone's winning tile costs nothing."
+        },
+        {
+          "text": "Whenever you like",
+          "why": "A Joker is valuable: throwing one costs you, unless your hand can't use it or it keeps you safe."
+        }
+      ],
+      "answer": 0,
+      "right": "Throwing a Joker instead of someone's winning tile costs nothing.",
+      "more": "Breaking up a hand that couldn't win, or had little chance, is free too."
+    },
+    {
+      "kind": "choose",
+      "id": "jp2-05",
+      "say": "You swap for a Joker you don't need, and it leaves another player's hand jokerless. Does that count?",
+      "options": [
+        {
+          "text": "Yes, against you",
+          "why": "If they win, a jokerless hand pays double, so a Joker you didn't need can cost you."
+        },
+        {
+          "text": "No",
+          "why": "Leaving an opponent jokerless for a Joker you didn't need counts against you."
+        }
+      ],
+      "answer": 0,
+      "right": "If they win, a jokerless hand pays double, so a Joker you didn't need can cost you."
+    },
+    {
+      "kind": "choose",
+      "id": "jp2-06",
+      "say": "You go for a jokerless hand and don't win. Can that still be the right choice?",
+      "options": [
+        {
+          "text": "Yes, if it was realistic and worth it",
+          "why": "The choice is graded, whether or not the win came."
+        },
+        {
+          "text": "No, only a win counts",
+          "why": "The choice counts, not the result: a realistic jokerless try counts without the win."
+        }
+      ],
+      "answer": 0,
+      "right": "The choice is graded, whether or not the win came.",
+      "rule": "Keep Jokers for groups of 3 or more. Throw one only when your hand can't use it or it keeps you safe."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

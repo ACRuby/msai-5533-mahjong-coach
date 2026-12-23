@@ -1,0 +1,409 @@
+{
+  "id": "guided-hand-4",
+  "code": "GH4",
+  "track": "guided",
+  "module": 6,
+  "audience": "admin",
+  "title": "Defence: holding the tile your neighbour needs",
+  "summary": "Read what another player shows, and keep the tile they need.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "gh4-01-rewind",
+      "say": "Let's go back to just after you showed your 3s. Same hand, but this time, watch the other players too.",
+      "more": "You're one tile away from Runs.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "gh4-02-north",
+      "say": "North has shown three groups: three Flowers, four 5 Bams and four 5 Craks.",
+      "more": "What players show is a big clue to the hand they're making.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        },
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh4-03-which-hand",
+      "say": "Which hand on the card is North making?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "line": "practice/echo",
+          "why": "Three Flowers and four 5s in two suits are how Like numbers starts."
+        },
+        {
+          "line": "practice/ladder",
+          "why": "Runs has no Flowers, and its numbers go up in a row."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers needs six Flowers and numbers in one suit."
+        }
+      ],
+      "answer": 0,
+      "right": "Three Flowers and four 5s in two suits are how Like numbers starts."
+    },
+    {
+      "kind": "choose",
+      "id": "gh4-04-needs",
+      "say": "What does North still need?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/echo"
+      ],
+      "options": [
+        {
+          "text": "Red or Green Dragons",
+          "why": "Like numbers ends with the Dragon of one of its suits: Red for Craks, Green for Bams."
+        },
+        {
+          "text": "White Dragons",
+          "why": "White goes with Dots, and North shows no Dots."
+        },
+        {
+          "text": "5 Dots",
+          "why": "Like numbers uses just two suits, and North already shows both."
+        }
+      ],
+      "answer": 0,
+      "right": "Like numbers ends with the Dragon of one of its suits: Red for Craks, Green for Bams.",
+      "rule": "Tiles another player needs to win are hot."
+    },
+    {
+      "kind": "read",
+      "id": "gh4-05-draw",
+      "say": "Your turn. You draw a Green Dragon.",
+      "more": "It's no use to Runs. But North might need it.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Green Dragon",
+        "Joker"
+      ],
+      "glow": [
+        9
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        },
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh4-06-hold",
+      "say": "Do you throw the Green Dragon?",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Green Dragon",
+        "Joker"
+      ],
+      "glow": [
+        9
+      ],
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "No, keep it and throw something else",
+          "why": "If North needs Green Dragons, your throw could hand North the game."
+        },
+        {
+          "text": "Yes, it doesn't help me",
+          "why": "It may not help you, but it could be exactly what North needs to win."
+        }
+      ],
+      "answer": 0,
+      "right": "If North needs Green Dragons, your throw could hand North the game.",
+      "rule": "Hold a hot tile, even if it costs you a step."
+    },
+    {
+      "kind": "choose",
+      "id": "gh4-07-safe",
+      "say": "So which tile do you throw instead?",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Green Dragon",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        },
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "A 5 Dot",
+          "why": "North can't use Dots, and a Joker or the last 5 Dot can fill its place."
+        },
+        {
+          "text": "A 6 Dot",
+          "why": "Your 6s need five, so throwing one makes them much harder."
+        },
+        {
+          "text": "Your Joker",
+          "why": "Never throw a Joker: it's your most useful tile."
+        }
+      ],
+      "answer": 0,
+      "right": "North can't use Dots, and a Joker or the last 5 Dot can fill its place."
+    },
+    {
+      "kind": "read",
+      "id": "gh4-08-cost",
+      "say": "Now you're two away instead of one. That's the price of safety.",
+      "more": "You keep the Green Dragon until North can no longer win with it.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Green Dragon",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "gh4-09-end",
+      "say": "The wall runs out and nobody wins: a wall game, so nobody pays. North never got the Dragon.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Green Dragon",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        },
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "gh4-10-recap",
+      "say": "You've played good defence. Here's what you did:",
+      "bullets": [
+        "Watch what the other players show.",
+        "Work out what they still need: those tiles are hot.",
+        "Hold a hot tile, even if it costs you a step.",
+        "Not helping someone else win can beat chasing your own hand."
+      ],
+      "more": "That's all four Guided Hands: one deal, from the first tile to the last."
+    }
+  ]
+}

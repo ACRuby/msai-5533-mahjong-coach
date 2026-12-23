@@ -1,0 +1,148 @@
+{
+  "id": "adv-hot-tiles",
+  "code": "C2",
+  "title": "Hot tiles",
+  "summary": "Name the tiles another player needs.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "c2-01",
+      "say": "Once you know a player's hand, the tiles they still need are hot. Throwing one could hand them the win."
+    },
+    {
+      "kind": "read",
+      "id": "c2-02",
+      "say": "South shows three 7 Dots and three 8 Dots.",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "7 Dot",
+            "7 Dot",
+            "7 Dot",
+            "8 Dot",
+            "8 Dot",
+            "8 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "c2-03",
+      "say": "Which hand is South making?",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "7 Dot",
+            "7 Dot",
+            "7 Dot",
+            "8 Dot",
+            "8 Dot",
+            "8 Dot"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "Two threes of numbers in a row, in one suit, are the start of Runs."
+        },
+        {
+          "line": "practice/odd-trio",
+          "why": "Odds uses odd numbers in three suits, and 8 is even."
+        },
+        {
+          "line": "practice/echo",
+          "why": "Like numbers has groups of four, not three."
+        }
+      ],
+      "answer": 0,
+      "right": "Two threes of numbers in a row, in one suit, are the start of Runs."
+    },
+    {
+      "kind": "choose",
+      "id": "c2-04",
+      "say": "Which numbers does South still need?",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "7 Dot",
+            "7 Dot",
+            "7 Dot",
+            "8 Dot",
+            "8 Dot",
+            "8 Dot"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/ladder"
+      ],
+      "options": [
+        {
+          "text": "6s and 9s, in Dots",
+          "why": "South's threes are 7s and 8s, so the five must be 9s: the run is 6 to 9."
+        },
+        {
+          "text": "5s and 6s, in Dots",
+          "why": "The 8s are a three, not a five, so the run can't end at 8."
+        }
+      ],
+      "answer": 0,
+      "right": "South's threes are 7s and 8s, so the five must be 9s: the run is 6 to 9."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "c2-05",
+      "say": "Tap the hot tiles on your rack: the ones South needs.",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "7 Dot",
+            "7 Dot",
+            "7 Dot",
+            "8 Dot",
+            "8 Dot",
+            "8 Dot"
+          ]
+        }
+      ],
+      "tiles": [
+        "6 Dot",
+        "9 Dot",
+        "2 Bam",
+        "2 Bam",
+        "2 Bam",
+        "3 Bam",
+        "3 Bam",
+        "3 Bam",
+        "4 Bam",
+        "4 Bam",
+        "North",
+        "9 Crak",
+        "Joker"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "yes": "Yes, South's Runs needs the {tile}.",
+      "no": "South can't use the {tile}.",
+      "whys": {
+        "11": "South's run is in Dots, so a 9 Crak can't help.",
+        "12": "A thrown Joker can't be picked up, so it can't hand South the win."
+      },
+      "notYet": "There's still a hot tile. Look again.",
+      "right": "Hold on to your 6 Dot and 9 Dot while South is close.",
+      "rule": "Two shown groups usually tell you the hand. The tiles that player still needs are hot: don't throw them."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

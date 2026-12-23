@@ -1,0 +1,153 @@
+{
+  "id": "index-reading-improve",
+  "code": "TR3",
+  "title": "Table reading: How to raise it",
+  "summary": "Practise counting what's gone.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "tr3-01",
+      "say": "Every number, Wind and Dragon tile comes in four copies. Count what's thrown and shown to know what's left."
+    },
+    {
+      "kind": "choose",
+      "id": "tr3-02",
+      "say": "You're going for Pairs in Dots and hold one 6 Dot. The other three are thrown. Can Pairs in Dots still be made?",
+      "rows": [
+        {
+          "label": "Thrown",
+          "tiles": [
+            "6 Dot",
+            "6 Dot",
+            "6 Dot"
+          ]
+        }
+      ],
+      "tiles": [
+        "6 Dot"
+      ],
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Every Pairs in Dots has a pair of 6s, no 6 Dot is left, and Jokers can't make pairs."
+        },
+        {
+          "text": "Yes",
+          "why": "Six numbers in a row in Dots always include 6, and you can't get a second 6 Dot."
+        }
+      ],
+      "answer": 0,
+      "right": "Every Pairs in Dots has a pair of 6s, no 6 Dot is left, and Jokers can't make pairs."
+    },
+    {
+      "kind": "choose",
+      "id": "tr3-03",
+      "say": "Same hand, but only two 6 Dots are thrown. Can Pairs in Dots still be made?",
+      "rows": [
+        {
+          "label": "Thrown",
+          "tiles": [
+            "6 Dot",
+            "6 Dot"
+          ]
+        }
+      ],
+      "tiles": [
+        "6 Dot"
+      ],
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "Yes",
+          "why": "One 6 Dot is still out there, so the pair can still be made."
+        },
+        {
+          "text": "No",
+          "why": "Giving up now would be a false alarm: one 6 Dot is still out there."
+        }
+      ],
+      "answer": 0,
+      "right": "One 6 Dot is still out there, so the pair can still be made."
+    },
+    {
+      "kind": "choose",
+      "id": "tr3-04",
+      "say": "West shows three Flowers and five 3 Craks. Can West's hand still be made?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "3 Crak",
+            "3 Crak",
+            "3 Crak",
+            "3 Crak",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "No, it's dead",
+          "why": "No hand on the practice card has three Flowers and a group of five numbers."
+        },
+        {
+          "text": "Yes",
+          "why": "Three Flowers and five of a number never meet in one hand on this card."
+        }
+      ],
+      "answer": 0,
+      "right": "No hand on the practice card has three Flowers and a group of five numbers."
+    },
+    {
+      "kind": "choose",
+      "id": "tr3-05",
+      "say": "So what do you do about West's hand?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "3 Crak",
+            "3 Crak",
+            "3 Crak",
+            "3 Crak",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Call it dead",
+          "why": "A visibly dead hand that nobody calls costs everyone who saw it a small miss."
+        },
+        {
+          "text": "Say nothing",
+          "why": "Not calling a dead hand you can see costs a small miss in Table reading."
+        }
+      ],
+      "answer": 0,
+      "right": "A visibly dead hand that nobody calls costs everyone who saw it a small miss.",
+      "more": "In a game, use Call a hand dead… under the table."
+    },
+    {
+      "kind": "read",
+      "id": "tr3-06",
+      "say": "A hand is dead only when every version of it is. Check them all before you give up or call.",
+      "rule": "Count copies before you chase. A hand is dead only when no version of it can be made."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

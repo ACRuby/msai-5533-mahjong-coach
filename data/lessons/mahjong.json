@@ -1,0 +1,81 @@
+{
+  "id": "mahjong",
+  "number": 7,
+  "track": "core",
+  "module": 5,
+  "title": "Declaring mahjong",
+  "summary": "Finishing a hand and showing it.",
+  "status": "draft",
+  "table": {
+    "skipCharleston": true,
+    "you": [
+      "2 Dot",
+      "2 Dot",
+      "2 Dot",
+      "3 Dot",
+      "3 Dot",
+      "3 Dot",
+      "4 Dot",
+      "4 Dot",
+      "4 Dot",
+      "5 Dot",
+      "5 Dot",
+      "5 Dot",
+      "Joker",
+      "North"
+    ],
+    "draws": [
+      "9 Bam",
+      "1 Crak",
+      "West",
+      "5 Dot",
+      "8 Crak",
+      "7 Bam",
+      "South"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "mahjong-01",
+      "say": "You win when all 14 of your tiles make a hand on the card. That's mahjong.",
+      "more": "You can finish with a tile you draw, or by calling a discard. Either way, you show your hand."
+    },
+    {
+      "kind": "table",
+      "id": "mahjong-02",
+      "say": "You're one tile from 222 333 444 55555 in Dots. First, discard the tile that doesn't belong.",
+      "more": "The Joker stays: it's one of your five 5s.",
+      "glowMine": [
+        "North"
+      ],
+      "right": "Discarded. Now you need one more 5 Dot.",
+      "stuck": {
+        "say": "That tile was part of your hand, so it can't be finished now."
+      }
+    },
+    {
+      "kind": "table",
+      "id": "mahjong-03",
+      "say": "Let the others play. Pass on their discards.",
+      "right": "You drew the 5 Dot. That's mahjong."
+    },
+    {
+      "kind": "table",
+      "id": "mahjong-04",
+      "say": "Declare it: press Mahjong!, line your tiles up in the card's order, then press Expose and declare.",
+      "more": "Sort by number puts them in order here: 2s, 3s, 4s, then the 5s with the Joker. The card writes this hand as 111 222 333 44444: any four numbers in a row, in one suit.",
+      "right": "That's mahjong. You drew the winning tile yourself, so all three players pay you double.",
+      "stuck": {
+        "say": "That chance has gone: a win is declared before you discard, with the tiles lined up in the card's order."
+      }
+    },
+    {
+      "kind": "read",
+      "id": "mahjong-05",
+      "say": "If the tiles you show don't make a hand on the card, in that order, it's a false mahjong and your hand is dead.",
+      "more": "It stays dead for the rest of that hand, so line your tiles up carefully before you expose them.",
+      "rule": "Line your tiles up in the card's order before you show them."
+    }
+  ]
+}

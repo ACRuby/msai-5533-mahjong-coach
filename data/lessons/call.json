@@ -1,0 +1,93 @@
+{
+  "id": "call",
+  "number": 6,
+  "track": "core",
+  "module": 5,
+  "title": "Calling a discard",
+  "summary": "Taking another player's discard to expose a group.",
+  "status": "draft",
+  "table": {
+    "skipCharleston": true,
+    "you": [
+      "5 Bam",
+      "5 Bam",
+      "6 Bam",
+      "6 Bam",
+      "7 Bam",
+      "7 Bam",
+      "7 Bam",
+      "8 Bam",
+      "8 Bam",
+      "8 Bam",
+      "North",
+      "Flower",
+      "1 Dot",
+      "2 Dot"
+    ],
+    "draws": [
+      "5 Bam",
+      "9 Crak",
+      "West",
+      "3 Crak",
+      "4 Dot",
+      "6 Crak",
+      "1 Crak"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "call-01",
+      "say": "When another player discards a tile you need, you can call it: take it, and show the group it completes.",
+      "more": "You can call to make a pung, kong, quint or sextet (Jokers welcome). A pair or a single can only be called to finish mahjong."
+    },
+    {
+      "kind": "table",
+      "id": "call-02",
+      "say": "First, discard a tile you don't need.",
+      "more": "Your Bams are building toward 555 666 777 88888. The glowing tiles don't help.",
+      "glowMine": [
+        "North",
+        "Flower",
+        "1 Dot",
+        "2 Dot"
+      ],
+      "right": "Discarded. Watch South.",
+      "stuck": {
+        "say": "That was one of your 5 Bams. You'll need both in a moment."
+      }
+    },
+    {
+      "kind": "table",
+      "id": "call-03",
+      "say": "South is about to discard a 5 Bam. You hold two, so call it.",
+      "more": "Press Call (play waits for you), choose your two 5 Bams, then press Call again.",
+      "glowMine": [
+        "5 Bam"
+      ],
+      "right": "Called. Your three 5 Bams are on the table for everyone to see.",
+      "stuck": {
+        "say": "The 5 Bam went by without a call."
+      }
+    },
+    {
+      "kind": "table",
+      "id": "call-04",
+      "say": "After a call, you discard. Play then goes on to your right.",
+      "glowMine": [
+        "North",
+        "Flower",
+        "1 Dot",
+        "2 Dot"
+      ],
+      "right": "Play goes on from you."
+    },
+    {
+      "kind": "read",
+      "id": "call-05",
+      "say": "Remember: nobody can call a discarded Joker, and with a concealed hand (marked C) you may only call the last tile, for mahjong.",
+      "more": "Next: declaring mahjong.",
+      "rule": "Call a discard to finish a group of three or more, or to win."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "index-finishing-how",
+  "code": "FI2",
+  "title": "Finishing: How it's graded",
+  "summary": "What a missed win costs, and why Finishing holds your index steady.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "fi2-01",
+      "say": "Finishing grades every chance to declare mahjong, on a discard or your own draw, whether you took it or not."
+    },
+    {
+      "kind": "read",
+      "id": "fi2-02",
+      "say": "A missed win is a large loss, sized by what the win was worth."
+    },
+    {
+      "kind": "choose",
+      "id": "fi2-03",
+      "say": "Which costs more in Finishing: missing a win worth 25, or one worth 50?",
+      "options": [
+        {
+          "text": "The one worth 50",
+          "why": "A missed win costs what it was worth, so a bigger win costs more."
+        },
+        {
+          "text": "They cost the same",
+          "why": "A missed win is sized by the hand's value, so missing 50 costs more than 25."
+        }
+      ],
+      "answer": 0,
+      "right": "A missed win costs what it was worth, so a bigger win costs more."
+    },
+    {
+      "kind": "choose",
+      "id": "fi2-04",
+      "say": "Your tiles fit two hands, and you declare the one that pays less. Does it count?",
+      "options": [
+        {
+          "text": "Yes, it costs the difference",
+          "why": "Declaring a lower-paying hand costs the difference between the two."
+        },
+        {
+          "text": "No, a win is a win",
+          "why": "Declaring the lower-paying hand costs the difference in Finishing."
+        }
+      ],
+      "answer": 0,
+      "right": "Declaring a lower-paying hand costs the difference between the two."
+    },
+    {
+      "kind": "read",
+      "id": "fi2-05",
+      "say": "A false mahjong counts here too, on top of the dead hand the rules already give you."
+    },
+    {
+      "kind": "read",
+      "id": "fi2-06",
+      "say": "For now, typical Finishing is 100 at every level. Claiming every win holds your index steady; each miss pulls it down.",
+      "more": "So Finishing can't raise your index, only hold it, until real games show what's typical.",
+      "rule": "Check for mahjong on every draw and every discard, and declare the hand that pays the most."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

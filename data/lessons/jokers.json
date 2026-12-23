@@ -1,0 +1,190 @@
+{
+  "id": "jokers",
+  "number": 3,
+  "track": "core",
+  "module": 1,
+  "title": "Jokers",
+  "summary": "Where a Joker can stand in, and where it can't.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "jokers-01",
+      "say": "There are 8 Jokers. A Joker can stand in for any tile, but only in a group of three or more.",
+      "more": "That's a pung (3 of a kind), a kong (4), a quint (5) or a sextet (6). Here a Joker makes a pung of 5 Bams.",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "Joker"
+      ],
+      "glow": [
+        2
+      ],
+      "rule": "Jokers only join groups of three or more."
+    },
+    {
+      "kind": "read",
+      "id": "jokers-02",
+      "say": "A Joker can never be part of a pair or a single tile.",
+      "more": "A pair of 5 Bams must be two real 5 Bams.",
+      "tiles": [
+        "5 Bam",
+        "5 Bam"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "jokers-03",
+      "say": "These two are meant to be a pair of Flowers. Do they count?",
+      "tiles": [
+        "Flower",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Yes: the Joker counts as a Flower",
+          "why": "A Joker can't be part of a pair, so this isn't a pair of Flowers."
+        },
+        {
+          "text": "No: they don't make a pair",
+          "why": "A pair needs two real tiles, so a Joker can't be part of one."
+        }
+      ],
+      "answer": 1,
+      "right": "A pair needs two real tiles, so a Joker can't be part of one."
+    },
+    {
+      "kind": "choose",
+      "id": "jokers-04",
+      "say": "Which of these groups can use a Joker?",
+      "options": [
+        {
+          "text": "A pair, like 11",
+          "why": "A pair needs two real tiles."
+        },
+        {
+          "text": "A single tile, like the 0 in 2026",
+          "why": "A single must be a real tile."
+        },
+        {
+          "text": "A kong, like 1111",
+          "why": "A kong is four tiles, so a Joker can stand in."
+        }
+      ],
+      "answer": 2,
+      "right": "A kong is four tiles, so a Joker can stand in."
+    },
+    {
+      "kind": "read",
+      "id": "jokers-05",
+      "say": "Jokers make big groups possible. There are only four of each tile, so a quint or a sextet always needs Jokers.",
+      "tiles": [
+        "7 Dot",
+        "7 Dot",
+        "7 Dot",
+        "7 Dot",
+        "Joker"
+      ],
+      "glow": [
+        4
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "jokers-06",
+      "say": "Which hand do these tiles make?",
+      "more": "Three Jokers are standing in. Work out where each one goes.",
+      "tiles": [
+        "1 Crak",
+        "1 Crak",
+        "1 Crak",
+        "2 Crak",
+        "2 Crak",
+        "Joker",
+        "3 Crak",
+        "3 Crak",
+        "3 Crak",
+        "4 Crak",
+        "4 Crak",
+        "4 Crak",
+        "Joker",
+        "Joker"
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "111 222 333 44444 in Craks: one Joker finishes the 2s, and two make the quint of 4s."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "Pairs is all pairs, and Jokers can't be in pairs."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers needs six Flowers, and these tiles have none."
+        }
+      ],
+      "answer": 0,
+      "right": "111 222 333 44444 in Craks: one Joker finishes the 2s, and two make the quint of 4s."
+    },
+    {
+      "kind": "read",
+      "id": "jokers-07",
+      "say": "A Joker you discard is dead: nobody can call it, not even for mahjong.",
+      "more": "Think twice before throwing one away.",
+      "tiles": [
+        "Joker"
+      ],
+      "rule": "A thrown Joker is dead: nobody can pick it up."
+    },
+    {
+      "kind": "read",
+      "id": "jokers-08",
+      "say": "Joker swap: on your turn, before you discard, trade a real tile for a Joker in anyone's exposed group, if the Joker stands for it.",
+      "more": "Here a Joker stands in for a 6 Crak in a pung. Holding the real 6 Crak, you could swap it for the Joker. Lesson 8 practises this at the table.",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "6 Crak",
+            "6 Crak",
+            "Joker"
+          ]
+        },
+        {
+          "label": "You hold",
+          "tiles": [
+            "6 Crak"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "jokers-09",
+      "say": "A winning hand with no Jokers at all…",
+      "options": [
+        {
+          "text": "…is paid double",
+          "why": "No Jokers doubles every payment, except for hands made only of singles and pairs."
+        },
+        {
+          "text": "…is paid the same",
+          "why": "Winning without Jokers is harder, so it's paid more."
+        },
+        {
+          "text": "…is paid half",
+          "why": "Winning without Jokers is harder, so it's paid more, not less."
+        }
+      ],
+      "answer": 0,
+      "right": "No Jokers doubles every payment, except for hands made only of singles and pairs."
+    },
+    {
+      "kind": "read",
+      "id": "jokers-10",
+      "say": "Jokers join groups of three or more, never pairs or singles. A thrown Joker is dead. You can swap for one. No Jokers pays double.",
+      "more": "Next: the Charleston, on a real table."
+    }
+  ]
+}

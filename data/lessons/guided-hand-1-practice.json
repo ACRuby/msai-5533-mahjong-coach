@@ -1,0 +1,132 @@
+{
+  "id": "guided-hand-1-practice",
+  "code": "GH1 practice",
+  "track": "guided",
+  "module": 2,
+  "audience": "admin",
+  "title": "Try one yourself",
+  "summary": "Pick a main plan, a backup and your loners on a new deal, with less help.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "choose",
+      "id": "gh1p-01-main",
+      "say": "Your turn. Look at your tiles and tap the hand you'd build.",
+      "more": "Stuck? Show me gives you the answer and why.",
+      "tiles": [
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Crak",
+        "West",
+        "Green Dragon",
+        "Green Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "8 of your tiles fit Runs, 4-5-6-7 in Bams, so you're 6 away."
+        },
+        {
+          "line": "practice/echo",
+          "why": "It's 7 away, and Runs is just one tile closer."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "Remember, your Joker can't help with Pairs, and it's 8 away."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "You only have one Flower and not enough of two numbers in a row: 8 away."
+        }
+      ],
+      "answer": 0,
+      "right": "8 of your tiles fit Runs, 4-5-6-7 in Bams, so you're 6 away."
+    },
+    {
+      "kind": "choose",
+      "id": "gh1p-02-backup",
+      "say": "Now pick a backup.",
+      "tiles": [
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Crak",
+        "West",
+        "Green Dragon",
+        "Green Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "options": [
+        {
+          "line": "practice/echo",
+          "why": "Like numbers shares your 4s or 6s and your Joker, and uses your Flower and Green Dragons.",
+          "glow": [
+            0,
+            1,
+            2,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "line": "practice/stairs",
+          "why": "It needs a different shape, and your Joker can't help."
+        },
+        {
+          "line": "practice/compass",
+          "why": "You only have one Wind, so it's 11 tiles away."
+        }
+      ],
+      "answer": 0,
+      "right": "Like numbers shares your 4s or 6s and your Joker, and uses your Flower and Green Dragons."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh1p-03-loners",
+      "say": "Last one: find your loners.",
+      "tiles": [
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Crak",
+        "West",
+        "Green Dragon",
+        "Green Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        7,
+        8
+      ],
+      "yes": "Yes, the {tile} doesn't help either plan.",
+      "no": "That {tile} helps one of your plans.",
+      "whys": {
+        "9": "The Green Dragon helps Like numbers, your backup.",
+        "10": "The Green Dragon helps Like numbers, your backup.",
+        "11": "The Flower helps Like numbers, your backup.",
+        "12": "Your Joker helps both plans. Keep it."
+      },
+      "notYet": "There are still loners hiding: {n} to go. Look again.",
+      "right": "Only two loners this time. That's a good deal."
+    }
+  ]
+}

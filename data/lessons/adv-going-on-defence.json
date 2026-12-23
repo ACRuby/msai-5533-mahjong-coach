@@ -1,0 +1,119 @@
+{
+  "id": "adv-going-on-defence",
+  "code": "E2",
+  "title": "Going on defence",
+  "summary": "Know when to stop chasing your hand.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "e2-01",
+      "say": "Sometimes the best move is to stop chasing a win, and make sure nobody wins off you."
+    },
+    {
+      "kind": "read",
+      "id": "e2-02",
+      "say": "Playing safe means throwing tiles others are unlikely to want: tiles already thrown, or that fit nobody's shown groups."
+    },
+    {
+      "kind": "choose",
+      "id": "e2-03",
+      "say": "60 tiles left, and you're 3 away. Keep going or play safe?",
+      "wall": 60,
+      "options": [
+        {
+          "text": "Keep going",
+          "why": "About 15 turns to find 3 tiles: plenty of time."
+        },
+        {
+          "text": "Play safe",
+          "why": "With about 15 turns left and only 3 to go, it's too early to stop."
+        }
+      ],
+      "answer": 0,
+      "right": "About 15 turns to find 3 tiles: plenty of time."
+    },
+    {
+      "kind": "choose",
+      "id": "e2-04",
+      "say": "16 tiles left, and you're 4 away. Keep going or play safe?",
+      "wall": 16,
+      "options": [
+        {
+          "text": "Play safe",
+          "why": "About 4 turns to find 4 tiles is unlikely, so protect the table."
+        },
+        {
+          "text": "Keep going",
+          "why": "Four tiles in about four turns almost never happens."
+        }
+      ],
+      "answer": 0,
+      "right": "About 4 turns to find 4 tiles is unlikely, so protect the table."
+    },
+    {
+      "kind": "choose",
+      "id": "e2-05",
+      "say": "12 tiles left, and you're 1 away. Keep going or play safe?",
+      "wall": 12,
+      "options": [
+        {
+          "text": "Keep going",
+          "why": "One tile away is worth chasing, even this late."
+        },
+        {
+          "text": "Play safe",
+          "why": "You only need one tile, and about 3 turns are left."
+        }
+      ],
+      "answer": 0,
+      "right": "One tile away is worth chasing, even this late."
+    },
+    {
+      "kind": "choose",
+      "id": "e2-06",
+      "say": "You're playing safe. South shows Bams. Which tile do you throw?",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "2 Bam",
+            "2 Bam",
+            "2 Bam",
+            "3 Bam",
+            "3 Bam",
+            "3 Bam"
+          ]
+        },
+        {
+          "label": "Thrown",
+          "tiles": [
+            "Red Dragon",
+            "Red Dragon",
+            "9 Dot"
+          ]
+        }
+      ],
+      "tiles": [
+        "Red Dragon",
+        "4 Bam"
+      ],
+      "options": [
+        {
+          "text": "The Red Dragon",
+          "why": "Two are already thrown, and South's Bams don't need it."
+        },
+        {
+          "text": "The 4 Bam",
+          "why": "South shows 2s and 3s in Bams, so a 4 Bam could be just what South needs."
+        }
+      ],
+      "answer": 0,
+      "right": "Two are already thrown, and South's Bams don't need it.",
+      "rule": "Near the end, if you're still far away, stop chasing. Throw only safe tiles."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

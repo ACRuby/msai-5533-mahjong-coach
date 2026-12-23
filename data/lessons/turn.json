@@ -1,0 +1,84 @@
+{
+  "id": "turn",
+  "number": 5,
+  "track": "core",
+  "module": 5,
+  "title": "Your turn",
+  "summary": "Drawing and discarding, around the table.",
+  "status": "draft",
+  "table": {
+    "skipCharleston": true,
+    "you": [
+      "1 Crak",
+      "1 Crak",
+      "1 Crak",
+      "2 Crak",
+      "2 Crak",
+      "3 Crak",
+      "3 Crak",
+      "3 Crak",
+      "4 Crak",
+      "4 Crak",
+      "South",
+      "Flower",
+      "7 Dot",
+      "Green Dragon"
+    ],
+    "draws": [
+      "9 Bam",
+      "8 Dot",
+      "East",
+      "2 Crak",
+      "1 Bam",
+      "6 Dot",
+      "Red Dragon"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "turn-01",
+      "say": "Play goes around the table to the right: East, South, West, North. On your turn you draw a tile from the wall, then discard one.",
+      "more": "As the dealer you start with 14 tiles, so your first turn is only a discard."
+    },
+    {
+      "kind": "table",
+      "id": "turn-02",
+      "say": "Discard a tile you don't need: choose it, then press Discard below.",
+      "more": "Your Craks are building toward 111 222 333 44444. The glowing tiles don't help.",
+      "glowMine": [
+        "South",
+        "Flower",
+        "7 Dot",
+        "Green Dragon"
+      ],
+      "right": "Discarded. Now the others take their turns."
+    },
+    {
+      "kind": "table",
+      "id": "turn-03",
+      "say": "Watch the others play. After each discard you may call it or pass.",
+      "more": "You don't need these tiles, so press Pass, or let the time bar run out.",
+      "right": "Your turn again. The tile you drew has a blue ring and a New tag."
+    },
+    {
+      "kind": "table",
+      "id": "turn-04",
+      "say": "You drew the 2 Crak, which fits your Craks. Keep it, and discard something else.",
+      "glowMine": [
+        "South",
+        "Flower",
+        "7 Dot",
+        "Green Dragon"
+      ],
+      "right": "That's a turn: draw, keep what helps, throw what doesn't."
+    },
+    {
+      "kind": "read",
+      "id": "turn-05",
+      "say": "That's how every turn goes: draw one, discard one.",
+      "more": "Next: calling a tile someone else discards.",
+      "rule": "Every turn: draw one tile, then throw one."
+    }
+  ]
+}

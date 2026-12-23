@@ -1,0 +1,135 @@
+{
+  "id": "adv-turns-left",
+  "code": "E1",
+  "title": "Turns left",
+  "summary": "Estimate how many turns you have.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "e1-01",
+      "say": "The wall is a clock. Every tile drawn is one turn for someone.",
+      "wall": 99
+    },
+    {
+      "kind": "read",
+      "id": "e1-02",
+      "say": "Four players share the wall, so divide by four. That's about how many turns you each have."
+    },
+    {
+      "kind": "choose",
+      "id": "e1-03",
+      "say": "The wall has 40 tiles left. About how many turns do you have?",
+      "wall": 40,
+      "options": [
+        {
+          "text": "About 10",
+          "why": "40 tiles shared by four players is about 10 turns each."
+        },
+        {
+          "text": "About 40",
+          "why": "Those 40 tiles are shared by four players."
+        },
+        {
+          "text": "About 4",
+          "why": "Divide 40 by four players: about 10."
+        }
+      ],
+      "answer": 0,
+      "right": "40 tiles shared by four players is about 10 turns each."
+    },
+    {
+      "kind": "choose",
+      "id": "e1-04",
+      "say": "12 tiles are left, and you're 5 away. Are you likely to win?",
+      "wall": 12,
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "meters": [
+        {
+          "label": "Runs",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Not likely",
+          "why": "About 3 turns left, and you need 5 tiles: a long shot."
+        },
+        {
+          "text": "Yes, easily",
+          "why": "You'd need 5 tiles in about 3 turns."
+        }
+      ],
+      "answer": 0,
+      "right": "About 3 turns left, and you need 5 tiles: a long shot."
+    },
+    {
+      "kind": "choose",
+      "id": "e1-05",
+      "say": "32 tiles are left, and you're 2 away. Keep going?",
+      "wall": 32,
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "meters": [
+        {
+          "label": "Runs",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "Yes",
+          "why": "About 8 turns to find 2 tiles is a good chance."
+        },
+        {
+          "text": "No, give up",
+          "why": "Two tiles in about 8 turns is well worth chasing."
+        }
+      ],
+      "answer": 0,
+      "right": "About 8 turns to find 2 tiles is a good chance."
+    },
+    {
+      "kind": "read",
+      "id": "e1-06",
+      "say": "Calls change the order of play, so the count is a guide, not exact.",
+      "rule": "Tiles left in the wall, divided by four, is about how many turns you have."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

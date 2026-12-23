@@ -1,0 +1,63 @@
+{
+  "id": "index-passing-what",
+  "code": "PA1",
+  "title": "Passing: What it measures",
+  "summary": "What the Charleston part of your index looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "pa1-01",
+      "say": "At the start of each hand, everyone swaps tiles: the Charleston. Passing grades the choices you make there."
+    },
+    {
+      "kind": "read",
+      "id": "pa1-02",
+      "say": "Passing is 12% of your index.",
+      "more": "It asks whether you kept the tiles you needed and passed on the ones you didn't."
+    },
+    {
+      "kind": "choose",
+      "id": "pa1-03",
+      "say": "Which of these does Passing grade?",
+      "options": [
+        {
+          "text": "The tiles you pass",
+          "why": "Each pass is your choice, so Passing grades it."
+        },
+        {
+          "text": "The tiles passed to you",
+          "why": "Those are someone else's choice, and luck for you, so they never count."
+        }
+      ],
+      "answer": 0,
+      "right": "Each pass is your choice, so Passing grades it."
+    },
+    {
+      "kind": "choose",
+      "id": "pa1-04",
+      "say": "You pass three loners and get back three tiles you can't use. Does that lower your Passing?",
+      "options": [
+        {
+          "text": "No",
+          "why": "What you receive is luck, so it never counts: only what you passed and kept."
+        },
+        {
+          "text": "Yes",
+          "why": "The tiles you get back are luck, and Passing never counts them."
+        }
+      ],
+      "answer": 0,
+      "right": "What you receive is luck, so it never counts: only what you passed and kept."
+    },
+    {
+      "kind": "read",
+      "id": "pa1-05",
+      "say": "So there's little luck in Passing: only your own choices count.",
+      "rule": "Passing grades what you pass and keep, never what you receive."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

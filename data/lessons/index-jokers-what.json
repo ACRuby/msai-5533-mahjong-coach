@@ -1,0 +1,50 @@
+{
+  "id": "index-jokers-what",
+  "code": "JP1",
+  "title": "Joker play: What it measures",
+  "summary": "What the part of your index about Jokers looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "jp1-01",
+      "say": "Jokers are the most valuable tiles in the game. Joker play asks whether you used yours wisely."
+    },
+    {
+      "kind": "read",
+      "id": "jp1-02",
+      "say": "Joker play is 8% of your index."
+    },
+    {
+      "kind": "read",
+      "id": "jp1-03",
+      "say": "Using them wisely means saving them for the hardest spots, keeping them from other players, and throwing one only when that's safer."
+    },
+    {
+      "kind": "choose",
+      "id": "jp1-04",
+      "say": "You're dealt three Jokers. Does that raise your Joker play?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Jokers you receive are luck. They show under Just for fun, not in your index."
+        },
+        {
+          "text": "Yes",
+          "why": "How many Jokers you get is luck, so it never counts toward your index."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers you receive are luck. They show under Just for fun, not in your index."
+    },
+    {
+      "kind": "read",
+      "id": "jp1-05",
+      "say": "So there's little luck in Joker play: it's about what you do with them.",
+      "rule": "Joker play grades what you do with your Jokers, never how many you get."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

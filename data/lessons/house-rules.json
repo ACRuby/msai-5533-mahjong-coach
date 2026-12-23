@@ -1,0 +1,70 @@
+{
+  "id": "house-rules",
+  "code": "7.2",
+  "module": 7,
+  "title": "House rules",
+  "summary": "Agreeing on your group's own rules before you play.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "house-01",
+      "say": "Many groups add their own house rules. That's fine, as long as everyone agrees before you start."
+    },
+    {
+      "kind": "read",
+      "id": "house-02",
+      "say": "The app plays by the National Mah Jongg League's rules: the ones printed on the back of the card."
+    },
+    {
+      "kind": "read",
+      "id": "house-03",
+      "say": "House rules often change small things, like the Charleston, how scores are kept, or extra blank tiles."
+    },
+    {
+      "kind": "choose",
+      "id": "house-04",
+      "say": "You join a new group. When should you ask about house rules?",
+      "options": [
+        {
+          "text": "Before the first hand",
+          "why": "Then everyone plays by the same rules, and nobody's surprised mid-game."
+        },
+        {
+          "text": "When something comes up",
+          "why": "Asking mid-game can feel unfair, so it's easier to agree first."
+        },
+        {
+          "text": "Never",
+          "why": "Every group is a little different, so it's worth asking."
+        }
+      ],
+      "answer": 0,
+      "right": "Then everyone plays by the same rules, and nobody's surprised mid-game."
+    },
+    {
+      "kind": "choose",
+      "id": "house-05",
+      "say": "Someone's house rule is new to you. What's a good response?",
+      "options": [
+        {
+          "text": "Ask how it works, then decide together",
+          "why": "House rules only work when everyone agrees to them."
+        },
+        {
+          "text": "Refuse to play",
+          "why": "Most house rules are small, and talking it through usually works."
+        },
+        {
+          "text": "Quietly play your own way",
+          "why": "Mixing rules in one game leads to arguments, so agree on one set."
+        }
+      ],
+      "answer": 0,
+      "right": "House rules only work when everyone agrees to them.",
+      "rule": "Agree on house rules before the first hand."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

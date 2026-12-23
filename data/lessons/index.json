@@ -1,0 +1,587 @@
+[
+  {
+    "order": 1,
+    "id": "tiles",
+    "name": "Lesson 1",
+    "title": "The tiles",
+    "status": "draft",
+    "steps": 15,
+    "file": "tiles.json"
+  },
+  {
+    "order": 2,
+    "id": "card",
+    "name": "Lesson 2",
+    "title": "Reading the card",
+    "status": "draft",
+    "steps": 9,
+    "file": "card.json"
+  },
+  {
+    "order": 3,
+    "id": "jokers",
+    "name": "Lesson 3",
+    "title": "Jokers",
+    "status": "draft",
+    "steps": 10,
+    "file": "jokers.json"
+  },
+  {
+    "order": 4,
+    "id": "charleston",
+    "name": "Lesson 4",
+    "title": "The Charleston",
+    "status": "draft",
+    "steps": 7,
+    "file": "charleston.json"
+  },
+  {
+    "order": 5,
+    "id": "turn",
+    "name": "Lesson 5",
+    "title": "Your turn",
+    "status": "draft",
+    "steps": 5,
+    "file": "turn.json"
+  },
+  {
+    "order": 6,
+    "id": "call",
+    "name": "Lesson 6",
+    "title": "Calling a discard",
+    "status": "draft",
+    "steps": 5,
+    "file": "call.json"
+  },
+  {
+    "order": 7,
+    "id": "mahjong",
+    "name": "Lesson 7",
+    "title": "Declaring mahjong",
+    "status": "draft",
+    "steps": 5,
+    "file": "mahjong.json"
+  },
+  {
+    "order": 8,
+    "id": "swap",
+    "name": "Lesson 8",
+    "title": "Joker swaps",
+    "status": "draft",
+    "steps": 4,
+    "file": "swap.json"
+  },
+  {
+    "order": 9,
+    "id": "scoring",
+    "name": "Lesson 9",
+    "title": "Dead hands and scoring",
+    "status": "draft",
+    "steps": 9,
+    "file": "scoring.json"
+  },
+  {
+    "order": 10,
+    "id": "first-game",
+    "name": "Lesson 10",
+    "title": "A first game",
+    "status": "draft",
+    "steps": 4,
+    "file": "first-game.json"
+  },
+  {
+    "order": 11,
+    "id": "groups",
+    "name": "Lesson 1.4",
+    "title": "Groups",
+    "status": "draft",
+    "steps": 8,
+    "file": "groups.json"
+  },
+  {
+    "order": 12,
+    "id": "tile-drill",
+    "name": "Lesson 1.5",
+    "title": "What's that tile?",
+    "status": "draft",
+    "steps": 8,
+    "file": "tile-drill.json"
+  },
+  {
+    "order": 13,
+    "id": "guided-hand-1",
+    "name": "Guided Hand 1",
+    "title": "Picking your hand",
+    "status": "draft",
+    "steps": 13,
+    "file": "guided-hand-1.json"
+  },
+  {
+    "order": 14,
+    "id": "guided-hand-1-practice",
+    "name": "Guided Hand 1 practice",
+    "title": "Try one yourself",
+    "status": "draft",
+    "steps": 3,
+    "file": "guided-hand-1-practice.json"
+  },
+  {
+    "order": 15,
+    "id": "seats",
+    "name": "Lesson 3.1",
+    "title": "Seats, East and the dice",
+    "status": "draft",
+    "steps": 7,
+    "file": "seats.json"
+  },
+  {
+    "order": 16,
+    "id": "the-wall",
+    "name": "Lesson 3.2",
+    "title": "Building the wall",
+    "status": "draft",
+    "steps": 6,
+    "file": "the-wall.json"
+  },
+  {
+    "order": 17,
+    "id": "dealing",
+    "name": "Lesson 3.3",
+    "title": "Dealing and racking",
+    "status": "draft",
+    "steps": 6,
+    "file": "dealing.json"
+  },
+  {
+    "order": 18,
+    "id": "courtesy-pass",
+    "name": "Lesson 4.4",
+    "title": "The courtesy pass",
+    "status": "draft",
+    "steps": 7,
+    "file": "courtesy-pass.json"
+  },
+  {
+    "order": 19,
+    "id": "guided-hand-2",
+    "name": "Guided Hand 2",
+    "title": "The Charleston: trading away your loners",
+    "status": "draft",
+    "steps": 12,
+    "file": "guided-hand-2.json"
+  },
+  {
+    "order": 20,
+    "id": "calling-priority",
+    "name": "Lesson 5.3",
+    "title": "Who gets the tile",
+    "status": "draft",
+    "steps": 7,
+    "file": "calling-priority.json"
+  },
+  {
+    "order": 21,
+    "id": "guided-hand-3",
+    "name": "Guided Hand 3",
+    "title": "Playing to mahjong",
+    "status": "draft",
+    "steps": 12,
+    "file": "guided-hand-3.json"
+  },
+  {
+    "order": 22,
+    "id": "settling-up",
+    "name": "Lesson 6.3",
+    "title": "Scoring and settling up",
+    "status": "draft",
+    "steps": 14,
+    "file": "settling-up.json"
+  },
+  {
+    "order": 23,
+    "id": "mistakes",
+    "name": "Lesson 6.4",
+    "title": "Common mistakes",
+    "status": "draft",
+    "steps": 8,
+    "file": "mistakes.json"
+  },
+  {
+    "order": 24,
+    "id": "guided-hand-4",
+    "name": "Guided Hand 4",
+    "title": "Defence: holding the tile your neighbour needs",
+    "status": "draft",
+    "steps": 10,
+    "file": "guided-hand-4.json"
+  },
+  {
+    "order": 25,
+    "id": "etiquette",
+    "name": "Lesson 7.1",
+    "title": "Etiquette and table talk",
+    "status": "draft",
+    "steps": 6,
+    "file": "etiquette.json"
+  },
+  {
+    "order": 26,
+    "id": "house-rules",
+    "name": "Lesson 7.2",
+    "title": "House rules",
+    "status": "draft",
+    "steps": 5,
+    "file": "house-rules.json"
+  },
+  {
+    "order": 27,
+    "id": "game-night",
+    "name": "Lesson 7.3",
+    "title": "First game night checklist",
+    "status": "draft",
+    "steps": 7,
+    "file": "game-night.json"
+  },
+  {
+    "order": 28,
+    "id": "adv-pairs-and-friends",
+    "name": "Advanced A1",
+    "title": "Pairs and friends",
+    "status": "draft",
+    "steps": 7,
+    "file": "adv-pairs-and-friends.json"
+  },
+  {
+    "order": 29,
+    "id": "adv-highs-lows",
+    "name": "Advanced A2",
+    "title": "Highs, lows, odds, evens",
+    "status": "draft",
+    "steps": 8,
+    "file": "adv-highs-lows.json"
+  },
+  {
+    "order": 30,
+    "id": "adv-stop-or-keep",
+    "name": "Advanced A3",
+    "title": "Stop or keep passing?",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-stop-or-keep.json"
+  },
+  {
+    "order": 31,
+    "id": "adv-joker-swaps",
+    "name": "Advanced B1",
+    "title": "Swapping for Jokers",
+    "status": "draft",
+    "steps": 7,
+    "file": "adv-joker-swaps.json"
+  },
+  {
+    "order": 32,
+    "id": "adv-joker-bait",
+    "name": "Advanced B2",
+    "title": "Joker bait",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-joker-bait.json"
+  },
+  {
+    "order": 33,
+    "id": "adv-thrown-joker",
+    "name": "Advanced B3",
+    "title": "When someone throws a Joker",
+    "status": "draft",
+    "steps": 5,
+    "file": "adv-thrown-joker.json"
+  },
+  {
+    "order": 34,
+    "id": "adv-one-exposure",
+    "name": "Advanced C1",
+    "title": "Reading one shown group",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-one-exposure.json"
+  },
+  {
+    "order": 35,
+    "id": "adv-hot-tiles",
+    "name": "Advanced C2",
+    "title": "Hot tiles",
+    "status": "draft",
+    "steps": 5,
+    "file": "adv-hot-tiles.json"
+  },
+  {
+    "order": 36,
+    "id": "adv-discard-clues",
+    "name": "Advanced C3",
+    "title": "Clues from discards",
+    "status": "draft",
+    "steps": 5,
+    "file": "adv-discard-clues.json"
+  },
+  {
+    "order": 37,
+    "id": "adv-dead-hand",
+    "name": "Advanced D1",
+    "title": "Spotting a dead hand",
+    "status": "draft",
+    "steps": 7,
+    "file": "adv-dead-hand.json"
+  },
+  {
+    "order": 38,
+    "id": "adv-turns-left",
+    "name": "Advanced E1",
+    "title": "Turns left",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-turns-left.json"
+  },
+  {
+    "order": 39,
+    "id": "adv-going-on-defence",
+    "name": "Advanced E2",
+    "title": "Going on defence",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-going-on-defence.json"
+  },
+  {
+    "order": 40,
+    "id": "adv-when-to-expose",
+    "name": "Advanced F1",
+    "title": "When to expose",
+    "status": "draft",
+    "steps": 6,
+    "file": "adv-when-to-expose.json"
+  },
+  {
+    "order": 41,
+    "id": "adv-switch-or-stay",
+    "name": "Advanced F2",
+    "title": "Switch or stay?",
+    "status": "draft",
+    "steps": 4,
+    "file": "adv-switch-or-stay.json"
+  },
+  {
+    "order": 42,
+    "id": "adv-beginner-traps",
+    "name": "Advanced G1",
+    "title": "Five beginner traps",
+    "status": "draft",
+    "steps": 7,
+    "file": "adv-beginner-traps.json"
+  },
+  {
+    "order": 43,
+    "id": "adv-table-traps",
+    "name": "Advanced G2",
+    "title": "Five table traps",
+    "status": "draft",
+    "steps": 7,
+    "file": "adv-table-traps.json"
+  },
+  {
+    "order": 44,
+    "id": "index-intro",
+    "name": "Dragon Index DI",
+    "title": "How the Dragon Index sees your game",
+    "status": "draft",
+    "steps": 9,
+    "file": "index-intro.json"
+  },
+  {
+    "order": 45,
+    "id": "index-passing-what",
+    "name": "Dragon Index PA1",
+    "title": "Passing: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-passing-what.json"
+  },
+  {
+    "order": 46,
+    "id": "index-passing-how",
+    "name": "Dragon Index PA2",
+    "title": "Passing: How it's graded",
+    "status": "draft",
+    "steps": 7,
+    "file": "index-passing-how.json"
+  },
+  {
+    "order": 47,
+    "id": "index-passing-improve",
+    "name": "Dragon Index PA3",
+    "title": "Passing: How to raise it",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-passing-improve.json"
+  },
+  {
+    "order": 48,
+    "id": "index-offense-what",
+    "name": "Dragon Index OF1",
+    "title": "Offense: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-offense-what.json"
+  },
+  {
+    "order": 49,
+    "id": "index-offense-how",
+    "name": "Dragon Index OF2",
+    "title": "Offense: How it's graded",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-offense-how.json"
+  },
+  {
+    "order": 50,
+    "id": "index-offense-improve",
+    "name": "Dragon Index OF3",
+    "title": "Offense: How to raise it",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-offense-improve.json"
+  },
+  {
+    "order": 51,
+    "id": "index-defense-what",
+    "name": "Dragon Index DE1",
+    "title": "Defense: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-defense-what.json"
+  },
+  {
+    "order": 52,
+    "id": "index-defense-how",
+    "name": "Dragon Index DE2",
+    "title": "Defense: How it's graded",
+    "status": "draft",
+    "steps": 7,
+    "file": "index-defense-how.json"
+  },
+  {
+    "order": 53,
+    "id": "index-defense-improve",
+    "name": "Dragon Index DE3",
+    "title": "Defense: How to raise it",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-defense-improve.json"
+  },
+  {
+    "order": 54,
+    "id": "index-exposures-what",
+    "name": "Dragon Index EX1",
+    "title": "Exposures: What it measures",
+    "status": "draft",
+    "steps": 4,
+    "file": "index-exposures-what.json"
+  },
+  {
+    "order": 55,
+    "id": "index-exposures-how",
+    "name": "Dragon Index EX2",
+    "title": "Exposures: How it's graded",
+    "status": "draft",
+    "steps": 7,
+    "file": "index-exposures-how.json"
+  },
+  {
+    "order": 56,
+    "id": "index-exposures-improve",
+    "name": "Dragon Index EX3",
+    "title": "Exposures: How to raise it",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-exposures-improve.json"
+  },
+  {
+    "order": 57,
+    "id": "index-jokers-what",
+    "name": "Dragon Index JP1",
+    "title": "Joker play: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-jokers-what.json"
+  },
+  {
+    "order": 58,
+    "id": "index-jokers-how",
+    "name": "Dragon Index JP2",
+    "title": "Joker play: How it's graded",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-jokers-how.json"
+  },
+  {
+    "order": 59,
+    "id": "index-jokers-improve",
+    "name": "Dragon Index JP3",
+    "title": "Joker play: How to raise it",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-jokers-improve.json"
+  },
+  {
+    "order": 60,
+    "id": "index-reading-what",
+    "name": "Dragon Index TR1",
+    "title": "Table reading: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-reading-what.json"
+  },
+  {
+    "order": 61,
+    "id": "index-reading-how",
+    "name": "Dragon Index TR2",
+    "title": "Table reading: How it's graded",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-reading-how.json"
+  },
+  {
+    "order": 62,
+    "id": "index-reading-improve",
+    "name": "Dragon Index TR3",
+    "title": "Table reading: How to raise it",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-reading-improve.json"
+  },
+  {
+    "order": 63,
+    "id": "index-finishing-what",
+    "name": "Dragon Index FI1",
+    "title": "Finishing: What it measures",
+    "status": "draft",
+    "steps": 5,
+    "file": "index-finishing-what.json"
+  },
+  {
+    "order": 64,
+    "id": "index-finishing-how",
+    "name": "Dragon Index FI2",
+    "title": "Finishing: How it's graded",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-finishing-how.json"
+  },
+  {
+    "order": 65,
+    "id": "index-finishing-improve",
+    "name": "Dragon Index FI3",
+    "title": "Finishing: How to raise it",
+    "status": "draft",
+    "steps": 6,
+    "file": "index-finishing-improve.json"
+  }
+]

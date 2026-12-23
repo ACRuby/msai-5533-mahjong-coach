@@ -1,0 +1,124 @@
+{
+  "id": "adv-joker-bait",
+  "code": "B2",
+  "title": "Joker bait",
+  "summary": "Use a spare pair to lure out a Joker.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "b2-01",
+      "say": "Joker bait is a clever trick for winning a Joker. It works when you hold a pair you don't need."
+    },
+    {
+      "kind": "read",
+      "id": "b2-02",
+      "say": "You throw one tile of the pair. If someone calls it and shows a group with a Joker, you have the key."
+    },
+    {
+      "kind": "read",
+      "id": "b2-03",
+      "say": "On your turn, swap your matching tile for their Joker. Your spare tile just became a Joker.",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "8 Crak",
+            "8 Crak",
+            "Joker"
+          ]
+        }
+      ],
+      "tiles": [
+        "8 Crak"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "b2-04",
+      "say": "Your Dots are building Runs. Which pair makes the best bait?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Crak",
+        "8 Crak",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Your 8 Craks",
+          "why": "They don't help your Runs, so throwing one costs you nothing.",
+          "glow": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Your 4 Dots",
+          "why": "Your 4s help Runs, so they're too useful to throw as bait."
+        }
+      ],
+      "answer": 0,
+      "right": "They don't help your Runs, so throwing one costs you nothing."
+    },
+    {
+      "kind": "choose",
+      "id": "b2-05",
+      "say": "What's the risk with Joker bait?",
+      "options": [
+        {
+          "text": "Someone else may take the Joker first",
+          "why": "Any player holding the matching tile can swap for it on their turn."
+        },
+        {
+          "text": "There's no risk",
+          "why": "Another player with the matching tile can swap before your turn comes."
+        }
+      ],
+      "answer": 0,
+      "right": "Any player holding the matching tile can swap for it on their turn."
+    },
+    {
+      "kind": "choose",
+      "id": "b2-06",
+      "say": "South calls your 8 Crak and shows 8 Crak, 8 Crak, Joker. It's your turn. What now?",
+      "rows": [
+        {
+          "label": "South shows",
+          "tiles": [
+            "8 Crak",
+            "8 Crak",
+            "Joker"
+          ]
+        }
+      ],
+      "tiles": [
+        "8 Crak"
+      ],
+      "options": [
+        {
+          "text": "Swap your 8 Crak for South's Joker",
+          "why": "That's the bait paying off: your spare 8 Crak becomes a Joker."
+        },
+        {
+          "text": "Throw your other 8 Crak",
+          "why": "Keep it: it's the key to South's Joker."
+        }
+      ],
+      "answer": 0,
+      "right": "That's the bait paying off: your spare 8 Crak becomes a Joker.",
+      "rule": "Throw one tile from a spare pair. If someone calls it with a Joker, swap for that Joker on your turn."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

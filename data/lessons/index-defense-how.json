@@ -1,0 +1,85 @@
+{
+  "id": "index-defense-how",
+  "code": "DE2",
+  "title": "Defense: How it's graded",
+  "summary": "Which choices count in Defense, and what it weighs.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "de2-01",
+      "say": "Defense grades the danger in every discard, including breaking up your own hand to play safe."
+    },
+    {
+      "kind": "read",
+      "id": "de2-02",
+      "say": "Each discard is compared with the safest one you had, judged only on what you could see."
+    },
+    {
+      "kind": "choose",
+      "id": "de2-03",
+      "say": "When does a risky throw matter most?",
+      "options": [
+        {
+          "text": "Late in the hand",
+          "why": "Late in the hand players are closer to winning, so risk matters most."
+        },
+        {
+          "text": "Early in the hand",
+          "why": "Early on players are far from winning. Risk matters most late in the hand."
+        }
+      ],
+      "answer": 0,
+      "right": "Late in the hand players are closer to winning, so risk matters most."
+    },
+    {
+      "kind": "choose",
+      "id": "de2-04",
+      "say": "Your hand can't win any more. What does Defense look for?",
+      "options": [
+        {
+          "text": "Throwing tiles nobody can use",
+          "why": "When your hand is hopeless, folding with safe tiles is the best choice."
+        },
+        {
+          "text": "Chasing your hand anyway",
+          "why": "A hopeless hand can't win, so its tiles are better used to play safe."
+        }
+      ],
+      "answer": 0,
+      "right": "When your hand is hopeless, folding with safe tiles is the best choice."
+    },
+    {
+      "kind": "choose",
+      "id": "de2-05",
+      "say": "You hold the last tile of its kind still out, and another player's shown groups need it. What does Defense weigh?",
+      "options": [
+        {
+          "text": "Holding it back",
+          "why": "Holding the last live copy of a tile someone needs is one thing Defense weighs."
+        },
+        {
+          "text": "Throwing it soon",
+          "why": "Throwing the last copy a player needs could hand them the win."
+        }
+      ],
+      "answer": 0,
+      "right": "Holding the last live copy of a tile someone needs is one thing Defense weighs."
+    },
+    {
+      "kind": "read",
+      "id": "de2-06",
+      "say": "Feeding a mahjong counts by whether you should have known, from the discards and shown groups."
+    },
+    {
+      "kind": "read",
+      "id": "de2-07",
+      "say": "Every discard weighs the risk of feeding a call. The calls you fed, and points you paid, show under Just for fun.",
+      "more": "They're facts about the game, not choices, so they don't change your index.",
+      "rule": "Throw the safest tile you sensibly can, most of all late in the hand."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

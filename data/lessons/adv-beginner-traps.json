@@ -1,0 +1,116 @@
+{
+  "id": "adv-beginner-traps",
+  "code": "G1",
+  "title": "Five beginner traps",
+  "summary": "Spot the habits that hold new players back.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "g1-01",
+      "say": "Every player falls into these traps at first. Spot them, and you'll win more hands."
+    },
+    {
+      "kind": "choose",
+      "id": "g1-02",
+      "say": "Trap 1: you're partway to three different hands. What's the better plan?",
+      "options": [
+        {
+          "text": "Pick one main plan and one backup",
+          "why": "Spreading over three hands means none of them gets finished."
+        },
+        {
+          "text": "Keep all three going",
+          "why": "Tiles for one hand get thrown for another, so none finishes."
+        }
+      ],
+      "answer": 0,
+      "right": "Spreading over three hands means none of them gets finished."
+    },
+    {
+      "kind": "choose",
+      "id": "g1-03",
+      "say": "Trap 2: on your first turn, a discard would finish a three, but you're far away. Call it?",
+      "options": [
+        {
+          "text": "Let it go",
+          "why": "Showing your plan this early gives away a lot for one tile."
+        },
+        {
+          "text": "Call it",
+          "why": "Calling this early shows everyone your plan for very little."
+        }
+      ],
+      "answer": 0,
+      "right": "Showing your plan this early gives away a lot for one tile."
+    },
+    {
+      "kind": "choose",
+      "id": "g1-04",
+      "say": "Trap 3: in the Charleston, what should go first?",
+      "options": [
+        {
+          "text": "Your loners",
+          "why": "Loners help neither plan, so passing them costs you nothing."
+        },
+        {
+          "text": "A friend of your main plan",
+          "why": "Friends are what you're building with: keep them."
+        }
+      ],
+      "answer": 0,
+      "right": "Loners help neither plan, so passing them costs you nothing."
+    },
+    {
+      "kind": "choose",
+      "id": "g1-05",
+      "say": "Trap 4: 12 tiles left, and you're 5 away. Keep chasing?",
+      "wall": 12,
+      "options": [
+        {
+          "text": "Play safe",
+          "why": "About 3 turns can't bring 5 tiles, so protect the table instead."
+        },
+        {
+          "text": "Keep chasing",
+          "why": "You'd need 5 tiles in about 3 turns."
+        }
+      ],
+      "answer": 0,
+      "right": "About 3 turns can't bring 5 tiles, so protect the table instead."
+    },
+    {
+      "kind": "choose",
+      "id": "g1-06",
+      "say": "Trap 5: every tile your main plan needs is gone. Stay with it?",
+      "options": [
+        {
+          "text": "Switch to your backup",
+          "why": "A plan that can't be finished can't win."
+        },
+        {
+          "text": "Stay",
+          "why": "If the tiles you need are gone, the hand can't be finished."
+        }
+      ],
+      "answer": 0,
+      "right": "A plan that can't be finished can't win."
+    },
+    {
+      "kind": "read",
+      "id": "g1-07",
+      "say": "Five traps, five fixes:",
+      "bullets": [
+        "One main plan and one backup.",
+        "Don't show your plan too early.",
+        "Pass loners, keep friends.",
+        "Watch the wall.",
+        "Switch when your key tiles are gone."
+      ],
+      "rule": "One plan and a backup. Pass loners, watch the wall, and switch only when your key tiles are gone."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

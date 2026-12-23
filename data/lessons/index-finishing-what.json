@@ -1,0 +1,50 @@
+{
+  "id": "index-finishing-what",
+  "code": "FI1",
+  "title": "Finishing: What it measures",
+  "summary": "What the part of your index about claiming wins looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "fi1-01",
+      "say": "When you have a winning hand, do you see it and claim it? Finishing asks exactly that."
+    },
+    {
+      "kind": "read",
+      "id": "fi1-02",
+      "say": "Finishing is 10% of your index."
+    },
+    {
+      "kind": "read",
+      "id": "fi1-03",
+      "say": "It asks whether you spotted every win you had, declared the hand that paid the most, and never called mahjong by mistake."
+    },
+    {
+      "kind": "choose",
+      "id": "fi1-04",
+      "say": "You get only one chance to win all game. Does having few chances lower your Finishing?",
+      "options": [
+        {
+          "text": "No",
+          "why": "How often you get the chance is luck. Only what you do with it counts."
+        },
+        {
+          "text": "Yes",
+          "why": "The number of chances is luck, so it never counts."
+        }
+      ],
+      "answer": 0,
+      "right": "How often you get the chance is luck. Only what you do with it counts."
+    },
+    {
+      "kind": "read",
+      "id": "fi1-05",
+      "say": "So there's little luck in Finishing: it's about seeing your wins.",
+      "rule": "Finishing grades what you do with every win you get, not how many you get."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

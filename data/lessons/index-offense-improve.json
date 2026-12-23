@@ -1,0 +1,180 @@
+{
+  "id": "index-offense-improve",
+  "code": "OF3",
+  "title": "Offense: How to raise it",
+  "summary": "Practise picking a hand and a discard.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "of3-01",
+      "say": "Here are your tiles after the Charleston, measured against three hands on the card.",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "Flower",
+        "West",
+        "8 Bam",
+        "1 Crak",
+        "Green Dragon",
+        "Joker"
+      ],
+      "meters": [
+        {
+          "label": "Runs, 2-3-4-5 in Dots",
+          "hand": "ladder",
+          "pin": {
+            "suit": "Dot",
+            "start": 2
+          }
+        },
+        {
+          "label": "Pairs, in Dots",
+          "hand": "stairs",
+          "pin": {
+            "suit": "Dot"
+          }
+        },
+        {
+          "label": "Flowers, in Dots",
+          "hand": "bouquet",
+          "pin": {
+            "suit": "Dot"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "of3-02",
+      "say": "Which hand is the best one to go for?",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "Flower",
+        "West",
+        "8 Bam",
+        "1 Crak",
+        "Green Dragon",
+        "Joker"
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "Runs is the closest, and every group in it can take your Joker."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "Pairs is further away, and Jokers never go in pairs."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers is further away: it needs six Flowers, and you hold one."
+        }
+      ],
+      "answer": 0,
+      "right": "Runs is the closest, and every group in it can take your Joker."
+    },
+    {
+      "kind": "choose",
+      "id": "of3-03",
+      "say": "You must throw one tile. Which keeps you closest to Runs?",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "Flower",
+        "West",
+        "8 Bam",
+        "1 Crak",
+        "Green Dragon",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "West",
+          "why": "West isn't part of Runs, so throwing it keeps you just as close.",
+          "glow": [
+            9
+          ]
+        },
+        {
+          "text": "A 3 Dot",
+          "why": "Your 3 Dots are a group of Runs: throwing one moves you further away.",
+          "glow": [
+            2
+          ]
+        },
+        {
+          "text": "The Joker",
+          "why": "The Joker fits any group of Runs, so throwing it moves you further away.",
+          "glow": [
+            13
+          ]
+        }
+      ],
+      "answer": 0,
+      "right": "West isn't part of Runs, so throwing it keeps you just as close."
+    },
+    {
+      "kind": "choose",
+      "id": "of3-04",
+      "say": "Two hands are just as close. Most of the tiles one of them needs are already thrown. Which do you go for?",
+      "options": [
+        {
+          "text": "The one whose tiles are still out there",
+          "why": "Tiles still out there can still come to you. Thrown ones never will."
+        },
+        {
+          "text": "Either: they're just as close",
+          "why": "Being as close isn't enough: the hand whose tiles are thrown is much harder to finish."
+        }
+      ],
+      "answer": 0,
+      "right": "Tiles still out there can still come to you. Thrown ones never will."
+    },
+    {
+      "kind": "choose",
+      "id": "of3-05",
+      "say": "Another player shows groups of Dots, the suit your Runs needs. What does that do to your hand?",
+      "options": [
+        {
+          "text": "Makes it harder",
+          "why": "Every Dot they keep is one that won't come to you."
+        },
+        {
+          "text": "Nothing",
+          "why": "The Dots they hold are Dots you can't get, so your hand gets harder."
+        }
+      ],
+      "answer": 0,
+      "right": "Every Dot they keep is one that won't come to you."
+    },
+    {
+      "kind": "read",
+      "id": "of3-06",
+      "say": "Go for the closest hand whose tiles are still out there. Then throw what it doesn't use.",
+      "rule": "Pick the closest hand you can still make. Throw the tiles it doesn't use."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

@@ -1,0 +1,151 @@
+{
+  "id": "index-defense-improve",
+  "code": "DE3",
+  "title": "Defense: How to raise it",
+  "summary": "Practise reading what's safe to throw.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "de3-01",
+      "say": "North shows three Flowers and four 4 Craks. On the practice card, only Like numbers has both.",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/echo"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "de3-02",
+      "say": "Which tile is safer to throw against North?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak"
+          ]
+        }
+      ],
+      "tiles": [
+        "4 Bam",
+        "9 Crak"
+      ],
+      "options": [
+        {
+          "text": "The 9 Crak",
+          "why": "Every number in North's hand is a 4, so a 9 Crak can't help it.",
+          "glow": [
+            1
+          ]
+        },
+        {
+          "text": "The 4 Bam",
+          "why": "Like numbers needs 4s in a second suit, so a 4 Bam could be just what North wants.",
+          "glow": [
+            0
+          ]
+        }
+      ],
+      "answer": 0,
+      "right": "Every number in North's hand is a 4, so a 9 Crak can't help it."
+    },
+    {
+      "kind": "choose",
+      "id": "de3-03",
+      "say": "Which of these can't help North at all?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak",
+            "4 Crak"
+          ]
+        }
+      ],
+      "tiles": [
+        "Red Dragon",
+        "4 Dot",
+        "West"
+      ],
+      "options": [
+        {
+          "text": "The Red Dragon",
+          "why": "Like numbers ends with a Dragon, and a Red Dragon goes with Craks, so it could fit.",
+          "glow": [
+            0
+          ]
+        },
+        {
+          "text": "The 4 Dot",
+          "why": "North's second suit of 4s could be Dots, so a 4 Dot could fit.",
+          "glow": [
+            1
+          ]
+        },
+        {
+          "text": "West",
+          "why": "Like numbers has no Winds, so West can't help North.",
+          "glow": [
+            2
+          ]
+        }
+      ],
+      "answer": 2,
+      "right": "Like numbers has no Winds, so West can't help North."
+    },
+    {
+      "kind": "choose",
+      "id": "de3-04",
+      "say": "Can throwing a Joker ever hand someone the win?",
+      "tiles": [
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Nobody can take a thrown Joker, not even for mahjong."
+        },
+        {
+          "text": "Yes",
+          "why": "A thrown Joker can't be picked up by anyone, not even to win."
+        }
+      ],
+      "answer": 0,
+      "right": "Nobody can take a thrown Joker, not even for mahjong.",
+      "more": "It may cost you in Joker play, though: a Joker is the most valuable tile you hold."
+    },
+    {
+      "kind": "read",
+      "id": "de3-05",
+      "say": "Late in the hand, players are closer to winning. Read what they show before every throw.",
+      "rule": "Throw tiles that the hands others show can't use, most of all late in the hand."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

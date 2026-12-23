@@ -1,0 +1,99 @@
+{
+  "id": "swap",
+  "number": 8,
+  "track": "core",
+  "module": 5,
+  "title": "Joker swaps",
+  "summary": "Trading a real tile for a Joker in someone's group.",
+  "status": "draft",
+  "table": {
+    "skipCharleston": true,
+    "you": [
+      "2 Dot",
+      "2 Dot",
+      "3 Dot",
+      "3 Dot",
+      "3 Dot",
+      "4 Dot",
+      "4 Dot",
+      "4 Dot",
+      "5 Dot",
+      "5 Dot",
+      "6 Crak",
+      "North",
+      "West",
+      "9 Bam"
+    ],
+    "south": [
+      "6 Crak",
+      "6 Crak",
+      "Joker",
+      "1 Bam",
+      "1 Bam",
+      "2 Bam",
+      "2 Bam",
+      "7 Dot",
+      "7 Dot",
+      "East",
+      "Red Dragon",
+      "Flower",
+      "Flower"
+    ],
+    "exposed": {
+      "south": [
+        [
+          "6 Crak",
+          "6 Crak",
+          "Joker"
+        ]
+      ]
+    },
+    "draws": [
+      "8 Crak",
+      "1 Crak",
+      "South",
+      "7 Bam",
+      "8 Bam",
+      "9 Crak"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "swap-01",
+      "say": "On your turn, before you discard, you may swap a real tile for a Joker in anyone's exposed group, if the Joker stands for it.",
+      "more": "Look at South: a group of 6 Craks, with a Joker standing in for one of them."
+    },
+    {
+      "kind": "table",
+      "id": "swap-02",
+      "say": "You hold the real 6 Crak. Swap it for South's Joker.",
+      "more": "Choose your 6 Crak, press Swap for a Joker, then choose South's group of 6 Crak.",
+      "glowMine": [
+        "6 Crak"
+      ],
+      "right": "Swapped. The Joker is yours, and South's group now holds three real 6 Craks.",
+      "stuck": {
+        "say": "Your 6 Crak is gone, so there's nothing to swap for the Joker now."
+      }
+    },
+    {
+      "kind": "table",
+      "id": "swap-03",
+      "say": "Now discard as usual. Your Dots are building toward 222 333 444 55555, and the Joker can be one of your 5s.",
+      "glowMine": [
+        "North",
+        "West",
+        "9 Bam"
+      ],
+      "right": "Discarded."
+    },
+    {
+      "kind": "read",
+      "id": "swap-04",
+      "say": "Jokers are precious, so a swap is often worth it. You can swap from your own groups too.",
+      "more": "Keep an eye on every exposed group for Jokers you could take.",
+      "rule": "On your turn, before you throw, swap a real tile for a shown Joker that stands for it."
+    }
+  ]
+}

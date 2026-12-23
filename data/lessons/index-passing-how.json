@@ -1,0 +1,84 @@
+{
+  "id": "index-passing-how",
+  "code": "PA2",
+  "title": "Passing: How it's graded",
+  "summary": "Which Charleston choices count, and how each is marked.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "pa2-01",
+      "say": "Passing grades every pass in the Charleston, blind passes included."
+    },
+    {
+      "kind": "read",
+      "id": "pa2-02",
+      "say": "It also grades your vote to stop or play the second Charleston, and how many tiles you offer in the courtesy pass, and which."
+    },
+    {
+      "kind": "read",
+      "id": "pa2-03",
+      "say": "Each choice is compared with the best one you had, from what you could see. The best choice gets full marks."
+    },
+    {
+      "kind": "choose",
+      "id": "pa2-04",
+      "say": "Your pass was nearly as good as the best one. How is it marked?",
+      "options": [
+        {
+          "text": "Full marks",
+          "why": "A choice very close to the best counts the same as the best."
+        },
+        {
+          "text": "A small loss",
+          "why": "Choices very close to the best get full marks, so nothing is lost."
+        }
+      ],
+      "answer": 0,
+      "right": "A choice very close to the best counts the same as the best."
+    },
+    {
+      "kind": "choose",
+      "id": "pa2-05",
+      "say": "Which pass costs you in Passing?",
+      "options": [
+        {
+          "text": "Breaking up a pair you need",
+          "why": "Passing counts needed tiles you passed away, and pairs or groups you broke up."
+        },
+        {
+          "text": "Passing a tile none of your hands use",
+          "why": "A tile none of your best hands use costs you nothing to pass."
+        }
+      ],
+      "answer": 0,
+      "right": "Passing counts needed tiles you passed away, and pairs or groups you broke up."
+    },
+    {
+      "kind": "choose",
+      "id": "pa2-06",
+      "say": "Your pass helped the player you passed to. When does that count against you?",
+      "options": [
+        {
+          "text": "Only if you should have known",
+          "why": "It counts only when what was passed, thrown or shown so far should have warned you."
+        },
+        {
+          "text": "Always",
+          "why": "You can't see their tiles, so it counts only when the table should have warned you."
+        }
+      ],
+      "answer": 0,
+      "right": "It counts only when what was passed, thrown or shown so far should have warned you."
+    },
+    {
+      "kind": "read",
+      "id": "pa2-07",
+      "say": "The vote and the courtesy pass are judged on what you could expect, never on the tiles you actually got.",
+      "rule": "Keep the tiles your best hands use. Pass the ones they don't."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

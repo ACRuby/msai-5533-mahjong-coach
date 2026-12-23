@@ -1,0 +1,200 @@
+{
+  "id": "settling-up",
+  "code": "6.3",
+  "module": 6,
+  "title": "Scoring and settling up",
+  "summary": "What hands are worth, who pays whom, and who wins the game.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "settle-01",
+      "say": "Each hand on the card has a value, printed beside it. When someone wins, the other three players pay them.",
+      "more": "On the practice card, the values run from 25 to 50.",
+      "lines": [
+        "practice/ladder",
+        "practice/stairs"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "settle-02",
+      "say": "Which of these hands is worth the most?",
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "Runs is worth 25."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers is worth 35."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "Pairs is worth 50, the most on the practice card."
+        }
+      ],
+      "answer": 2,
+      "right": "Pairs is worth 50, the most on the practice card."
+    },
+    {
+      "kind": "read",
+      "id": "settle-03",
+      "say": "Win on a discard, and the player who threw it pays you double. The other two pay the hand's value once."
+    },
+    {
+      "kind": "choose",
+      "id": "settle-04",
+      "say": "You win Like numbers, worth 30, on South's discard. How much do you collect in all?",
+      "lines": [
+        "practice/echo"
+      ],
+      "options": [
+        {
+          "text": "60",
+          "why": "South pays double, 60, and West and North pay 30 each: 120 in all."
+        },
+        {
+          "text": "90",
+          "why": "South pays double, not once: 60 + 30 + 30 = 120."
+        },
+        {
+          "text": "120",
+          "why": "South pays 60, and West and North pay 30 each: 120 in all."
+        }
+      ],
+      "answer": 2,
+      "right": "South pays 60, and West and North pay 30 each: 120 in all."
+    },
+    {
+      "kind": "read",
+      "id": "settle-05",
+      "say": "Draw the winning tile yourself, and all three players pay you double."
+    },
+    {
+      "kind": "choose",
+      "id": "settle-06",
+      "say": "You draw your own winning tile for Runs, worth 25. How much do you collect in all?",
+      "lines": [
+        "practice/ladder"
+      ],
+      "options": [
+        {
+          "text": "75",
+          "why": "Each player pays double when you draw it yourself: 50 each, 150 in all."
+        },
+        {
+          "text": "100",
+          "why": "All three pay double, not just one: 3 × 50 = 150."
+        },
+        {
+          "text": "150",
+          "why": "All three pay double, 50 each: 150 in all."
+        }
+      ],
+      "answer": 2,
+      "right": "All three pay double, 50 each: 150 in all."
+    },
+    {
+      "kind": "read",
+      "id": "settle-07",
+      "say": "No Jokers anywhere in your winning hand doubles every payment again.",
+      "more": "Pairs hands don't get this: they're all pairs and singles, which can't use Jokers anyway."
+    },
+    {
+      "kind": "choose",
+      "id": "settle-08",
+      "say": "You win Flowers, worth 35, with no Jokers, on West's discard. What does West pay?",
+      "lines": [
+        "practice/bouquet"
+      ],
+      "options": [
+        {
+          "text": "70",
+          "why": "No Jokers doubles 35 to 70, and West threw the tile, so West pays double again: 140."
+        },
+        {
+          "text": "140",
+          "why": "No Jokers doubles 35 to 70, and the thrower pays double: 140."
+        },
+        {
+          "text": "280",
+          "why": "Two doublings make four times the value, 140, not eight times."
+        }
+      ],
+      "answer": 1,
+      "right": "No Jokers doubles 35 to 70, and the thrower pays double: 140."
+    },
+    {
+      "kind": "choose",
+      "id": "settle-09",
+      "say": "You draw your own winning tile for Pairs, worth 50, with no Jokers. What does each player pay?",
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "100",
+          "why": "Pairs never gets the no-Jokers doubling, so self-drawn makes 50 into 100."
+        },
+        {
+          "text": "200",
+          "why": "Pairs can't use Jokers, so no Jokers doesn't double it: 100."
+        },
+        {
+          "text": "50",
+          "why": "A self-drawn win is paid double: 100 each."
+        }
+      ],
+      "answer": 0,
+      "right": "Pairs never gets the no-Jokers doubling, so self-drawn makes 50 into 100.",
+      "rule": "The thrower pays double; self-drawn, everyone does. No Jokers doubles it again, except for Pairs."
+    },
+    {
+      "kind": "read",
+      "id": "settle-10",
+      "say": "If the wall runs out and nobody wins, nobody pays. When someone does win, every other player pays, even with a dead hand."
+    },
+    {
+      "kind": "read",
+      "id": "settle-11",
+      "say": "A game is four hands. Your points from each hand add up, and paying takes points away, so a total can drop below zero."
+    },
+    {
+      "kind": "choose",
+      "id": "settle-12",
+      "say": "After four hands, you and South both have 200 points. You won two hands, South won one. Who places first?",
+      "more": "West and North are behind.",
+      "options": [
+        {
+          "text": "You",
+          "why": "On equal points, the player who won more hands places higher."
+        },
+        {
+          "text": "South",
+          "why": "On equal points, more hands won places higher, and you won two."
+        },
+        {
+          "text": "You share first place",
+          "why": "Players share a place only when they're level on hands won too."
+        }
+      ],
+      "answer": 0,
+      "right": "On equal points, the player who won more hands places higher."
+    },
+    {
+      "kind": "read",
+      "id": "settle-13",
+      "say": "Still level on points and on hands won? Then those players share the higher place.",
+      "rule": "Most points wins the game. Level on points: most hands won. Still level: share the place."
+    },
+    {
+      "kind": "read",
+      "id": "settle-14",
+      "say": "After each hand, the table shows what you collected or paid. The standings come at the end of the game.",
+      "more": "Next: common mistakes, and what happens after them."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

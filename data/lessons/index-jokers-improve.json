@@ -1,0 +1,114 @@
+{
+  "id": "index-jokers-improve",
+  "code": "JP3",
+  "title": "Joker play: How to raise it",
+  "summary": "Practise where Jokers go, and when to swap.",
+  "steps": [
+    {
+      "kind": "tap-groups",
+      "id": "jp3-01",
+      "say": "Where can a Joker go? Tap every group in Year that could use one.",
+      "hands": [
+        "year"
+      ],
+      "answer": [
+        "year/4",
+        "year/5",
+        "year/6"
+      ],
+      "yes": "A group of {size} can take a Joker.",
+      "no": "A group of {size} is too small: Jokers only join groups of three or more.",
+      "right": "Jokers fit Year's Dragons, 6s and Flowers, never the single tiles of 2026."
+    },
+    {
+      "kind": "choose",
+      "id": "jp3-02",
+      "say": "West shows two real 6 Bams and a Joker. You hold a 6 Bam. What can you do on your turn?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "6 Bam",
+            "6 Bam",
+            "Joker"
+          ]
+        }
+      ],
+      "tiles": [
+        "6 Bam"
+      ],
+      "options": [
+        {
+          "text": "Swap your 6 Bam for the Joker",
+          "why": "On your turn, a real tile can be swapped for the Joker it stands in for."
+        },
+        {
+          "text": "Nothing",
+          "why": "You can swap your real 6 Bam for West's Joker on your turn."
+        }
+      ],
+      "answer": 0,
+      "right": "On your turn, a real tile can be swapped for the Joker it stands in for."
+    },
+    {
+      "kind": "choose",
+      "id": "jp3-03",
+      "say": "That Joker is West's only one, and your hand doesn't need it. Swap?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "6 Bam",
+            "6 Bam",
+            "Joker"
+          ]
+        }
+      ],
+      "tiles": [
+        "6 Bam"
+      ],
+      "options": [
+        {
+          "text": "Leave it",
+          "why": "Taking it would make West's hand jokerless, which pays double if West wins."
+        },
+        {
+          "text": "Swap anyway",
+          "why": "A Joker you don't need isn't worth making West's win pay double."
+        }
+      ],
+      "answer": 0,
+      "right": "Taking it would make West's hand jokerless, which pays double if West wins."
+    },
+    {
+      "kind": "choose",
+      "id": "jp3-04",
+      "say": "Your hand can't win any more. Your Joker is the only tile nobody else can use. Throw it?",
+      "tiles": [
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Yes",
+          "why": "When your hand can't win, a Joker is no use to you, and nobody can take a thrown one."
+        },
+        {
+          "text": "No, never throw a Joker",
+          "why": "Throwing a Joker costs nothing when your hand can't win, and it keeps you safe."
+        }
+      ],
+      "answer": 0,
+      "right": "When your hand can't win, a Joker is no use to you, and nobody can take a thrown one."
+    },
+    {
+      "kind": "read",
+      "id": "jp3-05",
+      "say": "Jokers are worth most in groups of 3 or more. Spend them where a real tile is hardest to find.",
+      "rule": "Save Jokers for groups of 3 or more. Swap when it helps you, not just because you can."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

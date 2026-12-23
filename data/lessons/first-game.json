@@ -1,0 +1,41 @@
+{
+  "id": "first-game",
+  "number": 10,
+  "track": "core",
+  "module": 7,
+  "title": "A first game",
+  "summary": "A whole hand against gentle bots, with a coach.",
+  "status": "draft",
+  "coachHands": true,
+  "table": {
+    "realGame": true
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "first-game-01",
+      "say": "Time for a whole hand against three gentle bots. They play as usual: they pass, call and race you to mahjong.",
+      "more": "Under these words the coach shows the three practice-card hands your tiles are closest to, and what each still needs."
+    },
+    {
+      "kind": "table",
+      "id": "first-game-02",
+      "say": "The Charleston: pass the tiles that don't fit the hands below.",
+      "right": "The Charleston is done. Play begins."
+    },
+    {
+      "kind": "table",
+      "id": "first-game-03",
+      "say": "Play the hand: draw, discard, call what you need, and declare mahjong if you make one.",
+      "more": "Keep what helps the hands below, and watch what the others throw.",
+      "right": "That's a whole hand."
+    },
+    {
+      "kind": "read",
+      "id": "first-game-04",
+      "say": "In rated and practice games there's no coach: spotting calls, swaps and the best hand is part of the skill your Dragon Index measures.",
+      "more": "When you're ready, start a game from the main screen. You can come back to these lessons any time.",
+      "rule": "Rated and practice tables give no hints: spotting the best move is part of your skill."
+    }
+  ]
+}

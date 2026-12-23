@@ -1,0 +1,98 @@
+{
+  "id": "index-intro",
+  "code": "DI",
+  "title": "How the Dragon Index sees your game",
+  "summary": "What counts toward your index, and what never does.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "di-01",
+      "say": "Your Dragon Index rates how well you play, not how lucky you were.",
+      "more": "These lessons show what it looks at, so you can see how to raise it."
+    },
+    {
+      "kind": "read",
+      "id": "di-02",
+      "say": "Every choice you make is compared with the best choice you could have made, from what you could see at the time."
+    },
+    {
+      "kind": "choose",
+      "id": "di-03",
+      "say": "You win a hand thanks to lucky draws. Does the win itself raise your index?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Winning never moves the index: it shows under Just for fun on your dashboard."
+        },
+        {
+          "text": "Yes",
+          "why": "Only your choices count. A win is partly luck, so it doesn't move the index."
+        }
+      ],
+      "answer": 0,
+      "right": "Winning never moves the index: it shows under Just for fun on your dashboard."
+    },
+    {
+      "kind": "read",
+      "id": "di-04",
+      "say": "Your choices make up 95% of the index and your pace 5%. Winning makes up 0%.",
+      "more": "Pace (Speed) isn't scored yet. Until it is, its share is spread across the other parts."
+    },
+    {
+      "kind": "read",
+      "id": "di-05",
+      "say": "The index has eight parts, each a fixed share of it:",
+      "bullets": [
+        "Offense 23%",
+        "Defense 20%",
+        "Passing 12%",
+        "Exposures 12%",
+        "Table reading 10%",
+        "Finishing 10%",
+        "Joker play 8%",
+        "Speed 5%, not scored yet"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "di-06",
+      "say": "A game gives you no chance to call a discard. What happens to the Exposures share?",
+      "options": [
+        {
+          "text": "It's spread across the other parts",
+          "why": "A part with nothing to measure is left out, and its share goes to the others."
+        },
+        {
+          "text": "You get 100 in Exposures",
+          "why": "Nothing to measure means no score, not a free 100: the share moves to the others."
+        },
+        {
+          "text": "You get 0 in Exposures",
+          "why": "You're never marked down for a chance you didn't get: the share moves to the others."
+        }
+      ],
+      "answer": 0,
+      "right": "A part with nothing to measure is left out, and its share goes to the others."
+    },
+    {
+      "kind": "read",
+      "id": "di-07",
+      "say": "Your index changes once, at the end of a full rated game of 4 hands. Practice games and lessons never change it."
+    },
+    {
+      "kind": "read",
+      "id": "di-08",
+      "say": "It moves part of the way toward the level your play showed. Once it has settled, a normal game moves it about 30 points."
+    },
+    {
+      "kind": "read",
+      "id": "di-09",
+      "say": "Your dashboard's growth lever names the part furthest below typical for your level. Each part has three lessons: What, How and Improve.",
+      "rule": "Your index grades your choices, never your luck. Better choices raise it, whatever the tiles do."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

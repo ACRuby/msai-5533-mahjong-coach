@@ -1,0 +1,174 @@
+{
+  "id": "index-passing-improve",
+  "code": "PA3",
+  "title": "Passing: How to raise it",
+  "summary": "Practise choosing what to pass.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "pa3-01",
+      "say": "Here's a rack before the Charleston. Your best hand is Runs in Bams: 5, 6, 7 and 8.",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "Flower",
+        "East",
+        "2 Crak",
+        "Red Dragon",
+        "Joker"
+      ],
+      "lines": [
+        "practice/ladder"
+      ],
+      "meters": [
+        {
+          "label": "Runs, 5-6-7-8 in Bams",
+          "hand": "ladder",
+          "pin": {
+            "suit": "Bam",
+            "start": 5
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "pa3-02",
+      "say": "Tap every tile that Runs in Bams doesn't use.",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "Flower",
+        "East",
+        "2 Crak",
+        "Red Dragon",
+        "Joker"
+      ],
+      "answer": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "yes": "{tile} isn't part of Runs in Bams.",
+      "no": "{tile} is part of your Runs.",
+      "whys": {
+        "8": "Runs has no Flowers, so the Flower doesn't fit it.",
+        "12": "The Joker fits any group of Runs, since every group is 3 or more."
+      },
+      "notYet": "{n} more to find.",
+      "right": "The Flower, East, 2 Crak and Red Dragon don't fit Runs in Bams."
+    },
+    {
+      "kind": "choose",
+      "id": "pa3-03",
+      "say": "You pass three tiles. Which three cost your hand nothing?",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "Flower",
+        "East",
+        "2 Crak",
+        "Red Dragon",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "East, 2 Crak and Red Dragon",
+          "why": "None of them fit Runs in Bams, so your hand stays just as close.",
+          "glow": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "East, 2 Crak and a 6 Bam",
+          "why": "The 6 Bams are a group of Runs, so passing one moves you further away.",
+          "glow": [
+            9,
+            10,
+            2
+          ]
+        },
+        {
+          "text": "East, 2 Crak and the Joker",
+          "why": "Jokers can never be passed in the Charleston.",
+          "glow": [
+            9,
+            10,
+            12
+          ]
+        }
+      ],
+      "answer": 0,
+      "right": "None of them fit Runs in Bams, so your hand stays just as close."
+    },
+    {
+      "kind": "choose",
+      "id": "pa3-04",
+      "say": "The Flower doesn't fit Runs either. Why might you keep it for now?",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "Flower",
+        "East",
+        "2 Crak",
+        "Red Dragon",
+        "Joker"
+      ],
+      "glow": [
+        8
+      ],
+      "lines": [
+        "practice/bouquet"
+      ],
+      "options": [
+        {
+          "text": "It fits a backup hand, Flowers",
+          "why": "Flowers in Bams can use your 6s with your 5s or 7s, and the Flower too."
+        },
+        {
+          "text": "It fits Runs after all",
+          "why": "Runs has no Flowers. It's kept for the backup hand, Flowers."
+        }
+      ],
+      "answer": 0,
+      "right": "Flowers in Bams can use your 6s with your 5s or 7s, and the Flower too."
+    },
+    {
+      "kind": "read",
+      "id": "pa3-05",
+      "say": "Before every pass, ask: which tiles do my best hands use? Pass from the rest.",
+      "rule": "Pass tiles none of your best hands use. Keep pairs, groups and Jokers."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

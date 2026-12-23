@@ -1,0 +1,520 @@
+{
+  "id": "tiles",
+  "number": 1,
+  "track": "core",
+  "module": 1,
+  "title": "The tiles",
+  "summary": "The suits, Winds, Dragons, Flowers and Jokers.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "tiles-01",
+      "say": "A mahjong set has 152 tiles, but only seven kinds. By the end of this lesson you'll know every one.",
+      "more": "Take your time. You can go back a step whenever you like.",
+      "tiles": [
+        "1 Bam",
+        "5 Crak",
+        "9 Dot",
+        "East",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "direction": "The welcome. Smile in the voice and take it slowly: this is a new player’s first minute of the lessons.",
+      "voice": [
+        "Welcome. Let's start with the tiles themselves.",
+        "A full American mahjong set has a hundred and fifty-two tiles. That sounds like a lot, but there are only seven kinds, and you're looking at one of each right now.",
+        "By the end of this lesson, you'll be able to name every tile in the set. There's no rush, and you can always go back a step."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-16",
+      "say": "Tiles look different from set to set. Here are the same tiles in four different styles.",
+      "more": "Designer sets go furthest and swap every picture for a theme. The number, suit and name stay the same in every set.",
+      "rows": [
+        {
+          "label": "In this app",
+          "tiles": [
+            "1 Bam",
+            "5 Crak",
+            "5 Dot",
+            "East",
+            "Red Dragon",
+            "Green Dragon",
+            "White Dragon",
+            "Flower",
+            "Joker"
+          ]
+        },
+        {
+          "label": "Classic American",
+          "tiles": [
+            "1 Bam",
+            "5 Crak",
+            "5 Dot",
+            "East",
+            "Red Dragon",
+            "Green Dragon",
+            "White Dragon",
+            "Flower",
+            "Joker"
+          ],
+          "look": "american"
+        },
+        {
+          "label": "Chinese-style",
+          "tiles": [
+            "1 Bam",
+            "5 Crak",
+            "5 Dot",
+            "East",
+            "Red Dragon",
+            "Green Dragon",
+            "White Dragon",
+            "Flower",
+            "Joker"
+          ],
+          "look": "traditional"
+        },
+        {
+          "label": "Designer (garden)",
+          "tiles": [
+            "1 Bam",
+            "5 Crak",
+            "5 Dot",
+            "East",
+            "Red Dragon",
+            "Green Dragon",
+            "White Dragon",
+            "Flower",
+            "Joker"
+          ],
+          "look": "garden"
+        }
+      ],
+      "rule": "In any set: read the corner number or letter, and count the things. Each suit keeps its own picture. Jokers say JOKER.",
+      "direction": "The longest clip. Keep it light and unhurried, with a beat after each row is named so the eye can find it.",
+      "voice": [
+        "Before we meet each tile, a word about how they look. Every brand of mahjong tiles draws them its own way.",
+        "The top row is this app's tiles. Next is a classic American set, the kind many clubs play with, where the Red and Green Dragons are drawn as dragons. Then a Chinese-style set, with Chinese characters on the Dragons.",
+        "The last row is a designer set with a garden theme. Every picture is swapped: blueberries for Dots, garden canes for Bams, watering cans for the Dragons. Even then, the clues stay the same. The corner shows the number, and the Winds are big letters. Dots and Bams are still things you count. Each suit keeps one picture all the way through, so take a moment to match each picture to its suit. And the Joker still says JOKER.",
+        "That's why this lesson teaches the number, the suit and the name. They're the same in every set."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-02",
+      "say": "Most tiles belong to three suits: Bams, Craks and Dots. Each suit runs from 1 to 9.",
+      "more": "There are four of every tile: four 1 Bams, four 2 Bams, and so on. That makes 108 suit tiles.",
+      "rows": [
+        {
+          "label": "Bams",
+          "tiles": [
+            "1 Bam",
+            "5 Bam",
+            "9 Bam"
+          ]
+        },
+        {
+          "label": "Craks",
+          "tiles": [
+            "1 Crak",
+            "5 Crak",
+            "9 Crak"
+          ]
+        },
+        {
+          "label": "Dots",
+          "tiles": [
+            "1 Dot",
+            "5 Dot",
+            "9 Dot"
+          ]
+        }
+      ],
+      "direction": "Easy and even, with a little weight on “four copies”.",
+      "voice": [
+        "Most of the set belongs to three suits: Bams, Craks and Dots. You can see a few of each, one suit to a row.",
+        "Every suit counts from one to nine, and there are four copies of every tile. So there are four of the one Bam, four of the two Bam, and so on, all the way up to nine.",
+        "Those four copies will matter later. When you're waiting for a tile, it helps to know how many could still turn up."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-03",
+      "say": "Bams are bamboo sticks: count the sticks to read the number. The 1 Bam is the odd one out. It's a bird.",
+      "more": "Every suit tile has its number in the top corner too. On Bams it's green.",
+      "tiles": [
+        "1 Bam",
+        "2 Bam",
+        "3 Bam",
+        "4 Bam",
+        "5 Bam",
+        "6 Bam",
+        "7 Bam",
+        "8 Bam",
+        "9 Bam"
+      ],
+      "glow": [
+        0
+      ],
+      "direction": "Count along with the sticks. A friendly, knowing tone on “It’s a bird.”",
+      "voice": [
+        "These are the Bams. The name is short for bamboo.",
+        "Count the sticks and you have the number: two sticks on the two Bam, three on the three, all the way to nine.",
+        "The one surprise is the glowing tile on the left. The one Bam isn't a stick at all. It's a bird. New players often mistake it for a Flower, so give it a second look.",
+        "And if counting sticks feels slow, there's a small green number in the top corner of every Bam."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-04",
+      "say": "Craks show their number as a Chinese character, with the character for ten thousand underneath.",
+      "more": "You don't need to read Chinese: the red number in the corner tells you which Crak it is.",
+      "tiles": [
+        "1 Crak",
+        "2 Crak",
+        "3 Crak",
+        "4 Crak",
+        "5 Crak",
+        "6 Crak",
+        "7 Crak",
+        "8 Crak",
+        "9 Crak"
+      ],
+      "direction": "Reassuring on “You don’t need to read Chinese to play.”",
+      "voice": [
+        "Next, the Craks. The name comes from “character”, because each one is written in Chinese characters.",
+        "The character at the top is the number, one to nine. The character underneath means ten thousand. It's the same on every Crak, which makes it a quick way to spot the suit.",
+        "You don't need to read Chinese to play. The small red number in the corner tells you which Crak you're holding."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-05",
+      "say": "Dots are circles. Count them, or read the blue number in the corner.",
+      "more": "You may hear Dots called circles or balls. It's the same suit.",
+      "tiles": [
+        "1 Dot",
+        "2 Dot",
+        "3 Dot",
+        "4 Dot",
+        "5 Dot",
+        "6 Dot",
+        "7 Dot",
+        "8 Dot",
+        "9 Dot"
+      ],
+      "direction": "Light: this is the easy suit.",
+      "voice": [
+        "And the Dots. These are the easiest to read: just count the circles. One big circle on the one Dot, nine small ones on the nine.",
+        "On Dots, the corner number is blue.",
+        "You may hear other players call them circles or balls. It's the same suit."
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "tiles-06",
+      "say": "Tap the 5 Dot.",
+      "tiles": [
+        "3 Bam",
+        "5 Crak",
+        "5 Dot",
+        "7 Dot",
+        "5 Bam",
+        "2 Dot",
+        "9 Crak"
+      ],
+      "answer": [
+        2
+      ],
+      "yes": "That's it: five circles, the 5 Dot.",
+      "no": "That's the {tile}. Look for five circles.",
+      "whys": {
+        "1": "That's the 5 Crak: the right number, but Craks are characters. Look for circles.",
+        "4": "That's the 5 Bam: the right number, but Bams are sticks. Look for circles."
+      },
+      "right": "Five circles: the 5 Dot.",
+      "direction": "The first question: inviting, not a test. A little weight on “circles”.",
+      "voice": [
+        "Let's try one. Find the five Dot.",
+        "Careful: there's a five in every suit here, so the number alone won't do it. Look for the circles."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-07",
+      "say": "There are four Winds: North, East, West and South, four of each. The letter in the corner tells you which.",
+      "more": "The four players sit at the four Winds too. In practice games you sit at East.",
+      "tiles": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "direction": "Say N, E, W, S as four separate letters, then “news” as a word.",
+      "voice": [
+        "Now the Winds: North, East, West and South. There are four of each, so sixteen in all.",
+        "Each Wind shows its Chinese character, and the letter in the top corner, N, E, W or S, tells you which one it is. Said in that order, N, E, W, S spells “news”, and that's the order you'll usually see them in on the card.",
+        "The Winds do a second job, too: the four players at the table sit at the four Winds. In practice games, you're always East."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-08",
+      "say": "There are three Dragons: Red, Green and White, four of each. The White Dragon is often called Soap.",
+      "more": "Each row shows the same Dragon in four sets: this app, a classic American set, a Chinese-style set and a garden-themed set.",
+      "rows": [
+        {
+          "label": "Red",
+          "tiles": [
+            "Red Dragon"
+          ],
+          "looks": [
+            "storybook",
+            "american",
+            "traditional",
+            "garden"
+          ]
+        },
+        {
+          "label": "Green",
+          "tiles": [
+            "Green Dragon"
+          ],
+          "looks": [
+            "storybook",
+            "american",
+            "traditional",
+            "garden"
+          ]
+        },
+        {
+          "label": "White (Soap)",
+          "tiles": [
+            "White Dragon"
+          ],
+          "looks": [
+            "storybook",
+            "american",
+            "traditional",
+            "garden"
+          ]
+        }
+      ],
+      "direction": "Slower in the third paragraph: it walks along three rows of tiles.",
+      "voice": [
+        "Next come the Dragons: Red, Green and White, with four of each.",
+        "In this app, each one is a dragon's head in its own colour. The White Dragon sits inside a blue frame, and that frame is why players call it Soap: it looks a little like a bar of soap.",
+        "Beside each one is the same Dragon in three other sets. In a classic American set, the Red and Green Dragons are drawn as dragons. In a Chinese-style set, the Red Dragon is a red character that means “middle”, the Green Dragon a green character that means “to prosper”, and Soap is a plain blue frame. In the garden set, they're a red and a green watering can, with their suit's name on them.",
+        "Whatever the set, the colour is what to look for, and Soap is nearly always some kind of frame."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-09",
+      "say": "Each Dragon goes with a suit: Red with Craks, Green with Bams, White with Dots.",
+      "more": "When a hand on the card asks for a suit's Dragon, this is how you know which one. Soap also stands for zero in a year, like the 0 in 2026.",
+      "tiles": [
+        "Red Dragon",
+        "1 Crak",
+        "Green Dragon",
+        "1 Bam",
+        "White Dragon",
+        "1 Dot"
+      ],
+      "glow": [
+        0,
+        2,
+        4
+      ],
+      "rule": "Red goes with Craks, Green with Bams, White (Soap) with Dots.",
+      "direction": "The most important clip in the lesson. Slow down on the three pairs: Red with Craks, Green with Bams, Soap with Dots.",
+      "voice": [
+        "Here's the one thing in this lesson worth learning by heart. Each Dragon belongs to a suit.",
+        "Red goes with Craks. Green goes with Bams. And White, Soap, goes with Dots.",
+        "A way to remember it: bamboo is green, so Green goes with Bams. Craks are the red suit, so Red goes with Craks. That leaves Soap for the Dots.",
+        "Some sets make this easy by printing the suit's name, CRAK or BAM, right on the Dragon.",
+        "This matters because the card often asks for the Dragon that matches a suit. And one more thing about Soap: on the card, it can also stand for a zero, like the zero in twenty twenty-six."
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "tiles-10",
+      "say": "Tap the Dragon that goes with Bams.",
+      "tiles": [
+        "Red Dragon",
+        "3 Bam",
+        "White Dragon",
+        "3 Crak",
+        "Green Dragon",
+        "3 Dot"
+      ],
+      "answer": [
+        4
+      ],
+      "yes": "That's it: the Green Dragon goes with Bams.",
+      "no": "That's the {tile}. Look for a Dragon.",
+      "whys": {
+        "0": "That's the Red Dragon. It goes with Craks.",
+        "2": "That's Soap, the White Dragon. It goes with Dots."
+      },
+      "right": "The Green Dragon goes with Bams.",
+      "direction": "Inviting. The hint is a gentle nudge, with a smile.",
+      "voice": [
+        "Your turn. Tap the Dragon that goes with Bams.",
+        "If you're not sure, think about what colour bamboo is."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-11",
+      "say": "There are eight Flowers. Any two Flowers count as the same tile, even when their pictures differ.",
+      "more": "Some Flowers have numbers or season names on them. Ignore those: any Flower is a Flower.",
+      "rows": [
+        {
+          "label": "In this app",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "Flower"
+          ]
+        },
+        {
+          "label": "Classic American",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "Flower"
+          ],
+          "look": "american"
+        },
+        {
+          "label": "Chinese-style",
+          "tiles": [
+            "Flower"
+          ],
+          "look": "traditional"
+        },
+        {
+          "label": "Designer (garden)",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower",
+            "Flower"
+          ],
+          "look": "garden"
+        }
+      ],
+      "direction": "Warm: “every Flower counts the same” is good news.",
+      "voice": [
+        "These are the Flowers. There are eight of them, and here's the useful part: every Flower counts the same.",
+        "The pictures are all different. In this app, four show plants and four show the seasons. But in play, a Flower is just a Flower, so any two of them make a pair.",
+        "Look at the classic American row: each Flower carries a number and the name of a season. Ignore those. In American mahjong, any Flower is a Flower, whatever is written on it.",
+        "Every brand draws its Flowers its own way: flowers, trees, even sea creatures. Underneath are a simple one from a Chinese-style set, and tulips from the garden set."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-12",
+      "say": "There are eight Jokers. A Joker can stand in for any tile in a group of three or more, never a pair or a single.",
+      "more": "Lesson 3 is all about Jokers.",
+      "rows": [
+        {
+          "label": "In this app",
+          "tiles": [
+            "Joker",
+            "Joker"
+          ]
+        },
+        {
+          "label": "Classic American",
+          "tiles": [
+            "Joker"
+          ],
+          "look": "american"
+        },
+        {
+          "label": "Plain",
+          "tiles": [
+            "Joker"
+          ],
+          "look": "traditional"
+        },
+        {
+          "label": "Designer (garden)",
+          "tiles": [
+            "Joker"
+          ],
+          "look": "garden"
+        }
+      ],
+      "direction": "A touch of enthusiasm, still calm. Clear and firm on the rule: never in a pair, never alone.",
+      "voice": [
+        "And last, the Jokers. There are eight, and they're the most useful tiles in the set.",
+        "A Joker can take the place of any tile, but only in a group of three or more matching tiles. It can never be part of a pair, and it can never stand alone.",
+        "Here, every Joker shows an animal from the Chinese zodiac, and you can choose yours in Settings. Underneath are Jokers from three other sets: a classic American one over a round emblem, a plain one with a gold star, and a smiling sun from the garden set. In designer sets a Joker might be anything, a mermaid, a witch or the sun, but nearly all of them say JOKER.",
+        "Lesson three is all about them."
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "tiles-15",
+      "say": "One last look, with every kind mixed together. Tap the 1 Bam.",
+      "tiles": [
+        "Flower",
+        "1 Dot",
+        "Joker",
+        "1 Bam",
+        "White Dragon",
+        "1 Crak"
+      ],
+      "answer": [
+        3
+      ],
+      "yes": "That's it: the bird is the 1 Bam.",
+      "no": "That's the {tile}. The 1 Bam is the bird.",
+      "whys": {
+        "0": "That's a Flower: no number in the corner. The 1 Bam has a green 1.",
+        "1": "That's the 1 Dot: one big circle.",
+        "2": "That's a Joker. The 1 Bam is the bird.",
+        "4": "That's Soap, the White Dragon. The 1 Bam is the bird.",
+        "5": "That's the 1 Crak: the character for one."
+      },
+      "right": "The bird is the 1 Bam.",
+      "direction": "Encouraging, as if the player already knows it.",
+      "voice": [
+        "One last look, with everything mixed together. Find the one Bam.",
+        "Remember, it doesn't look like the other Bams."
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "tiles-14",
+      "say": "That's every tile: 108 suit tiles, 16 Winds, 12 Dragons, 8 Flowers and 8 Jokers. 152 in all.",
+      "more": "Many sets also come with spare Jokers, extra Flowers and blank tiles. A game uses just these 152. Next: reading the card.",
+      "bullets": [
+        "Bams are sticks. The 1 Bam is a bird.",
+        "Craks are characters.",
+        "Dots are circles.",
+        "Winds: North, East, West, South.",
+        "Dragons: Red, Green and White (Soap), each with a suit.",
+        "Flowers all count the same.",
+        "Jokers join groups of three or more."
+      ],
+      "rule": "152 tiles: three suits, Winds, Dragons, Flowers and Jokers.",
+      "direction": "Wrap up warmly, and slow down for the two things to remember.",
+      "voice": [
+        "And that's the whole set. A hundred and eight suit tiles, sixteen Winds, twelve Dragons, eight Flowers and eight Jokers. A hundred and fifty-two in all.",
+        "When you open a real set, you may find a few extra tiles: spare Jokers, extra Flowers or blank ones. Those are spares, and a game always uses a hundred and fifty-two.",
+        "If you remember just two things from today, make them these. The one Bam is a bird. And each Dragon has its suit: Red with Craks, Green with Bams, and Soap with Dots.",
+        "Next, we'll look at the card: the list of hands you're trying to make."
+      ]
+    }
+  ]
+}

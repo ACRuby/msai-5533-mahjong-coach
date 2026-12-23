@@ -1,0 +1,123 @@
+{
+  "id": "adv-one-exposure",
+  "code": "C1",
+  "title": "Reading one shown group",
+  "summary": "List the card hands a shown group could belong to.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "c1-01",
+      "say": "When a player shows a group, it's a big clue. Check which card hands it could belong to."
+    },
+    {
+      "kind": "read",
+      "id": "c1-02",
+      "say": "A shown group must match one whole group on the card: the same tile, and the same size.",
+      "more": "Nothing can be added to a group once it's shown."
+    },
+    {
+      "kind": "choose",
+      "id": "c1-03",
+      "say": "North shows three Flowers. Could North be making Flowers (six Flowers in one group)?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/bouquet"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "A shown group can't grow, and Flowers needs all six in one group."
+        },
+        {
+          "text": "Yes",
+          "why": "Flowers needs six in one group, and North's three can never become six."
+        }
+      ],
+      "answer": 0,
+      "right": "A shown group can't grow, and Flowers needs all six in one group."
+    },
+    {
+      "kind": "choose",
+      "id": "c1-04",
+      "say": "Which hand could North's three Flowers belong to?",
+      "rows": [
+        {
+          "label": "North shows",
+          "tiles": [
+            "Flower",
+            "Flower",
+            "Flower"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "line": "practice/echo",
+          "why": "Like numbers starts with exactly three Flowers."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "Pairs is concealed, so a player making it can't show anything."
+        },
+        {
+          "line": "practice/compass",
+          "why": "Winds has two Flowers, not three."
+        }
+      ],
+      "answer": 0,
+      "right": "Like numbers starts with exactly three Flowers."
+    },
+    {
+      "kind": "choose",
+      "id": "c1-05",
+      "say": "East shows five 4 Bams: three real and two Jokers. Which hands could that be?",
+      "rows": [
+        {
+          "label": "East shows",
+          "tiles": [
+            "4 Bam",
+            "4 Bam",
+            "4 Bam",
+            "Joker",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Runs or Dragons",
+          "why": "Both have a group of five of one number."
+        },
+        {
+          "text": "Like numbers",
+          "why": "Like numbers has groups of four, not five."
+        },
+        {
+          "text": "Flowers",
+          "why": "Flowers has groups of four and six, not five."
+        }
+      ],
+      "answer": 0,
+      "right": "Both have a group of five of one number."
+    },
+    {
+      "kind": "read",
+      "id": "c1-06",
+      "say": "One shown group narrows it down. A second one usually tells you the hand.",
+      "rule": "A shown group is a big clue. Find every card hand it could belong to."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

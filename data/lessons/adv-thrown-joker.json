@@ -1,0 +1,87 @@
+{
+  "id": "adv-thrown-joker",
+  "code": "B3",
+  "title": "When someone throws a Joker",
+  "summary": "Read a thrown Joker as a warning.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "b3-01",
+      "say": "Jokers are precious, so a thrown Joker is unusual. It's often a clue."
+    },
+    {
+      "kind": "read",
+      "id": "b3-02",
+      "say": "A player close to mahjong may throw a Joker when the tile they still need is a single or in a pair.",
+      "more": "Jokers can't go in singles or pairs, so the Joker is no use to them any more."
+    },
+    {
+      "kind": "choose",
+      "id": "b3-03",
+      "say": "West throws a Joker. What might that mean?",
+      "options": [
+        {
+          "text": "West may be close to winning",
+          "why": "Players rarely let a Joker go unless their hand no longer needs one."
+        },
+        {
+          "text": "West is far behind",
+          "why": "A player far from winning would usually keep a Joker."
+        }
+      ],
+      "answer": 0,
+      "right": "Players rarely let a Joker go unless their hand no longer needs one."
+    },
+    {
+      "kind": "choose",
+      "id": "b3-04",
+      "say": "West shows four 5 Bams and four 5 Craks, and has just thrown a Joker. Which tile is safest to throw?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Bam",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak",
+            "5 Crak"
+          ]
+        }
+      ],
+      "tiles": [
+        "5 Dot",
+        "Red Dragon",
+        "Flower"
+      ],
+      "options": [
+        {
+          "text": "The 5 Dot",
+          "why": "West's two suits are Bams and Craks, so a Dot can't help."
+        },
+        {
+          "text": "The Red Dragon",
+          "why": "Like numbers ends with a Dragon, and Red goes with Craks."
+        },
+        {
+          "text": "The Flower",
+          "why": "Like numbers starts with three Flowers, and West shows none yet."
+        }
+      ],
+      "answer": 0,
+      "right": "West's two suits are Bams and Craks, so a Dot can't help."
+    },
+    {
+      "kind": "read",
+      "id": "b3-05",
+      "say": "When you see a thrown Joker, slow down. Throw tiles that can't help the player who threw it.",
+      "rule": "A thrown Joker can mean that player is close to winning. Play safer."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

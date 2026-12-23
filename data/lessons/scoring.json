@@ -1,0 +1,149 @@
+{
+  "id": "scoring",
+  "number": 9,
+  "track": "core",
+  "module": 6,
+  "title": "Dead hands and scoring",
+  "summary": "When a hand is dead, and who pays what.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "scoring-01",
+      "say": "A hand is dead when it can't win any more. A dead hand stops drawing and discarding for the rest of that hand.",
+      "more": "That happens after a false mahjong, or when a player's exposed groups can't make any hand on the card."
+    },
+    {
+      "kind": "choose",
+      "id": "scoring-02",
+      "say": "West has these four Norths face up. Can that be part of any hand on the practice card?",
+      "tiles": [
+        "North",
+        "North",
+        "North",
+        "North"
+      ],
+      "lines": [
+        "practice/compass"
+      ],
+      "options": [
+        {
+          "text": "Yes, in the Winds hand",
+          "why": "The Winds hand has three Norths, and a shown group can't change size."
+        },
+        {
+          "text": "No, West's hand is dead",
+          "why": "No hand on the card has four Norths, so West's hand is dead."
+        }
+      ],
+      "answer": 1,
+      "right": "No hand on the card has four Norths, so West's hand is dead."
+    },
+    {
+      "kind": "read",
+      "id": "scoring-03",
+      "say": "Any player may call a hand dead. If you're right, that hand is dead. If you're mistaken, yours is.",
+      "more": "In a game, use Call a hand dead… under the table. Three dead hands end the hand."
+    },
+    {
+      "kind": "read",
+      "id": "scoring-04",
+      "say": "Now paying. Each hand on the card has a value: the practice card's first line is worth 25.",
+      "lines": [
+        "practice/ladder"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "scoring-05",
+      "say": "You win that 25-point hand by calling West's discard. What does West pay you?",
+      "options": [
+        {
+          "text": "25",
+          "why": "The player whose discard you won with pays double."
+        },
+        {
+          "text": "50",
+          "why": "The player whose discard you won with pays double: 50."
+        },
+        {
+          "text": "100",
+          "why": "The discarder pays double, not four times: 50."
+        }
+      ],
+      "answer": 1,
+      "right": "The player whose discard you won with pays double: 50."
+    },
+    {
+      "kind": "choose",
+      "id": "scoring-06",
+      "say": "Same win: you called West's discard for a 25-point hand. What do South and North each pay?",
+      "options": [
+        {
+          "text": "Nothing",
+          "why": "Everyone pays the winner; only a wall game pays nothing."
+        },
+        {
+          "text": "25 each",
+          "why": "They didn't throw the tile, so they pay the hand's value once: 25."
+        },
+        {
+          "text": "50 each",
+          "why": "Only the player who threw the winning tile pays double."
+        }
+      ],
+      "answer": 1,
+      "right": "They didn't throw the tile, so they pay the hand's value once: 25."
+    },
+    {
+      "kind": "choose",
+      "id": "scoring-07",
+      "say": "This time you draw the winning tile yourself. What does each player pay?",
+      "options": [
+        {
+          "text": "25",
+          "why": "When you draw it yourself, everyone pays double."
+        },
+        {
+          "text": "50",
+          "why": "When you draw it yourself, all three pay double: 50 each."
+        },
+        {
+          "text": "75",
+          "why": "Self-drawn doubles the payment, so 25 becomes 50."
+        }
+      ],
+      "answer": 1,
+      "right": "When you draw it yourself, all three pay double: 50 each.",
+      "rule": "The player who threw the winning tile pays double. A self-drawn win is paid double by everyone."
+    },
+    {
+      "kind": "choose",
+      "id": "scoring-08",
+      "say": "Self-drawn again, and no Jokers anywhere in your hand. What does each player pay?",
+      "options": [
+        {
+          "text": "50",
+          "why": "No Jokers doubles it again, on top of self-drawn."
+        },
+        {
+          "text": "75",
+          "why": "Each doubling multiplies by two: 25, then 50, then 100."
+        },
+        {
+          "text": "100",
+          "why": "Self-drawn doubles it to 50, and no Jokers doubles it again: 100 each."
+        }
+      ],
+      "answer": 2,
+      "right": "Self-drawn doubles it to 50, and no Jokers doubles it again: 100 each."
+    },
+    {
+      "kind": "read",
+      "id": "scoring-09",
+      "say": "If the wall runs out and nobody wins, it's a wall game: nobody pays. When someone does win, a dead hand still pays them.",
+      "more": "A game is four hands. The most points wins; if that's a tie, the most hands won.",
+      "rule": "A wall game pays nothing. A dead hand still pays the winner."
+    }
+  ]
+}

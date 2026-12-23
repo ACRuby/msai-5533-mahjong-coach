@@ -1,0 +1,109 @@
+{
+  "id": "adv-stop-or-keep",
+  "code": "A3",
+  "title": "Stop or keep passing?",
+  "summary": "Decide on the second Charleston.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "a3-01",
+      "say": "After the first Charleston, everyone votes on a second one. A single no stops it. How do you decide?"
+    },
+    {
+      "kind": "read",
+      "id": "a3-02",
+      "say": "Count your loners. A second Charleston means passing three more tiles, so you need three you can spare."
+    },
+    {
+      "kind": "choose",
+      "id": "a3-03",
+      "say": "Your Bams are building Runs. Vote for a second Charleston?",
+      "tiles": [
+        "3 Bam",
+        "3 Bam",
+        "3 Bam",
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "5 Bam",
+        "5 Bam",
+        "North",
+        "West",
+        "Red Dragon",
+        "9 Crak",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Yes, keep passing",
+          "why": "You have four loners, so three more passes cost you nothing."
+        },
+        {
+          "text": "No, stop",
+          "why": "With four loners, passing three more could bring you useful tiles."
+        }
+      ],
+      "answer": 0,
+      "right": "You have four loners, so three more passes cost you nothing."
+    },
+    {
+      "kind": "choose",
+      "id": "a3-04",
+      "say": "Now your Bams are nearly done. Vote again?",
+      "tiles": [
+        "3 Bam",
+        "3 Bam",
+        "3 Bam",
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "5 Bam",
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "North",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "No, stop",
+          "why": "You have only one loner, so three passes would break up your hand."
+        },
+        {
+          "text": "Yes, keep passing",
+          "why": "You'd have to give away two of your Bams."
+        }
+      ],
+      "answer": 0,
+      "right": "You have only one loner, so three passes would break up your hand."
+    },
+    {
+      "kind": "read",
+      "id": "a3-05",
+      "say": "Watch what comes to you, too. Players pass what they don't want."
+    },
+    {
+      "kind": "choose",
+      "id": "a3-06",
+      "say": "Your left neighbour passed you three Craks. What does that suggest?",
+      "options": [
+        {
+          "text": "They probably aren't collecting Craks",
+          "why": "Players pass what they don't need, so Craks may be safer to throw them later."
+        },
+        {
+          "text": "They're collecting Craks",
+          "why": "Players keep what they collect and pass what they don't."
+        }
+      ],
+      "answer": 0,
+      "right": "Players pass what they don't need, so Craks may be safer to throw them later.",
+      "rule": "Keep passing only if you have three tiles you really don't need. Watch what your neighbours pass you."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

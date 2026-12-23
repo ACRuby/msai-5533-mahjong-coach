@@ -1,0 +1,493 @@
+{
+  "id": "guided-hand-1",
+  "code": "GH1",
+  "track": "guided",
+  "module": 2,
+  "audience": "admin",
+  "title": "Picking your hand",
+  "summary": "Choose a main plan and a backup from the card, and spot your loners.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "gh1-01-meet",
+      "say": "These are your 13 tiles. Your job today: pick ONE hand from the card to build. Think of the card like a menu.",
+      "more": "You're not the dealer, so you have 13 tiles, not 14.",
+      "tiles": [
+        "4 Dot",
+        "North",
+        "3 Dot",
+        "Joker",
+        "5 Dot",
+        "9 Crak",
+        "4 Dot",
+        "Red Dragon",
+        "5 Dot",
+        "Flower",
+        "3 Dot",
+        "4 Dot",
+        "5 Dot"
+      ]
+    },
+    {
+      "kind": "sort",
+      "id": "gh1-02-sort",
+      "say": "Messy tiles hide patterns. Tap Sort to line them up.",
+      "tiles": [
+        "4 Dot",
+        "North",
+        "3 Dot",
+        "Joker",
+        "5 Dot",
+        "9 Crak",
+        "4 Dot",
+        "Red Dragon",
+        "5 Dot",
+        "Flower",
+        "3 Dot",
+        "4 Dot",
+        "5 Dot"
+      ],
+      "right": "Now tiles of the same kind sit together, so patterns are easier to see."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh1-03-joker",
+      "say": "Every hand has special tiles. Tap your Joker.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        12
+      ],
+      "yes": "That's your Joker. It's wild, but it can only join groups of three or more.",
+      "no": "That's the {tile}. Look for the tile that says JOKER.",
+      "right": "That's your Joker. It's wild, but it can only join groups of three or more."
+    },
+    {
+      "kind": "choose",
+      "id": "gh1-04-pattern",
+      "say": "Look at your Dots: 3, 3, 4, 4, 4, 5, 5, 5. What do you notice?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "options": [
+        {
+          "text": "Numbers in a row",
+          "why": "Your Dots are 3, 4 and 5: three numbers in a row."
+        },
+        {
+          "text": "All the same number",
+          "why": "You have three different numbers in your Dots: 3, 4 and 5."
+        },
+        {
+          "text": "Lots of Winds",
+          "why": "You have just one Wind, the North."
+        }
+      ],
+      "answer": 0,
+      "right": "Your Dots are 3, 4 and 5: three numbers in a row."
+    },
+    {
+      "kind": "choose",
+      "id": "gh1-05-section",
+      "say": "The card is split into sections. Which section goes with numbers in a row?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Runs",
+          "why": "Runs are numbers in a row in one suit, so start in the Runs section."
+        },
+        {
+          "text": "Pairs",
+          "why": "Pairs needs lots of pairs, and we'll check it soon, but look for runs first."
+        },
+        {
+          "text": "Winds",
+          "why": "You only have one Wind, the North, which isn't enough to build on."
+        },
+        {
+          "text": "Dragons",
+          "why": "You only have one Dragon, the Red, which isn't enough to build on."
+        }
+      ],
+      "answer": 0,
+      "right": "Runs are numbers in a row in one suit, so start in the Runs section."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh1-06-runs-fit",
+      "say": "Tap every tile that fits Runs. Look for 3s, 4s, 5s and 6s, and don't forget your specials.",
+      "more": "Here Runs is 3-4-5-6 in Dots: 333 444 555 66666. Tiles that help a hand are its friends.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "lines": [
+        "practice/ladder"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12
+      ],
+      "yes": "Yes, that {tile} fits.",
+      "no": "That {tile} isn't part of Runs in Dots.",
+      "whys": {
+        "8": "9 Crak is a Crak, and Runs uses one suit.",
+        "9": "Runs has no Winds.",
+        "10": "Runs has no Dragons.",
+        "11": "Runs has no Flowers.",
+        "12": "Yes. Every group in Runs is three or more, so your Joker fits."
+      },
+      "notYet": "There are still {n} friends hiding. Look again.",
+      "right": "9 of your tiles fit. A full hand is 14, so you're 5 tiles away.",
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tap-groups",
+      "id": "gh1-07-joker-spots",
+      "say": "Your Joker can't go just anywhere. Tap every group where it's allowed.",
+      "more": "Here are Runs and Pairs, group by group.",
+      "hands": [
+        "ladder",
+        "stairs"
+      ],
+      "answer": [
+        "ladder/0",
+        "ladder/1",
+        "ladder/2",
+        "ladder/3"
+      ],
+      "yes": "Yes, that's a group of {size}, so a Joker can join.",
+      "no": "That's a group of {size}, and Jokers only join groups of three or more.",
+      "right": "In Runs your Joker fits any group; in Pairs it fits none. That's a big reason Runs is strong."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh1-08-backup-fit",
+      "say": "Good players always check a second hand. Try Flowers with 4s and 5s. Tap every tile that fits.",
+      "more": "Here Flowers is FFFFFF 4444 5555, in Dots.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "lines": [
+        "practice/bouquet"
+      ],
+      "answer": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12
+      ],
+      "yes": "Yes, that {tile} fits.",
+      "no": "That {tile} isn't part of Flowers with 4s and 5s.",
+      "whys": {
+        "0": "Flowers here uses 4s and 5s, not 3s.",
+        "1": "Flowers here uses 4s and 5s, not 3s.",
+        "8": "Flowers uses one suit, and 9 Crak isn't a Dot.",
+        "9": "Flowers has no Winds.",
+        "10": "Flowers has no Dragons.",
+        "11": "Yes, Flowers starts with six Flowers.",
+        "12": "Yes, your Joker can join the Flowers or a group of four."
+      },
+      "notYet": "There are still {n} friends hiding. Look again.",
+      "right": "8 tiles fit, so you're 6 away. Not as close as Runs, but worth remembering.",
+      "meters": [
+        {
+          "label": "Flowers, 4-5",
+          "hand": "bouquet",
+          "pin": {
+            "start": 4
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh1-09-trap",
+      "say": "This one looks tempting. You already have three pairs. But will your Joker help with Pairs?",
+      "more": "Pairs is also concealed (the C): you can't call tiles other players throw.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "lines": [
+        "practice/stairs"
+      ],
+      "options": [
+        {
+          "text": "No",
+          "why": "Every group in Pairs is a pair, so your Joker is stuck."
+        },
+        {
+          "text": "Yes",
+          "why": "Pairs is all pairs, and Jokers only join groups of three or more."
+        }
+      ],
+      "answer": 0,
+      "right": "Every group in Pairs is a pair, so your Joker is stuck.",
+      "meters": [
+        {
+          "label": "Pairs",
+          "hand": "stairs"
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh1-10-main",
+      "say": "Which hand should be your main plan?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "meters": [
+        {
+          "label": "Runs",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        },
+        {
+          "label": "Flowers",
+          "hand": "bouquet",
+          "pin": {
+            "start": 4
+          }
+        },
+        {
+          "label": "Pairs",
+          "hand": "stairs"
+        }
+      ],
+      "options": [
+        {
+          "text": "Runs",
+          "why": "It's the closest, and your Joker can go in any of its groups."
+        },
+        {
+          "text": "Flowers",
+          "why": "Flowers makes a great backup, but Runs is one tile closer."
+        },
+        {
+          "text": "Pairs",
+          "why": "It's the farthest away, and your Joker can't help."
+        }
+      ],
+      "answer": 0,
+      "right": "It's the closest, and your Joker can go in any of its groups.",
+      "rule": "Pick the hand you're closest to. If two are close, pick the one where your Jokers help."
+    },
+    {
+      "kind": "choose",
+      "id": "gh1-11-backup",
+      "say": "Tiles don't always come the way you want. Smart players keep a backup. Which is the best backup?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "Flowers",
+          "why": "It uses the same 4s, 5s and Joker as Runs, so you give nothing up to keep it.",
+          "glow": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            12
+          ]
+        },
+        {
+          "text": "Pairs",
+          "why": "It needs a different shape, and your Joker can't help."
+        },
+        {
+          "text": "Winds",
+          "why": "You only have one Wind, so it's 11 tiles away."
+        }
+      ],
+      "answer": 0,
+      "right": "It uses the same 4s, 5s and Joker as Runs, so you give nothing up to keep it.",
+      "rule": "The best backup shares tiles with your main plan."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh1-12-loners",
+      "say": "Now find your loners: tiles that don't help Runs or Flowers.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        8,
+        9,
+        10
+      ],
+      "yes": "Yes, the {tile} doesn't help either plan.",
+      "no": "That {tile} helps one of your plans.",
+      "whys": {
+        "0": "That 3 helps Runs, your main plan. Keep it.",
+        "1": "That 3 helps Runs, your main plan. Keep it.",
+        "2": "That 4 helps both plans, so keep it.",
+        "3": "That 4 helps both plans, so keep it.",
+        "4": "That 4 helps both plans, so keep it.",
+        "5": "That 5 helps both plans, so keep it.",
+        "6": "That 5 helps both plans, so keep it.",
+        "7": "That 5 helps both plans, so keep it.",
+        "11": "The Flower helps Flowers, your backup. Keep it for now.",
+        "12": "Your Joker helps both plans. Keep it."
+      },
+      "notYet": "There are still {n} loners hiding. Look again.",
+      "right": "These three are your loners. In the next lesson, you'll trade them away in the Charleston."
+    },
+    {
+      "kind": "read",
+      "id": "gh1-13-recap",
+      "say": "You've picked your hand. Here's what you did:",
+      "bullets": [
+        "Sort your tiles.",
+        "Find the section where most of your tiles fit.",
+        "Pick a main plan and a backup, and spot your loners."
+      ],
+      "more": "Next: try one yourself, with a new deal and less help."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "game-night",
+  "code": "7.3",
+  "module": 7,
+  "title": "First game night checklist",
+  "summary": "What to bring and check before a real-table game.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "night-01",
+      "say": "Ready to play at a real table? Here's what to bring, and what to check."
+    },
+    {
+      "kind": "read",
+      "id": "night-02",
+      "say": "A set of 152 tiles: three suits, Winds, Dragons, eight Flowers and eight Jokers.",
+      "tiles": [
+        "1 Bam",
+        "1 Crak",
+        "1 Dot",
+        "East",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "night-03",
+      "say": "A card for every player. A new card comes out every year, and everyone should use the same one."
+    },
+    {
+      "kind": "read",
+      "id": "night-04",
+      "say": "Four racks to hold the tiles, a pair of dice, and something to keep score with."
+    },
+    {
+      "kind": "choose",
+      "id": "night-05",
+      "say": "Before you start, what's worth counting?",
+      "options": [
+        {
+          "text": "The tiles: 152 in all",
+          "why": "A missing Joker or Flower changes the game, so count first."
+        },
+        {
+          "text": "The dice",
+          "why": "There are just two dice; it's the tiles that go missing."
+        },
+        {
+          "text": "Nothing",
+          "why": "A missing tile can spoil a game, so it's worth a count."
+        }
+      ],
+      "answer": 0,
+      "right": "A missing Joker or Flower changes the game, so count first."
+    },
+    {
+      "kind": "choose",
+      "id": "night-06",
+      "say": "Your friends have last year's card, and you have this year's. What should you do?",
+      "options": [
+        {
+          "text": "All use the same card",
+          "why": "The hands change every year, so everyone needs the same card."
+        },
+        {
+          "text": "Use whichever you have",
+          "why": "Different cards have different hands, so you'd disagree about who won."
+        }
+      ],
+      "answer": 0,
+      "right": "The hands change every year, so everyone needs the same card."
+    },
+    {
+      "kind": "read",
+      "id": "night-07",
+      "say": "You're ready for game night. Your checklist:",
+      "bullets": [
+        "152 tiles, with 8 Jokers and 8 Flowers.",
+        "The same year's card for everyone.",
+        "Racks, dice and a way to keep score.",
+        "House rules agreed before the first hand."
+      ],
+      "rule": "Count the tiles and agree on the card before you start."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "index-finishing-improve",
+  "code": "FI3",
+  "title": "Finishing: How to raise it",
+  "summary": "Practise spotting and claiming your wins.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "fi3-01",
+      "say": "There are no hints: the app won't tell you when you've won. Spotting it is part of the skill."
+    },
+    {
+      "kind": "choose",
+      "id": "fi3-02",
+      "say": "When should you check for mahjong?",
+      "options": [
+        {
+          "text": "On every draw and every discard",
+          "why": "A win can come from your own draw or from another player's discard."
+        },
+        {
+          "text": "Only on your own draws",
+          "why": "You can also win with another player's discard, so check those too."
+        }
+      ],
+      "answer": 0,
+      "right": "A win can come from your own draw or from another player's discard."
+    },
+    {
+      "kind": "choose",
+      "id": "fi3-03",
+      "say": "Here are your tiles after you draw. What do you do?",
+      "tiles": [
+        "2 Dot",
+        "2 Dot",
+        "2 Dot",
+        "3 Dot",
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "Joker"
+      ],
+      "lines": [
+        "practice/ladder"
+      ],
+      "options": [
+        {
+          "text": "Declare mahjong",
+          "why": "Your tiles make Runs in Dots, 2 to 5, with the Joker in the 5s: that's a win."
+        },
+        {
+          "text": "Discard a tile",
+          "why": "These tiles already make Runs; discarding one would throw the win away."
+        }
+      ],
+      "answer": 0,
+      "right": "Your tiles make Runs in Dots, 2 to 5, with the Joker in the 5s: that's a win."
+    },
+    {
+      "kind": "choose",
+      "id": "fi3-04",
+      "say": "You've drawn your winning tile. When do you declare?",
+      "options": [
+        {
+          "text": "Before you discard",
+          "why": "A win is declared before you discard, or it's gone."
+        },
+        {
+          "text": "After you discard",
+          "why": "Once you discard, the chance has gone: declare first."
+        }
+      ],
+      "answer": 0,
+      "right": "A win is declared before you discard, or it's gone."
+    },
+    {
+      "kind": "choose",
+      "id": "fi3-05",
+      "say": "You think you've won, but one group may not match the card. What do you do?",
+      "options": [
+        {
+          "text": "Check it against the card first",
+          "why": "A false mahjong kills your hand and counts against Finishing."
+        },
+        {
+          "text": "Declare and hope",
+          "why": "A hand that doesn't match the card is a false mahjong: your hand dies, and Finishing counts it."
+        }
+      ],
+      "answer": 0,
+      "right": "A false mahjong kills your hand and counts against Finishing."
+    },
+    {
+      "kind": "read",
+      "id": "fi3-06",
+      "say": "If your tiles ever fit two hands, declare the one that pays more. The card shows each hand's value.",
+      "lines": [
+        "practice/ladder",
+        "practice/stairs"
+      ],
+      "rule": "Check every draw and discard for a win. Match it to the card, then declare the hand that pays most."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

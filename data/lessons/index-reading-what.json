@@ -1,0 +1,50 @@
+{
+  "id": "index-reading-what",
+  "code": "TR1",
+  "title": "Table reading: What it measures",
+  "summary": "What the part of your index about dead hands looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "tr1-01",
+      "say": "Sometimes a hand can't be finished any more, because the tiles it needs are gone. Table reading asks whether you noticed."
+    },
+    {
+      "kind": "read",
+      "id": "tr1-02",
+      "say": "Table reading is 10% of your index."
+    },
+    {
+      "kind": "read",
+      "id": "tr1-03",
+      "say": "It covers stopping a dead hand of your own, and calling out another player's dead hand."
+    },
+    {
+      "kind": "choose",
+      "id": "tr1-04",
+      "say": "In a whole game, none of your hands ever becomes impossible. What's your Table reading score?",
+      "options": [
+        {
+          "text": "Empty",
+          "why": "Table reading counts only the moments that test you. With none, its share goes to the others."
+        },
+        {
+          "text": "100",
+          "why": "No test means no score, not a free 100."
+        }
+      ],
+      "answer": 0,
+      "right": "Table reading counts only the moments that test you. With none, its share goes to the others."
+    },
+    {
+      "kind": "read",
+      "id": "tr1-05",
+      "say": "There's little luck in Table reading: it's about noticing what you can see.",
+      "rule": "When the tiles a hand needs are gone, stop chasing it, and say so when it's someone else's."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

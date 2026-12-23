@@ -1,0 +1,74 @@
+{
+  "id": "the-wall",
+  "code": "3.2",
+  "module": 3,
+  "title": "Building the wall",
+  "summary": "How the tiles are set out before the deal.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "wall-01",
+      "say": "At a real table, all 152 tiles are mixed face down. Then each player builds a wall in front of them."
+    },
+    {
+      "kind": "read",
+      "id": "wall-02",
+      "say": "Each player's wall is 19 tiles long and 2 tiles high: 38 tiles.",
+      "more": "Four walls of 38 make all 152 tiles."
+    },
+    {
+      "kind": "read",
+      "id": "wall-03",
+      "say": "The four walls are pushed together into a square. Tiles are taken from it in order."
+    },
+    {
+      "kind": "choose",
+      "id": "wall-04",
+      "say": "How many tiles are in each player's wall?",
+      "options": [
+        {
+          "text": "38",
+          "why": "19 long and 2 high is 38, and four walls make 152."
+        },
+        {
+          "text": "19",
+          "why": "That's how long it is, but it's 2 tiles high."
+        },
+        {
+          "text": "52",
+          "why": "Four walls of 52 would be 208 tiles, and the set has 152."
+        }
+      ],
+      "answer": 0,
+      "right": "19 long and 2 high is 38, and four walls make 152."
+    },
+    {
+      "kind": "read",
+      "id": "wall-05",
+      "say": "In the app the wall is built for you, and you can see how many tiles are left.",
+      "more": "After the deal, 99 tiles are left to draw.",
+      "wall": 99
+    },
+    {
+      "kind": "choose",
+      "id": "wall-06",
+      "say": "Why watch how many tiles are left in the wall?",
+      "options": [
+        {
+          "text": "It tells you how much time is left",
+          "why": "Each tile is one turn for someone, so a short wall means the hand is nearly over."
+        },
+        {
+          "text": "It changes the score",
+          "why": "A hand's value comes from the card, not the wall."
+        }
+      ],
+      "answer": 0,
+      "right": "Each tile is one turn for someone, so a short wall means the hand is nearly over.",
+      "rule": "When the wall runs out and nobody has won, it's a wall game: nobody pays."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

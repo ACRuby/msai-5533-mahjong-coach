@@ -1,0 +1,119 @@
+{
+  "id": "mistakes",
+  "code": "6.4",
+  "module": 6,
+  "title": "Common mistakes",
+  "summary": "The usual slips, and what happens next.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "mistakes-01",
+      "say": "Everyone slips up at the table. Here are the common mistakes, and what happens next."
+    },
+    {
+      "kind": "choose",
+      "id": "mistakes-02",
+      "say": "You declare mahjong and show your tiles, but they don't make a hand. What happens?",
+      "options": [
+        {
+          "text": "Your hand is dead",
+          "why": "A false mahjong kills your hand for the rest of that hand, but you still pay the winner."
+        },
+        {
+          "text": "You take your tiles back and carry on",
+          "why": "Once a false mahjong is shown, your hand is dead."
+        }
+      ],
+      "answer": 0,
+      "right": "A false mahjong kills your hand for the rest of that hand, but you still pay the winner."
+    },
+    {
+      "kind": "read",
+      "id": "mistakes-03",
+      "say": "The app warns you before you show tiles that don't make a hand. At a real table, check against the card first."
+    },
+    {
+      "kind": "choose",
+      "id": "mistakes-04",
+      "say": "At a real table, you count your tiles and find 12, not 13. What does that mean?",
+      "options": [
+        {
+          "text": "Your hand is dead",
+          "why": "A hand with too many or too few tiles can't make a hand, so it's dead."
+        },
+        {
+          "text": "Take a tile from the wall",
+          "why": "Drawing an extra tile doesn't fix a miscount: the hand is dead."
+        }
+      ],
+      "answer": 0,
+      "right": "A hand with too many or too few tiles can't make a hand, so it's dead."
+    },
+    {
+      "kind": "choose",
+      "id": "mistakes-05",
+      "say": "You throw a tile, then wish you hadn't. Can you take it back?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Once you let go of a discard, it stays thrown."
+        },
+        {
+          "text": "Yes, if you're quick",
+          "why": "A discard stays thrown once you let go of it."
+        }
+      ],
+      "answer": 0,
+      "right": "Once you let go of a discard, it stays thrown."
+    },
+    {
+      "kind": "choose",
+      "id": "mistakes-06",
+      "say": "Someone calls your hand dead, but it isn't. What happens?",
+      "options": [
+        {
+          "text": "Their hand dies instead",
+          "why": "A mistaken call costs the caller: their own hand dies."
+        },
+        {
+          "text": "Yours dies anyway",
+          "why": "Only a hand that's truly dead dies."
+        }
+      ],
+      "answer": 0,
+      "right": "A mistaken call costs the caller: their own hand dies."
+    },
+    {
+      "kind": "choose",
+      "id": "mistakes-07",
+      "say": "Your hand is dead, and then someone wins. Do you pay?",
+      "options": [
+        {
+          "text": "Yes",
+          "why": "A dead hand stops playing but still pays the winner like everyone else."
+        },
+        {
+          "text": "No",
+          "why": "Dead hands still pay; only a wall game pays nothing."
+        }
+      ],
+      "answer": 0,
+      "right": "A dead hand stops playing but still pays the winner like everyone else."
+    },
+    {
+      "kind": "read",
+      "id": "mistakes-08",
+      "say": "Most mistakes are easy to avoid. Here's what to remember:",
+      "bullets": [
+        "Check your tiles against the card before you show them.",
+        "Count your tiles: 13, or 14 just after you draw.",
+        "Once you let go of a discard, it stays thrown.",
+        "A dead hand still pays the winner."
+      ],
+      "rule": "Check before you show: a false mahjong makes your hand dead."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

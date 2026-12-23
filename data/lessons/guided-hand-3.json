@@ -1,0 +1,442 @@
+{
+  "id": "guided-hand-3",
+  "code": "GH3",
+  "track": "guided",
+  "module": 5,
+  "audience": "admin",
+  "title": "Playing to mahjong",
+  "summary": "Call a discard, place your Joker, stay or switch, and declare mahjong.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "gh3-01-begin",
+      "say": "Play begins. Each turn you draw one tile, then throw one. East, the dealer, throws first.",
+      "more": "You're 2 away from Runs: you need one more 3 and two more 6s, and your Joker can be one of them.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh3-02-call",
+      "say": "East throws a 3 Dot. You have two. Call it?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "glow": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "label": "East throws",
+          "tiles": [
+            "3 Dot"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Call it",
+          "why": "It finishes your three 3s, a group Runs needs."
+        },
+        {
+          "text": "Let it go",
+          "why": "Then you'd wait for the last hidden 3 Dot, or spend your Joker on the 3s."
+        }
+      ],
+      "answer": 0,
+      "right": "It finishes your three 3s, a group Runs needs.",
+      "rule": "Call a discard when it finishes a group of three or more for your main plan."
+    },
+    {
+      "kind": "choose",
+      "id": "gh3-03-show",
+      "say": "When you call, you show the group it finishes. Which tiles do you show?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You called",
+          "tiles": [
+            "3 Dot"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "3 Dot, 3 Dot, 3 Dot",
+          "why": "Your two 3s and the one you called make three of a kind (a pung)."
+        },
+        {
+          "text": "3 Dot, 3 Dot and the Joker",
+          "why": "You have three real 3s now, so keep your Joker for the 6s."
+        },
+        {
+          "text": "Your three 4 Dots",
+          "why": "You can only show the group the called tile finishes."
+        }
+      ],
+      "answer": 0,
+      "right": "Your two 3s and the one you called make three of a kind (a pung)."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh3-04-throw",
+      "say": "After a call, you throw a tile. Tap the one that goes.",
+      "more": "Now everyone can see your 3s.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ],
+      "answer": [
+        9
+      ],
+      "yes": "Yes, the 8 Bam is your only loner.",
+      "no": "That {tile} helps Runs. Keep it.",
+      "whys": {
+        "10": "Never throw your Joker: it's one of your five 6s."
+      },
+      "right": "The 8 Bam is your only loner."
+    },
+    {
+      "kind": "read",
+      "id": "gh3-05-north",
+      "say": "Your turn comes round. You draw a North. It doesn't help, so it goes straight back out.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "North",
+        "Joker"
+      ],
+      "glow": [
+        9
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh3-06-joker",
+      "say": "Where will your Joker go in Runs?",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ],
+      "lines": [
+        "practice/ladder"
+      ],
+      "options": [
+        {
+          "text": "In the five 6s",
+          "why": "You have three 6s and only one 6 Dot is left, so your Joker is needed there."
+        },
+        {
+          "text": "In the 4s",
+          "why": "You already have three 4s, a full pung."
+        },
+        {
+          "text": "In the 3s",
+          "why": "Your 3s are already shown, all three real."
+        }
+      ],
+      "answer": 0,
+      "right": "You have three 6s and only one 6 Dot is left, so your Joker is needed there."
+    },
+    {
+      "kind": "read",
+      "id": "gh3-07-dead-jokers",
+      "say": "Two other players have thrown away Jokers. A thrown Joker is dead: nobody can pick it up.",
+      "more": "So six tiles can still finish your hand: the last 6 Dot, and five hidden Jokers.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        },
+        {
+          "label": "Thrown so far",
+          "tiles": [
+            "8 Bam",
+            "2 Bam",
+            "West",
+            "Joker",
+            "North",
+            "1 Crak",
+            "Joker"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh3-08-switch",
+      "say": "You still need one more 6. Should you switch to your backup?",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Stay with Runs",
+          "why": "You're one tile away, and six tiles can still finish it."
+        },
+        {
+          "text": "Switch to Flowers",
+          "why": "Your shown 3s don't fit Flowers, so it's out of reach now."
+        }
+      ],
+      "answer": 0,
+      "right": "You're one tile away, and six tiles can still finish it.",
+      "rule": "Switch to your backup only when your key tiles are gone. Don't keep switching."
+    },
+    {
+      "kind": "read",
+      "id": "gh3-09-draw",
+      "say": "Your turn. You draw the last 6 Dot.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "glow": [
+        6
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh3-10-declare",
+      "say": "What do you do now?",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Declare mahjong",
+          "why": "333 444 555 and four 6s with your Joker: all 14 tiles make Runs."
+        },
+        {
+          "text": "Throw a tile",
+          "why": "Your hand is finished, so there's nothing to throw."
+        },
+        {
+          "text": "Wait for a better hand",
+          "why": "A finished hand wins now; waiting gives the others time to win."
+        }
+      ],
+      "answer": 0,
+      "right": "333 444 555 and four 6s with your Joker: all 14 tiles make Runs."
+    },
+    {
+      "kind": "read",
+      "id": "gh3-11-mahjong",
+      "say": "That's mahjong. You drew the winning tile yourself, so all three players pay you double.",
+      "more": "You show every tile, in the card's order: your 3s, then 4s, 5s and 6s.",
+      "tiles": [
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "Joker"
+      ],
+      "rows": [
+        {
+          "label": "You show",
+          "tiles": [
+            "3 Dot",
+            "3 Dot",
+            "3 Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "gh3-12-recap",
+      "say": "You've played a whole hand to mahjong. Here's what you did:",
+      "bullets": [
+        "Call a discard when it finishes a group for your main plan.",
+        "Show only the group the called tile finishes.",
+        "Save your Joker for the group that needs it.",
+        "Stay with your plan while your key tiles are still out there."
+      ],
+      "more": "Next: defence, or how not to help anyone else win."
+    }
+  ]
+}

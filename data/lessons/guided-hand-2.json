@@ -1,0 +1,438 @@
+{
+  "id": "guided-hand-2",
+  "code": "GH2",
+  "track": "guided",
+  "module": 4,
+  "audience": "admin",
+  "title": "The Charleston: trading away your loners",
+  "summary": "Pass your loners, keep your friends, and know when to stop.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "gh2-01-ready",
+      "say": "Same hand as last time. Your three loners are glowing. Now comes the Charleston: everyone passes three tiles, three times.",
+      "more": "Your main plan is still Runs, with Flowers as your backup.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh2-02-pass-right",
+      "say": "The first pass goes to your right. Tap the three tiles you'll pass.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "9 Crak",
+        "North",
+        "Red Dragon",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        8,
+        9,
+        10
+      ],
+      "yes": "Yes, the {tile} can go.",
+      "no": "That {tile} helps one of your plans. Keep it.",
+      "whys": {
+        "11": "The Flower helps Flowers, your backup. Keep it for now.",
+        "12": "Never pass a Joker: it's against the rules, and it's your best tile."
+      },
+      "notYet": "There are still {n} loners to pick. Look again.",
+      "right": "Those are your three loners. Off they go to the right.",
+      "rule": "Never pass a Joker."
+    },
+    {
+      "kind": "read",
+      "id": "gh2-03-from-left",
+      "say": "Three tiles come to you from the left: a 6 Dot, a West and a 2 Bam.",
+      "more": "The 6 Dot is a friend: Runs needs five 6s.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "2 Bam",
+        "West",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        8,
+        10,
+        9
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "gh2-04-across-loners",
+      "say": "The next pass goes across the table. Tap your loners.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "2 Bam",
+        "West",
+        "Flower",
+        "Joker"
+      ],
+      "answer": [
+        9,
+        10
+      ],
+      "yes": "Yes, the {tile} doesn't help Runs or Flowers.",
+      "no": "That {tile} helps one of your plans.",
+      "whys": {
+        "8": "That 6 Dot just arrived, and Runs needs it.",
+        "12": "Never pass a Joker."
+      },
+      "notYet": "There's still a loner hiding. Look again.",
+      "right": "Only two loners this time. But you have to pass three tiles."
+    },
+    {
+      "kind": "choose",
+      "id": "gh2-05-third-tile",
+      "say": "Which tile makes your third pass?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "2 Bam",
+        "West",
+        "Flower",
+        "Joker"
+      ],
+      "glow": [
+        9,
+        10
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        },
+        {
+          "label": "Flowers, 4-5",
+          "hand": "bouquet",
+          "pin": {
+            "start": 4
+          }
+        }
+      ],
+      "options": [
+        {
+          "text": "The Flower",
+          "why": "It only helps Flowers, your backup, and Runs is now much closer.",
+          "glow": [
+            11
+          ]
+        },
+        {
+          "text": "A 3 Dot",
+          "why": "Your 3s help Runs, your main plan."
+        },
+        {
+          "text": "The Joker",
+          "why": "You can never pass a Joker."
+        }
+      ],
+      "answer": 0,
+      "right": "It only helps Flowers, your backup, and Runs is now much closer.",
+      "rule": "Short of loners? Pass a tile that only helps your backup."
+    },
+    {
+      "kind": "read",
+      "id": "gh2-06-from-across",
+      "say": "From across you get a 6 Dot, a 9 Bam and a South.",
+      "more": "Another 6 for Runs, and two new loners.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "9 Bam",
+        "South",
+        "Joker"
+      ],
+      "glow": [
+        8,
+        10,
+        11
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh2-07-blind",
+      "say": "The last pass goes left, and again you have only two loners. What can you do?",
+      "more": "The last pass can be blind: you pass on tiles coming to you, without looking at them.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "9 Bam",
+        "South",
+        "Joker"
+      ],
+      "glow": [
+        10,
+        11
+      ],
+      "options": [
+        {
+          "text": "Pass one tile on, blind",
+          "why": "A blind pass sends on a tile coming to you, so you keep your hand whole."
+        },
+        {
+          "text": "Pass a 3 Dot",
+          "why": "Your 3s are friends of Runs. Keep them."
+        },
+        {
+          "text": "Pass the Joker",
+          "why": "You can never pass a Joker."
+        }
+      ],
+      "answer": 0,
+      "right": "A blind pass sends on a tile coming to you, so you keep your hand whole."
+    },
+    {
+      "kind": "read",
+      "id": "gh2-08-after-first",
+      "say": "You pass the 9 Bam, the South and one tile blind. You keep the other two: a 6 Dot and a 7 Crak.",
+      "more": "That's the first Charleston done.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "7 Crak",
+        "Joker"
+      ],
+      "glow": [
+        8,
+        11
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "gh2-09-second",
+      "say": "Everyone votes: play a second Charleston? If anyone says no, it doesn't happen.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "7 Crak",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "No, stop here",
+          "why": "You have only one loner, so three more passes would break up your hand."
+        },
+        {
+          "text": "Yes, keep passing",
+          "why": "You'd have to give away friends of Runs."
+        }
+      ],
+      "answer": 0,
+      "right": "You have only one loner, so three more passes would break up your hand.",
+      "rule": "Keep passing only if you have three tiles you really don't need."
+    },
+    {
+      "kind": "choose",
+      "id": "gh2-10-courtesy",
+      "say": "Last chance: the courtesy pass. You and the player across may swap up to three tiles. How many do you offer?",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "7 Crak",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "One: the 7 Crak",
+          "why": "It's your only loner, so swapping it costs you nothing."
+        },
+        {
+          "text": "Three",
+          "why": "You'd have to give up two friends of Runs."
+        },
+        {
+          "text": "None",
+          "why": "You could say no, but your loner might come back as something useful."
+        }
+      ],
+      "answer": 0,
+      "right": "It's your only loner, so swapping it costs you nothing."
+    },
+    {
+      "kind": "read",
+      "id": "gh2-11-courtesy-swap",
+      "say": "Across asks to swap two, so you both swap the smaller number: one. You get an 8 Bam.",
+      "more": "Not useful this time. The courtesy pass is a small gamble.",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "glow": [
+        11
+      ],
+      "meters": [
+        {
+          "label": "Runs, 3-4-5-6",
+          "hand": "ladder",
+          "pin": {
+            "start": 3
+          }
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "gh2-12-recap",
+      "say": "Good passing. Runs went from 5 away to 2 away. Here's what you did:",
+      "tiles": [
+        "3 Dot",
+        "3 Dot",
+        "4 Dot",
+        "4 Dot",
+        "4 Dot",
+        "5 Dot",
+        "5 Dot",
+        "5 Dot",
+        "6 Dot",
+        "6 Dot",
+        "6 Dot",
+        "8 Bam",
+        "Joker"
+      ],
+      "bullets": [
+        "Pass your loners first.",
+        "Never pass a Joker.",
+        "Short of loners? Pass a backup-only tile, or pass blind.",
+        "Stop passing when your hand is coming together."
+      ],
+      "more": "Next: playing the hand, all the way to mahjong."
+    }
+  ]
+}

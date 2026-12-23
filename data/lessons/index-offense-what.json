@@ -1,0 +1,62 @@
+{
+  "id": "index-offense-what",
+  "code": "OF1",
+  "title": "Offense: What it measures",
+  "summary": "What the part of your index about building your hand looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "of1-01",
+      "say": "Offense asks whether you picked a good hand to go for, and whether each discard kept you as close to winning as you could be."
+    },
+    {
+      "kind": "read",
+      "id": "of1-02",
+      "say": "Offense is 23% of your index, the biggest share of all."
+    },
+    {
+      "kind": "choose",
+      "id": "of1-03",
+      "say": "Which of these does Offense grade?",
+      "options": [
+        {
+          "text": "Which tile you throw away",
+          "why": "Each discard is your choice, so Offense grades how close it kept you."
+        },
+        {
+          "text": "Which tile you draw",
+          "why": "You can't choose your draw, so Offense never counts it."
+        }
+      ],
+      "answer": 0,
+      "right": "Each discard is your choice, so Offense grades how close it kept you."
+    },
+    {
+      "kind": "choose",
+      "id": "of1-04",
+      "say": "You draw three tiles you need in a row. Does that raise your Offense?",
+      "options": [
+        {
+          "text": "No",
+          "why": "Lucky draws don't count: Offense grades your choices, not what the wall gives you."
+        },
+        {
+          "text": "Yes",
+          "why": "Draws are luck, so they never raise Offense."
+        }
+      ],
+      "answer": 0,
+      "right": "Lucky draws don't count: Offense grades your choices, not what the wall gives you."
+    },
+    {
+      "kind": "read",
+      "id": "of1-05",
+      "say": "So there's little luck in Offense: your draws never count.",
+      "rule": "Offense grades your plan and your discards, never your draws."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

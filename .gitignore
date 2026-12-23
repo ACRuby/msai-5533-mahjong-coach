@@ -1,0 +1,17 @@
+# API keys stay private (handout ground rules): they live in .env, never in the repository.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated media goes here and stays out of git; the generation log links to it.
+media/
+
+.DS_Store
+Thumbs.db

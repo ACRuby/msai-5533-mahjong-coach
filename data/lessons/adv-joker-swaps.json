@@ -1,0 +1,156 @@
+{
+  "id": "adv-joker-swaps",
+  "code": "B1",
+  "title": "Swapping for Jokers",
+  "summary": "Spot every Joker you can take.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "b1-01",
+      "say": "On your turn, before you throw, you can swap a real tile for a Joker in anyone's shown group."
+    },
+    {
+      "kind": "read",
+      "id": "b1-02",
+      "say": "The Joker must stand for the tile you give. A Joker among 7 Bams can only be swapped for a 7 Bam.",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "7 Bam",
+            "7 Bam",
+            "Joker"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "b1-03",
+      "say": "You hold a 4 Dot. Which Joker can you take?",
+      "rows": [
+        {
+          "label": "West shows",
+          "tiles": [
+            "7 Bam",
+            "7 Bam",
+            "Joker"
+          ]
+        },
+        {
+          "label": "North shows",
+          "tiles": [
+            "4 Dot",
+            "4 Dot",
+            "4 Dot",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "North's Joker",
+          "why": "North's Joker stands for a 4 Dot, the tile you hold."
+        },
+        {
+          "text": "West's Joker",
+          "why": "West's Joker stands for a 7 Bam, and you don't have one."
+        }
+      ],
+      "answer": 0,
+      "right": "North's Joker stands for a 4 Dot, the tile you hold."
+    },
+    {
+      "kind": "choose",
+      "id": "b1-04",
+      "say": "Can you swap for a Joker in a group you showed yourself?",
+      "options": [
+        {
+          "text": "Yes",
+          "why": "Your own shown groups count too, on your turn."
+        },
+        {
+          "text": "No",
+          "why": "You can swap from any shown group, your own included."
+        }
+      ],
+      "answer": 0,
+      "right": "Your own shown groups count too, on your turn."
+    },
+    {
+      "kind": "choose",
+      "id": "b1-05",
+      "say": "You hold a 9 Crak you don't need. East shows 9 Crak, 9 Crak and a Joker. Swap?",
+      "rows": [
+        {
+          "label": "East shows",
+          "tiles": [
+            "9 Crak",
+            "9 Crak",
+            "Joker"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "text": "Yes, take the Joker",
+          "why": "A Joker helps almost any hand, and East loses it."
+        },
+        {
+          "text": "No, I don't need 9 Craks",
+          "why": "You don't need the 9 Crak, but you'd gain a Joker for it."
+        }
+      ],
+      "answer": 0,
+      "right": "A Joker helps almost any hand, and East loses it."
+    },
+    {
+      "kind": "read",
+      "id": "b1-06",
+      "say": "When you swap, your real tile goes into their group, and their Joker comes to your rack.",
+      "rows": [
+        {
+          "label": "East shows",
+          "tiles": [
+            "9 Crak",
+            "9 Crak",
+            "9 Crak"
+          ]
+        }
+      ],
+      "tiles": [
+        "Joker"
+      ],
+      "rule": "On your turn, if you hold the real tile, swap it for a shown Joker, even if you don't need it."
+    },
+    {
+      "kind": "expert",
+      "id": "b1-07",
+      "say": "Should you always swap for a shown Joker?",
+      "sides": [
+        {
+          "label": "Yes, almost always",
+          "view": "Take every Joker you can, even if your own hand doesn't need it.",
+          "why": "It keeps that Joker away from everyone else.",
+          "sources": [
+            "ilovemahj-strategy",
+            "mahjong4friends-advanced"
+          ]
+        },
+        {
+          "label": "Not always",
+          "view": "Late in a hand, think before you swap.",
+          "why": "The real tile you hand over might be the one a player needs, and a Joker can't fill a pair.",
+          "sources": [
+            "jewish-journal-jokers"
+          ]
+        }
+      ],
+      "dependsOn": "How late it is, and what the other players still need."
+    }
+  ],
+  "track": "advanced",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

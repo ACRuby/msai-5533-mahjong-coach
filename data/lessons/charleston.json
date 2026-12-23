@@ -1,0 +1,82 @@
+{
+  "id": "charleston",
+  "number": 4,
+  "track": "core",
+  "module": 4,
+  "title": "The Charleston",
+  "summary": "Passing tiles before play, on a real table.",
+  "status": "draft",
+  "table": {
+    "you": [
+      "3 Bam",
+      "3 Bam",
+      "4 Bam",
+      "4 Bam",
+      "5 Bam",
+      "5 Bam",
+      "5 Bam",
+      "6 Bam",
+      "6 Bam",
+      "North",
+      "West",
+      "9 Crak",
+      "1 Dot",
+      "Joker"
+    ]
+  },
+  "steps": [
+    {
+      "kind": "read",
+      "id": "charleston-01",
+      "say": "Before play comes the Charleston: everyone passes tiles they don't need, three at a time.",
+      "more": "You're East, the dealer, with 14 tiles. Yours lean toward the practice card's first line: four numbers in a row, in Bams."
+    },
+    {
+      "kind": "table",
+      "id": "charleston-02",
+      "say": "First pass: right. Choose 3 tiles you don't need, then press Pass right below.",
+      "more": "The glowing North, West and 9 Crak don't help your Bams. Jokers can never be passed.",
+      "glowMine": [
+        "North",
+        "West",
+        "9 Crak"
+      ],
+      "right": "Passed. Three tiles came to you from the player on your left."
+    },
+    {
+      "kind": "table",
+      "id": "charleston-03",
+      "say": "Second pass: across, to the player opposite you. Choose 3 more.",
+      "more": "Keep your Bams. Anything else can go.",
+      "right": "Done. One more pass in this Charleston."
+    },
+    {
+      "kind": "table",
+      "id": "charleston-04",
+      "say": "Third pass: left. This one can be blind.",
+      "more": "In a blind pass you send on 1 to 3 of the tiles coming to you without looking at them. Use it when you have nothing you want to give away.",
+      "right": "That's the first Charleston done."
+    },
+    {
+      "kind": "table",
+      "id": "charleston-05",
+      "say": "Now everyone chooses: play a second Charleston, or not?",
+      "more": "It goes left, across, then right, and only happens if all four players say yes. Choose either.",
+      "right": "Chosen."
+    },
+    {
+      "kind": "table",
+      "id": "charleston-06",
+      "say": "Finish the Charleston.",
+      "more": "If there's a second Charleston, pass left, across and right. Then comes the courtesy pass: you and the player across may swap up to 3 tiles. You swap the smaller number either of you asks for.",
+      "right": "The Charleston is over."
+    },
+    {
+      "kind": "read",
+      "id": "charleston-07",
+      "say": "Play begins. You're East, so you discard first.",
+      "more": "Lesson 5 takes it from here: drawing and discarding.",
+      "rule": "The Charleston passes right, across, then left. Never pass a Joker."
+    }
+  ]
+}

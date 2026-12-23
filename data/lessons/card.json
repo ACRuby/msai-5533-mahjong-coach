@@ -1,0 +1,179 @@
+{
+  "id": "card",
+  "number": 2,
+  "track": "core",
+  "module": 2,
+  "title": "Reading the card",
+  "summary": "How a line of the card describes a winning hand.",
+  "status": "draft",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "card-01",
+      "say": "To win, your 14 tiles must make one of the hands on the card. Each line of the card is one hand.",
+      "more": "The NMJL prints a new card every year. These lessons use our practice card, which works the same way.",
+      "lines": [
+        "practice/ladder"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "card-02",
+      "say": "Each line is written in groups. 111 means three 1s. F is a Flower, D a Dragon, and N, E, W, S the Winds.",
+      "spoken": {
+        "say": "Each line is written in groups. One, one, one means three ones. F is a Flower, D a Dragon, and N, E, W, S the Winds."
+      },
+      "lines": [
+        "practice/compass",
+        "practice/court"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "card-03",
+      "say": "Colours show suits. Numbers in one colour are all in one suit; a second colour means a different suit.",
+      "more": "You choose the suits. Red here doesn't mean Craks: it means whichever suit you pick first.",
+      "lines": [
+        "practice/echo"
+      ],
+      "rule": "One colour on the card means one suit, and you choose which."
+    },
+    {
+      "kind": "read",
+      "id": "card-04",
+      "say": "The words under a line explain it. Any 4 consecutive numbers means the 1, 2, 3 and 4 can be any four in a row.",
+      "more": "These tiles make it with 5, 6, 7 and 8 Bams. A group of five needs a Joker, since there are only four of each tile.",
+      "lines": [
+        "practice/ladder"
+      ],
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "8 Bam",
+        "8 Bam",
+        "8 Bam",
+        "Joker"
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "card-05",
+      "say": "Which hand do these tiles make?",
+      "tiles": [
+        "Flower",
+        "Flower",
+        "Flower",
+        "7 Crak",
+        "7 Crak",
+        "7 Crak",
+        "7 Crak",
+        "7 Dot",
+        "7 Dot",
+        "7 Dot",
+        "7 Dot",
+        "Red Dragon",
+        "Red Dragon",
+        "Red Dragon"
+      ],
+      "options": [
+        {
+          "line": "practice/ladder",
+          "why": "Runs is numbers in a row in one suit, with no Flowers or Dragons."
+        },
+        {
+          "line": "practice/echo",
+          "why": "Three Flowers, four 7s in two suits, and the Dragon of the first suit, Craks."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers needs six Flowers and numbers in one suit."
+        }
+      ],
+      "answer": 1,
+      "right": "Three Flowers, four 7s in two suits, and the Dragon of the first suit, Craks."
+    },
+    {
+      "kind": "read",
+      "id": "card-06",
+      "say": "Beside each line is what the hand is worth, and an X or a C.",
+      "more": "X means you may call discards and show groups as you go. C means the hand stays concealed: you can't call a discard, except the last tile for mahjong.",
+      "lines": [
+        "practice/stairs",
+        "practice/ladder"
+      ],
+      "rule": "X: you may call discards and show groups. C: the hand stays concealed."
+    },
+    {
+      "kind": "choose",
+      "id": "card-07",
+      "say": "Which hand must stay concealed?",
+      "options": [
+        {
+          "line": "practice/compass",
+          "why": "Winds is marked X, so you may show groups."
+        },
+        {
+          "line": "practice/stairs",
+          "why": "It's marked C, so it stays concealed."
+        },
+        {
+          "line": "practice/court",
+          "why": "Dragons is marked X, so you may show groups."
+        }
+      ],
+      "answer": 1,
+      "right": "It's marked C, so it stays concealed."
+    },
+    {
+      "kind": "choose",
+      "id": "card-08",
+      "say": "Which hand do these tiles make?",
+      "tiles": [
+        "Flower",
+        "Flower",
+        "3 Bam",
+        "3 Bam",
+        "4 Bam",
+        "4 Bam",
+        "5 Bam",
+        "5 Bam",
+        "6 Bam",
+        "6 Bam",
+        "7 Bam",
+        "7 Bam",
+        "8 Bam",
+        "8 Bam"
+      ],
+      "options": [
+        {
+          "line": "practice/stairs",
+          "why": "Two Flowers, then pairs of six numbers in a row, all one suit."
+        },
+        {
+          "line": "practice/bouquet",
+          "why": "Flowers needs six Flowers and two groups of four."
+        },
+        {
+          "line": "practice/odd-trio",
+          "why": "Odds needs five Flowers and odd numbers in three suits."
+        }
+      ],
+      "answer": 0,
+      "right": "Two Flowers, then pairs of six numbers in a row, all one suit."
+    },
+    {
+      "kind": "read",
+      "id": "card-09",
+      "say": "The card tells you what to collect. The next lessons show how you get the tiles: the Charleston, drawing and discarding, and calling.",
+      "more": "Players keep the card beside them all game."
+    }
+  ]
+}

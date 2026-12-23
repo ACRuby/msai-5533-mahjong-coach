@@ -1,0 +1,63 @@
+{
+  "id": "index-defense-what",
+  "code": "DE1",
+  "title": "Defense: What it measures",
+  "summary": "What the part of your index about safe discards looks at.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "de1-01",
+      "say": "Every tile you throw might help someone else win. Defense asks whether you threw the safest tile you sensibly could."
+    },
+    {
+      "kind": "read",
+      "id": "de1-02",
+      "say": "Defense is 20% of your index.",
+      "more": "It judges what you could see on the table, never what happened afterwards."
+    },
+    {
+      "kind": "choose",
+      "id": "de1-03",
+      "say": "Someone wins with a tile you threw, but you had no way to know they needed it. What does it cost you?",
+      "options": [
+        {
+          "text": "Nothing",
+          "why": "Defense judges what you could see: a tile nobody could have read costs you nothing."
+        },
+        {
+          "text": "A lot",
+          "why": "You couldn't have known, so it costs nothing in Defense."
+        }
+      ],
+      "answer": 0,
+      "right": "Defense judges what you could see: a tile nobody could have read costs you nothing."
+    },
+    {
+      "kind": "choose",
+      "id": "de1-04",
+      "say": "You throw a risky tile, and by luck nobody needs it. Does Defense still count the risk?",
+      "options": [
+        {
+          "text": "Yes",
+          "why": "Defense grades the risk you took from what you could see, not how it turned out."
+        },
+        {
+          "text": "No",
+          "why": "Luck afterwards doesn't change the grade: the risk was there when you threw."
+        }
+      ],
+      "answer": 0,
+      "right": "Defense grades the risk you took from what you could see, not how it turned out."
+    },
+    {
+      "kind": "read",
+      "id": "de1-05",
+      "say": "Sometimes every choice is risky. Then Defense asks whether you picked the lesser of two evils.",
+      "rule": "Defense grades the risk you could see when you threw, not what happened next."
+    }
+  ],
+  "track": "index",
+  "audience": "admin",
+  "status": "draft",
+  "needsAccount": true
+}

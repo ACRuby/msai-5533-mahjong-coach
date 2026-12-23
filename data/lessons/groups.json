@@ -1,0 +1,160 @@
+{
+  "id": "groups",
+  "code": "1.4",
+  "module": 1,
+  "title": "Groups",
+  "summary": "Singles, pairs, pungs, kongs, quints and sextets.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "groups-01",
+      "say": "Every hand on the card is built from groups of matching tiles. Let's learn their names.",
+      "tiles": [
+        "5 Bam",
+        "5 Bam",
+        "5 Bam"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "groups-02",
+      "say": "One tile on its own is a single. Two of a kind is a pair.",
+      "tiles": [
+        "2 Dot",
+        "7 Crak",
+        "7 Crak"
+      ],
+      "glow": [
+        0
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "groups-03",
+      "say": "Three of a kind is a pung. Four of a kind is a kong.",
+      "tiles": [
+        "4 Bam",
+        "4 Bam",
+        "4 Bam",
+        "North",
+        "North",
+        "North",
+        "North"
+      ]
+    },
+    {
+      "kind": "read",
+      "id": "groups-04",
+      "say": "Five of a kind is a quint, and six is a sextet. There are only four of each tile, so those need Jokers.",
+      "more": "Flowers are different: there are eight, so six Flowers can all be real.",
+      "tiles": [
+        "9 Dot",
+        "9 Dot",
+        "9 Dot",
+        "9 Dot",
+        "Joker"
+      ],
+      "glow": [
+        4
+      ]
+    },
+    {
+      "kind": "choose",
+      "id": "groups-05",
+      "say": "What do you call this group?",
+      "tiles": [
+        "Red Dragon",
+        "Red Dragon",
+        "Red Dragon"
+      ],
+      "options": [
+        {
+          "text": "A pung",
+          "why": "Three of a kind is a pung."
+        },
+        {
+          "text": "A pair",
+          "why": "A pair is two of a kind, and these are three."
+        },
+        {
+          "text": "A kong",
+          "why": "A kong is four of a kind, and these are three."
+        }
+      ],
+      "answer": 0,
+      "right": "Three of a kind is a pung."
+    },
+    {
+      "kind": "choose",
+      "id": "groups-06",
+      "say": "And this one?",
+      "tiles": [
+        "6 Crak",
+        "6 Crak",
+        "6 Crak",
+        "6 Crak",
+        "Joker"
+      ],
+      "options": [
+        {
+          "text": "A quint",
+          "why": "Four 6 Craks and a Joker make five: a quint."
+        },
+        {
+          "text": "A kong",
+          "why": "A kong is four tiles, and this group has five."
+        },
+        {
+          "text": "A sextet",
+          "why": "A sextet is six tiles, and this group has five."
+        }
+      ],
+      "answer": 0,
+      "right": "Four 6 Craks and a Joker make five: a quint."
+    },
+    {
+      "kind": "tap-tiles",
+      "id": "groups-07",
+      "say": "Tap the single: the tile with no match.",
+      "tiles": [
+        "3 Bam",
+        "3 Bam",
+        "East",
+        "8 Dot",
+        "8 Dot",
+        "8 Dot"
+      ],
+      "answer": [
+        2
+      ],
+      "yes": "Yes, the East is on its own: a single.",
+      "no": "That {tile} has a matching tile next to it.",
+      "right": "The East is on its own: a single."
+    },
+    {
+      "kind": "choose",
+      "id": "groups-08",
+      "say": "Which group can a Joker join?",
+      "options": [
+        {
+          "text": "A pung",
+          "why": "Jokers join groups of three or more, and a pung is three."
+        },
+        {
+          "text": "A pair",
+          "why": "A pair needs two real tiles."
+        },
+        {
+          "text": "A single",
+          "why": "A single is one real tile, so a Joker can't be one."
+        }
+      ],
+      "answer": 0,
+      "right": "Jokers join groups of three or more, and a pung is three.",
+      "rule": "Single 1, pair 2, pung 3, kong 4, quint 5, sextet 6. Jokers only join groups of three or more."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}

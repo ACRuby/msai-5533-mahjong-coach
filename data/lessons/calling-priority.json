@@ -1,0 +1,97 @@
+{
+  "id": "calling-priority",
+  "code": "5.3",
+  "module": 5,
+  "title": "Who gets the tile",
+  "summary": "When two players call the same discard.",
+  "steps": [
+    {
+      "kind": "read",
+      "id": "priority-01",
+      "say": "Sometimes two players call the same discard. Who gets it? Two simple rules decide."
+    },
+    {
+      "kind": "read",
+      "id": "priority-02",
+      "say": "Rule one: a call for mahjong beats a call to show a group."
+    },
+    {
+      "kind": "read",
+      "id": "priority-03",
+      "say": "Rule two: between two calls of the same kind, the player next in turn after the thrower gets it.",
+      "more": "Play goes to the right, so count round from whoever threw the tile."
+    },
+    {
+      "kind": "choose",
+      "id": "priority-04",
+      "say": "North throws a 7 Bam. East wants it for a pung. West wants it for mahjong. Who gets it?",
+      "options": [
+        {
+          "text": "West",
+          "why": "A call for mahjong beats a call to show a group."
+        },
+        {
+          "text": "East",
+          "why": "East is next in turn, but mahjong beats a pung."
+        }
+      ],
+      "answer": 0,
+      "right": "A call for mahjong beats a call to show a group."
+    },
+    {
+      "kind": "choose",
+      "id": "priority-05",
+      "say": "South throws a 4 Dot. West and North both call it for a pung. Who gets it?",
+      "options": [
+        {
+          "text": "West",
+          "why": "West comes right after South, so West is first in turn."
+        },
+        {
+          "text": "North",
+          "why": "North comes after West, so West is first in turn."
+        }
+      ],
+      "answer": 0,
+      "right": "West comes right after South, so West is first in turn."
+    },
+    {
+      "kind": "choose",
+      "id": "priority-06",
+      "say": "West throws a Flower. East and South both call it for mahjong. Who wins?",
+      "options": [
+        {
+          "text": "East",
+          "why": "After West comes North, then East, so East is first in turn."
+        },
+        {
+          "text": "South",
+          "why": "Counting round from West, South comes after East."
+        }
+      ],
+      "answer": 0,
+      "right": "After West comes North, then East, so East is first in turn."
+    },
+    {
+      "kind": "choose",
+      "id": "priority-07",
+      "say": "East throws a Joker, and you need it for mahjong. Can you call it?",
+      "options": [
+        {
+          "text": "No",
+          "why": "A thrown Joker is dead: nobody can call it, not even for mahjong."
+        },
+        {
+          "text": "Yes",
+          "why": "Nobody can call a thrown Joker, even to win."
+        }
+      ],
+      "answer": 0,
+      "right": "A thrown Joker is dead: nobody can call it, not even for mahjong.",
+      "rule": "Mahjong beats a group. Otherwise, the player next in turn after the thrower gets the tile."
+    }
+  ],
+  "track": "core",
+  "audience": "admin",
+  "status": "draft"
+}
