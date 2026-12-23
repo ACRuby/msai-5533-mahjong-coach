@@ -5,11 +5,12 @@
 3. Abby is learning as she goes (a master's program in AI, not a computer scientist). Explain every step and trade-off in plain language. Go one small step at a time.
 4. **The repository is public.**
    - API keys live only in `.env`, which is never committed. Check `git status` before every commit.
-   - Nothing from the private app goes in except what `docs/foundation/` already holds. Its rating method, prices and infrastructure stay private.
+   - This project is about the lessons only. Nothing else from the private app goes in, only what `docs/foundation/` already holds. Play, the help chat, the rating, accounts, prices and infrastructure all stay private.
    - The tile-style reference photos are others' product photos. They never go in the repo.
 5. **Synthetic data only.** No real people's data: no players, testers or accounts from the app. Test questions are invented, asked by an adult.
 6. **Log every API call** in `generation-log.json`: prompt, model, settings, time, cost and where the output went.
 7. **Media stays small and out of git,** in `media/`. The log links to each file. GitHub rejects files over 100 MB.
 8. **The lessons are the source data.** `data/lessons/` is exported from the app with `pnpm lessons:export`, so don't edit it by hand: change the lesson in the app and export again. Lesson 1's hand-written voice scripts are the standard that generated scripts are judged against.
 9. **The settled decisions** in `docs/foundation/decisions/` still apply: a warm, calm coach, never bubbly (0161); the lesson rules (0169); voice scripts written for the ear (0196); only our practice card's hands, never the NMJL card's, which belongs to the NMJL and isn't licensed for this (0069, 0174).
-10. **Record new decisions** as files in `docs/decisions/`, numbered from 0001, with the date and Abby's words.
+10. **It must fit back into the app.** Everything this project makes goes back into the app's lessons at the end, so follow `docs/integration.md`: the lesson and step ids, the voice script shape, the audio file names and the app's rules for scripts. If something there needs to change, say so first: it changes in the app before it changes here.
+11. **Record new decisions** as files in `docs/decisions/`, numbered from 0001, with the date and Abby's words.

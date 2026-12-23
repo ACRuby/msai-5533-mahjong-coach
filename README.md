@@ -6,6 +6,8 @@ A coach for learning American mahjong. You pick a lesson; the app turns each ste
 
 The proposal is in [docs/proposal.md](docs/proposal.md).
 
+It covers the lessons only. At the end, what it makes goes back into the app's lessons. [docs/integration.md](docs/integration.md) says how it has to fit: the same lesson and step ids, voice scripts in the app's shape, and audio files named the app's way. [docs/foundation/](docs/foundation/README.md) holds the lesson work already done in the app.
+
 ## What's here
 
 | Folder or file | What it is |
