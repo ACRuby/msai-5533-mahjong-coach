@@ -41,7 +41,25 @@ This is my own problem from my own work, and it touches every layer of the cours
 | Image, video and voice each attempted | Images in Week 5, video (or the argument against it) in Week 6, voice in Week 7 | 5–7 |
 | A Streamlit interface | Lesson picker, script, picture, play button and a microphone for questions | 3–8 |
 | `generation-log.json` for every API call | Prompt, model, settings, time, cost and output location, for every call | 1–8 |
-| A final live demo and presentation | A live run through Lesson 1, then findings for a technical and a non-technical listener | 8 |
+| A final live demo and presentation | A live run through Lesson 1 in Streamlit, then a step of the real app playing the coach's voice this project made, then findings for a technical and a non-technical listener | 8 |
+
+## From prototype to the real app
+
+The Streamlit page is the working prototype. It meets the interface requirement, and it's where each week's layer is built, tested and shown.
+
+What the prototype makes is built to be used in my mahjong app's real lessons:
+
+- **The voice scripts** use the app's own lesson and step ids, in the shape the app's lessons already use.
+- **The audio clips** are named the app's way, so the app can play them as they are.
+- **Pictures** follow the same naming, ready for when the app shows pictures on lesson steps.
+
+[docs/integration.md](integration.md) sets out the shapes, names and rules the app expects, so nothing needs rework on the way back.
+
+**In the final demo:** after the Streamlit walkthrough, a step of the app's real Lesson 1 plays the coach's voice this project made. For a non-technical listener, that's the payoff: a learner hears the coach in a real app.
+
+**Kept apart:** the app's code stays in its own private repository, because it holds work that must stay private. This repository holds only the lessons and what the project makes from them, so everything graded here is public.
+
+If the course allows it, I'd welcome the chance to use the app's own lesson screen as part of the interface, alongside Streamlit. I'll ask before relying on it.
 
 ## How I'll judge quality (LO4)
 
